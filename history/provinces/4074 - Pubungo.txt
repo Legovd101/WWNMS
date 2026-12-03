@@ -1,13 +1,11 @@
 #Pubungo
-
 owner = BNY
 controller = BNY
 add_core = BNY
 culture = acholi
-religion = shamanism #Fetishism
+religion = shamanism#Fetishism
 capital = "Pubungo"
 trade_goods = livestock
-hre = no
 base_tax = 1
 base_production = 1
 base_manpower = 2

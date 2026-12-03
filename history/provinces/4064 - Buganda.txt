@@ -1,13 +1,11 @@
 #Buganda
-
 owner = BUG
 controller = BUG
 add_core = BUG
 culture = ganda
-religion = shamanism #Fetishism
-capital = "Kitala" #Should really change with each monarch
+religion = shamanism#Fetishism
+capital = "Kitala"#Should really change with each monarch
 trade_goods = salt
-hre = no
 base_tax = 4
 base_production = 4
 base_manpower = 4

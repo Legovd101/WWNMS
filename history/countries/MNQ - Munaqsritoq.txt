@@ -1,0 +1,7 @@
+religion = totemism
+capital = 356
+technology_group = north_american
+primary_culture = inuit
+government = theocracy
+add_government_reform = leading_clergy_reform
+government_rank = 3

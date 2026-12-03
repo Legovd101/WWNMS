@@ -1,0 +1,2 @@
+# Special countries..
+MNQ = "countries/Munaqsritoq.txt"

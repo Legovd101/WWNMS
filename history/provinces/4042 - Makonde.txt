@@ -1,10 +1,8 @@
 #4042 - Makonde
-
 culture = makua
-religion = shamanism #Fetishism
+religion = shamanism#Fetishism
 trade_goods = unknown
-hre = no
-base_tax = 1 
+base_tax = 1
 base_production = 1
 base_manpower = 1
 native_size = 40
@@ -13,5 +11,4 @@ native_hostileness = 9
 capital = "Makonde"
 discovered_by = east_african
 discovered_by = central_african
-
-1710.1.1 = { discovered_by = OMA }
+is_city = no

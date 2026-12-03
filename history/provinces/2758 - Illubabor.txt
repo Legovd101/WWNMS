@@ -1,5 +1,4 @@
 #2758 - Illubabor
-
 owner = ENA
 controller = ENA
 add_core = ENA
@@ -9,17 +8,7 @@ capital = "Illubabor"
 is_city = yes
 base_manpower = 2
 trade_goods = slaves
-hre = no
-base_tax = 2 
+base_tax = 2
 base_production = 3
 discovered_by = east_african
 discovered_by = muslim
-
-1650.1.1 = {
-	culture = oromo
-}
-1710.1.1 = {
-	owner = ETH
-	controller = ETH
-	add_core = ETH
-}
