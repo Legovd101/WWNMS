@@ -1,7 +1,6 @@
 #1132 - Timbuktu
-owner = TMB
-controller = TMB# under Tuareg rule to 1468
-add_core = TMB
+owner = POL
+controller = POL# under Tuareg rule to 1468
 culture = tuareg
 is_city = yes
 base_manpower = 2
@@ -15,4 +14,5 @@ discovered_by = sub_saharan
 discovered_by = MOR
 extra_cost = 16
 center_of_trade = 2
+add_core = POL
 fort_15th = yes

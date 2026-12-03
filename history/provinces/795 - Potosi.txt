@@ -1,7 +1,6 @@
 #795 - Potosi
-owner = CRA
-controller = CRA
-add_core = CRA
+owner = SIO
+controller = SIO
 culture = aimara
 discovered_by = south_american
 discovered_by = andean
@@ -14,3 +13,4 @@ base_manpower = 2
 is_city = yes
 extra_cost = 6
 add_province_triggered_modifier = cerro_rico_modifier
+add_core = SIO

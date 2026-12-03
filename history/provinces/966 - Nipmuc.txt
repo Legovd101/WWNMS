@@ -1,7 +1,6 @@
 #966 - Nipmuc (Western Massachusetts)
-owner = WAM
-controller = WAM
-add_core = WAM
+owner = BEN
+controller = BEN
 culture = massachusset
 religion = totemism
 capital = "Nipmuc"
@@ -14,3 +13,4 @@ native_ferocity = 1
 native_hostileness = 3
 discovered_by = north_american
 is_city = no
+add_core = BEN

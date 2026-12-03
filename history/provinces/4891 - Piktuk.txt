@@ -1,7 +1,6 @@
 # No previous file for Piktuk
-add_core = MIK
-owner = MIK
-controller = MIK
+owner = GUJ
+controller = GUJ
 is_city = yes
 culture = mikmaq
 religion = totemism
@@ -14,3 +13,4 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 2
 discovered_by = north_american
+add_core = GUJ

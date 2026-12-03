@@ -1,7 +1,6 @@
 #461 - Zhetysu
-owner = CHG
-controller = CHG
-add_core = CHG
+owner = MIK
+controller = MIK
 culture = khazak
 religion = sunni
 capital = "Almaty"
@@ -17,3 +16,4 @@ discovered_by = ottoman
 discovered_by = CHG
 discovered_by = OIR
 discovered_by = KAS
+add_core = MIK

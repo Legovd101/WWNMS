@@ -1,7 +1,6 @@
 # 2016 - Bungi = Red River Country
-owner = ASI
-controller = ASI
-add_core = ASI
+owner = MOR
+controller = MOR
 is_city = yes
 culture = nakota
 religion = totemism
@@ -14,3 +13,4 @@ native_size = 5
 native_ferocity = 2
 native_hostileness = 6
 discovered_by = north_american
+add_core = MOR

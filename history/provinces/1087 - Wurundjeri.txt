@@ -1,7 +1,6 @@
 #1087 - Wurundjeri
-add_core = WRU
-owner = WRU
-controller = WRU
+owner = CRI
+controller = CRI
 culture = kulin
 religion = dreamtime
 capital = "Wurundjeri"
@@ -15,3 +14,4 @@ native_ferocity = 1
 native_hostileness = 9
 center_of_trade = 1
 discovered_by = aboriginal_tech
+add_core = CRI

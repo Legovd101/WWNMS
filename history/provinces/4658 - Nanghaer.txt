@@ -1,7 +1,6 @@
 #Nangha'er
-owner = NVK
-controller = NVK
-add_core = NVK
+owner = PER
+controller = PER
 culture = nivkh
 religion = tengri_pagan_reformed
 capital = "Nangha'er"
@@ -57,3 +56,4 @@ discovered_by = ASK
 discovered_by = NVK
 discovered_by = SOL
 discovered_by = NHX
+add_core = PER

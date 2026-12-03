@@ -1,6 +1,6 @@
 # - Euboea
-owner = VEN
-controller = VEN
+owner = EGY
+controller = EGY
 culture = greek
 religion = orthodox
 capital = "Negroponte"
@@ -9,8 +9,8 @@ base_tax = 3
 base_production = 3
 base_manpower = 2
 is_city = yes
-add_core = VEN
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = eastern
 discovered_by = western
+add_core = EGY

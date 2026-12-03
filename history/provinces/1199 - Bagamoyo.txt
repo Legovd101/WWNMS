@@ -1,7 +1,6 @@
 #1199 - Bagamoyo
-owner = ZAN
-controller = ZAN
-add_core = ZAN
+owner = SCA
+controller = SCA
 culture = swahili
 religion = shamanism#Fetishism
 capital = "Bagamayo"
@@ -15,3 +14,4 @@ discovered_by = indian
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = central_african
+add_core = SCA

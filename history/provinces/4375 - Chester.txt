@@ -2,8 +2,8 @@
 latent_trade_goods = { 
 	coal 
 }
-owner = ENG
-controller = ENG
+owner = VIJ
+controller = VIJ
 culture = english
 religion = catholic
 base_tax = 2
@@ -12,8 +12,8 @@ trade_goods = salt
 base_manpower = 1
 capital = "Chester"
 is_city = yes
-add_core = ENG
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = eastern
+add_core = VIJ

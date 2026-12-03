@@ -1,6 +1,6 @@
 #4541 - Drohobycz
-owner = POL
-controller = POL
+owner = CHD
+controller = CHD
 culture = ruthenian
 religion = orthodox
 base_tax = 2
@@ -9,7 +9,6 @@ trade_goods = livestock
 base_manpower = 1
 capital = "Drohobycz"
 is_city = yes
-add_core = POL
 add_core = VOL
 discovered_by = KAZ
 discovered_by = CRI
@@ -20,3 +19,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = ottoman
 discovered_by = muslim
+add_core = CHD

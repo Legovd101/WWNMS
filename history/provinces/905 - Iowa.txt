@@ -12,3 +12,6 @@ native_hostileness = 9
 tribal_owner = OEO
 discovered_by = north_american
 is_city = no
+add_core = MOR
+owner = MOR
+controller = MOR

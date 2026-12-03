@@ -1,7 +1,6 @@
 #4027 - Betsileo
-owner = MIR#Had not yet formed a unified state, would submit to the Imerina in the early 18th century.
-controller = MIR
-add_core = MIR
+owner = AYU#Had not yet formed a unified state, would submit to the Imerina in the early 18th century.
+controller = AYU
 culture = madagasque
 religion = shamanism#Fetishism
 capital = "Betsileo"
@@ -12,3 +11,4 @@ base_manpower = 2
 is_city = yes
 add_local_autonomy = 40
 discovered_by = east_african
+add_core = AYU

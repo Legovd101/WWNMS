@@ -1,6 +1,5 @@
-owner = KSJ
-controller = KSJ
-add_core = KSJ
+owner = BPR
+controller = BPR
 culture = mbangala
 religion = shamanism#Fetishism
 capital = "Malem"
@@ -10,3 +9,4 @@ base_production = 1
 base_manpower = 1
 is_city = yes
 discovered_by = central_african
+add_core = BPR

@@ -1,6 +1,6 @@
 # 100 Friesland - Principal cities: Leeuwarden & Harlingen 
-owner = FRI
-controller = FRI
+owner = MIN
+controller = MIN
 capital = "Leeuwarden"
 is_city = yes
 culture = frisian
@@ -10,8 +10,8 @@ base_tax = 6
 base_production = 6
 trade_goods = livestock
 base_manpower = 2
-add_core = FRI
 discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
+add_core = MIN

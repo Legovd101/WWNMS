@@ -1,7 +1,6 @@
 # - Ayaviri
-owner = CSU
-controller = CSU
-add_core = CSU
+owner = LIT
+controller = LIT
 culture = aimara
 religion = inti
 capital = "Ayaviri"
@@ -12,3 +11,4 @@ base_production = 3
 base_manpower = 2
 discovered_by = south_american
 discovered_by = andean
+add_core = LIT

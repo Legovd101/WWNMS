@@ -1,6 +1,5 @@
-owner = OIR
-controller = OIR
-add_core = OIR
+owner = ARB
+controller = ARB
 culture = oirats
 religion = tengri_pagan_reformed
 capital = "Altay"
@@ -13,3 +12,4 @@ add_core = CHG
 discovered_by = CHG
 discovered_by = chinese
 discovered_by = nomad_group
+add_core = ARB

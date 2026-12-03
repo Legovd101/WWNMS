@@ -1,7 +1,6 @@
 #4021 - Antankara
-owner = BTS
-controller = BTS
-add_core = BTS
+owner = SCA
+controller = SCA
 culture = madagasque#Malagasy
 religion = shamanism#Fetishism
 capital = "Ambilobe"
@@ -12,3 +11,4 @@ base_manpower = 1
 is_city = yes
 add_local_autonomy = 40#Ruled by independent chiefs
 discovered_by = east_african
+add_core = SCA

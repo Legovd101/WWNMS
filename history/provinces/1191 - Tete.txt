@@ -1,7 +1,6 @@
 #1191 - Tete
-owner = ZIM
-controller = ZIM
-add_core = ZIM
+owner = AYU
+controller = AYU
 culture = shona
 religion = shamanism
 capital = "Tete"
@@ -14,3 +13,4 @@ discovered_by = east_african
 discovered_by = central_african
 extra_cost = 16
 center_of_trade = 2
+add_core = AYU

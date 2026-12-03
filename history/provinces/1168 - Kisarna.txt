@@ -1,6 +1,6 @@
 # - Mbamba
-owner = KON
-controller = KON
+owner = BPR
+controller = BPR
 culture = kongolese
 religion = shamanism#Fetishism
 capital = "Lovata"
@@ -9,6 +9,6 @@ base_tax = 2
 base_production = 2
 base_manpower = 1
 is_city = yes
-add_core = KON
 discovered_by = central_african
 discovered_by = sub_saharan
+add_core = BPR

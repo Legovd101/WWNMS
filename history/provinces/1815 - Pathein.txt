@@ -1,6 +1,6 @@
 #1815 - Pathein
-owner = PEG
-controller = PEG
+owner = BLA
+controller = BLA
 culture = mon
 religion = buddhism
 capital = "Pathein"
@@ -9,7 +9,6 @@ base_tax = 3
 base_production = 3
 base_manpower = 2
 is_city = yes
-add_core = PEG
 discovered_by = chinese
 discovered_by = indian
 discovered_by = muslim
@@ -19,3 +18,4 @@ add_permanent_province_modifier = {
 	name = irrawaddy_estuary_modifier
 	duration = -1
 }
+add_core = BLA

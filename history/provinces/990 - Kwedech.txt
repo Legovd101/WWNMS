@@ -12,3 +12,6 @@ native_hostileness = 6
 tribal_owner = STA
 discovered_by = north_american
 is_city = no
+add_core = GUJ
+owner = GUJ
+controller = GUJ

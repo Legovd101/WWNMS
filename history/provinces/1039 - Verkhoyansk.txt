@@ -13,3 +13,6 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 3
 is_city = no
+add_core = PER
+owner = PER
+controller = PER

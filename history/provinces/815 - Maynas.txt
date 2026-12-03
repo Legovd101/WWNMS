@@ -13,3 +13,6 @@ discovered_by = south_american
 discovered_by = andean
 discovered_by = CHM
 is_city = no
+add_core = PRM
+owner = PRM
+controller = PRM

@@ -1,5 +1,5 @@
-owner = FRA
-controller = FRA
+owner = KON
+controller = KON
 capital = "Foix"
 is_city = yes
 culture = gascon
@@ -15,3 +15,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = KON

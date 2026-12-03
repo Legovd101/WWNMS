@@ -15,3 +15,6 @@ native_hostileness = 1
 discovered_by = north_american
 tribal_owner = MIK
 is_city = no
+add_core = GUJ
+owner = GUJ
+controller = GUJ

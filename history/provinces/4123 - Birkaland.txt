@@ -1,7 +1,6 @@
 #4123 - Birkaland
-owner = SWE
-controller = SWE
-add_core = SWE
+owner = CCM
+controller = CCM
 add_core = FIN
 culture = finnish
 religion = catholic
@@ -13,3 +12,4 @@ capital = "Messukylä"
 is_city = yes
 discovered_by = western
 discovered_by = eastern
+add_core = CCM

@@ -1,7 +1,6 @@
 #761 - Espirito Santo
-owner = TUA
-controller = TUA
-add_core = TUA
+owner = JAP
+controller = JAP
 culture = ge
 discovered_by = south_american
 religion = animism
@@ -14,3 +13,4 @@ base_manpower = 1
 native_size = 10
 native_ferocity = 1
 native_hostileness = 3
+add_core = JAP

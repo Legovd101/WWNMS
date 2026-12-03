@@ -1,7 +1,6 @@
 # 91 Hainaut - Principal cities: Mons & Tournai
-owner = BUR
-controller = BUR
-add_core = BUR
+owner = MIN
+controller = MIN
 capital = "Mons"
 is_city = yes
 culture = wallonian
@@ -19,3 +18,4 @@ discovered_by = ottoman
 latent_trade_goods = { 
 	coal 
 }
+add_core = MIN

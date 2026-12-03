@@ -1,7 +1,6 @@
 #878 - Navajo
-add_core = NAH
-owner = NAH
-controller = NAH
+owner = ITA
+controller = ITA
 culture = navajo
 religion = totemism
 capital = "Navajo"
@@ -14,3 +13,4 @@ native_size = 20
 native_ferocity = 3
 native_hostileness = 5
 discovered_by = north_american
+add_core = ITA

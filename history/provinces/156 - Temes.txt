@@ -1,6 +1,6 @@
 #156 - Temes
-owner = HUN
-controller = HUN
+owner = MSA
+controller = MSA
 culture = transylvanian
 religion = catholic
 capital = "Temesvár"
@@ -9,7 +9,6 @@ base_tax = 3
 base_production = 3
 base_manpower = 2
 is_city = yes
-add_core = HUN
 discovered_by = KAZ
 discovered_by = CRI
 discovered_by = GOL
@@ -20,4 +19,5 @@ discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
 # Great plague
+add_core = MSA
 fort_15th = yes

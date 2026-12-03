@@ -10,3 +10,6 @@ native_size = 10
 native_ferocity = 2
 native_hostileness = 2
 is_city = no
+add_core = AYU
+owner = AYU
+controller = AYU

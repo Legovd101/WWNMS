@@ -1,7 +1,6 @@
 # 94 Luxembourg - Principal cities: Luxembourg
-owner = BUR
-controller = BUR
-add_core = BUR
+owner = MIN
+controller = MIN
 capital = "Luxemburg"
 is_city = yes
 culture = wallonian
@@ -16,4 +15,5 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = MIN
 fort_15th = yes

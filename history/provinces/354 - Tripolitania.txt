@@ -1,6 +1,6 @@
 #354 - Tripoli
-owner = MNQ
-controller = MNQ
+owner = CHU
+controller = CHU
 culture = tunisian
 religion = sunni
 capital = "Tripoli"#Tripoli in the West.
@@ -16,4 +16,4 @@ discovered_by = ottoman
 discovered_by = eastern
 extra_cost = 16
 center_of_trade = 2
-add_core = MNQ
+add_core = CHU

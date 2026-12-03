@@ -1,7 +1,6 @@
 #4939 - Te Urewera
-add_core = MAA
-owner = MAA
-controller = MAA
+owner = CRI
+controller = CRI
 culture = maori
 religion = animism
 capital = "Tauwhare"
@@ -11,3 +10,4 @@ base_tax = 3
 base_production = 4
 base_manpower = 1
 discovered_by = polynesian_tech
+add_core = CRI

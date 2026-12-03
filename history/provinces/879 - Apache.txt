@@ -1,8 +1,7 @@
 #879 - Apache
-owner = APA
-controller = APA
+owner = ITA
+controller = ITA
 is_city = yes
-add_core = APA
 culture = apache
 religion = totemism
 capital = "Apache"
@@ -14,3 +13,4 @@ native_size = 5
 native_ferocity = 2
 native_hostileness = 5
 discovered_by = north_american
+add_core = ITA

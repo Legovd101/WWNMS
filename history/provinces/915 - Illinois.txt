@@ -1,7 +1,6 @@
 #915 - Illinois
-add_core = PEO
-owner = PEO
-controller = PEO
+owner = DAI
+controller = DAI
 culture = illini
 religion = totemism
 capital = "Illinois"
@@ -14,3 +13,4 @@ native_size = 10
 native_ferocity = 1
 native_hostileness = 0
 discovered_by = north_american
+add_core = DAI

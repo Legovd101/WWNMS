@@ -1,8 +1,7 @@
 # No previous file for Patzcuaro
 culture = purepecha
-owner = TAR
-controller = TAR
-add_core = TAR
+owner = DLH
+controller = DLH
 is_city = yes
 religion = nahuatl
 capital = "Tzintzuntzan"
@@ -14,3 +13,4 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 2
 discovered_by = mesoamerican
+add_core = DLH

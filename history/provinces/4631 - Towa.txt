@@ -1,7 +1,6 @@
 # No previous file for Towa
-add_core = ISL
-owner = ISL
-controller = ISL
+owner = ITA
+controller = ITA
 culture = pueblo
 religion = totemism
 capital = "Cochiti"
@@ -15,3 +14,4 @@ native_ferocity = 3
 native_hostileness = 5
 discovered_by = north_american
 extra_cost = 8
+add_core = ITA

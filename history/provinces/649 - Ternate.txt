@@ -1,6 +1,6 @@
 #649 - Ternate
-owner = TER
-controller = TER
+owner = MAL
+controller = MAL
 culture = moluccan
 religion = animism
 capital = "Ternate"
@@ -9,5 +9,5 @@ base_tax = 5
 base_production = 5
 base_manpower = 3
 is_city = yes
-add_core = TER
 discovered_by = chinese
+add_core = MAL

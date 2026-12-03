@@ -1,7 +1,6 @@
 #2730 - Awngthim
-add_core = AWN
-owner = AWN
-controller = AWN
+owner = CRI
+controller = CRI
 culture = paman
 religion = dreamtime
 capital = "Awngthim"
@@ -18,3 +17,4 @@ discovered_by = aboriginal_tech
 discovered_by = MKS
 discovered_by = TER
 discovered_by = TID
+add_core = CRI

@@ -1,7 +1,6 @@
 #Halland, contains Halmstad, Varberg.
-owner = DAN
-controller = DAN
-add_core = DAN
+owner = SAL
+controller = SAL
 culture = danish
 religion = catholic
 base_tax = 3
@@ -14,3 +13,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
+add_core = SAL

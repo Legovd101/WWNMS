@@ -1,7 +1,6 @@
 # 129 - Krain
-owner = HAB
-controller = HAB
-add_core = HAB
+owner = TIB
+controller = TIB
 add_core = CLI
 add_core = STY
 culture = slovene
@@ -22,3 +21,4 @@ discovered_by = CRI
 discovered_by = GOL
 discovered_by = AST
 discovered_by = QAS
+add_core = TIB

@@ -1,7 +1,6 @@
 # 2364 - Talas
-owner = CHG
-controller = CHG
-add_core = CHG
+owner = SPA
+controller = SPA
 culture = kirgiz
 religion = sunni
 capital = "Talas"
@@ -17,3 +16,4 @@ discovered_by = nomad_group
 discovered_by = CHG
 discovered_by = OIR
 discovered_by = KAS
+add_core = SPA

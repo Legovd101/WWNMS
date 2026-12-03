@@ -12,3 +12,6 @@ native_hostileness = 5
 discovered_by = north_american
 tribal_owner = YKT
 is_city = no
+add_core = ITA
+owner = ITA
+controller = ITA

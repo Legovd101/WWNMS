@@ -1,7 +1,6 @@
 # 71 - Ansbach
-owner = ANS
-controller = ANS
-add_core = ANS
+owner = TIB
+controller = TIB
 culture = franconian
 religion = catholic
 hre = yes
@@ -15,3 +14,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = TIB

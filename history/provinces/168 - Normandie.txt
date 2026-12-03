@@ -1,6 +1,6 @@
 # 168 Normandie - Principal cities: Caen
-owner = FRA
-controller = FRA
+owner = MIN
+controller = MIN
 capital = "Caen"
 is_city = yes
 culture = normand
@@ -13,6 +13,6 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = FRA
 add_core = NRM
+add_core = MIN
 fort_15th = yes

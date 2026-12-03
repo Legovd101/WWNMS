@@ -1,7 +1,6 @@
 # 65 - München
-owner = UBV
-controller = UBV
-add_core = UBV
+owner = TIB
+controller = TIB
 culture = bavarian
 religion = catholic
 base_tax = 6
@@ -16,4 +15,5 @@ discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 #Last of the Landshuter Wittelsbachs dies
+add_core = TIB
 fort_15th = yes

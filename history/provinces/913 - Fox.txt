@@ -1,7 +1,6 @@
 #913 - Fox
-owner = OEO
-controller = OEO
-add_core = OEO
+owner = DAI
+controller = DAI
 culture = chiwere
 religion = totemism
 capital = "Fox"
@@ -14,3 +13,4 @@ native_ferocity = 2
 native_hostileness = 5
 discovered_by = north_american
 is_city = no
+add_core = DAI

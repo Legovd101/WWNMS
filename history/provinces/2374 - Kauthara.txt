@@ -1,6 +1,6 @@
 #2374 - Kauthara
-owner = CHA
-controller = CHA
+owner = MAL
+controller = MAL
 culture = cham
 religion = hinduism
 capital = "Kauthara"
@@ -9,8 +9,8 @@ base_tax = 4
 base_production = 3
 base_manpower = 3
 is_city = yes
-add_core = CHA
 discovered_by = chinese
 discovered_by = indian
 discovered_by = muslim
 discovered_by = ottoman
+add_core = MAL

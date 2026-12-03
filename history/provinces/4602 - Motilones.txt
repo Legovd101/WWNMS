@@ -12,3 +12,6 @@ native_size = 10
 native_ferocity = 1
 native_hostileness = 2
 is_city = no
+add_core = KOR
+owner = KOR
+controller = KOR

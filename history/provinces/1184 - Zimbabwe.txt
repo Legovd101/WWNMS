@@ -1,7 +1,6 @@
 #1184 - Zimbabwe
-owner = ZIM
-controller = ZIM
-add_core = ZIM
+owner = AYU
+controller = AYU
 culture = shona
 religion = shamanism
 capital = "Zimbabwe"
@@ -14,3 +13,4 @@ discovered_by = east_african
 discovered_by = central_african
 extra_cost = 8
 center_of_trade = 1
+add_core = AYU

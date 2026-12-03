@@ -1,7 +1,6 @@
 #880 - Pueblo
-add_core = OHK
-owner = OHK
-controller = OHK
+owner = ITA
+controller = ITA
 culture = pueblo
 religion = totemism
 capital = "Ohkay Owingeh"
@@ -16,3 +15,4 @@ native_hostileness = 5
 discovered_by = north_american
 extra_cost = 8
 center_of_trade = 1
+add_core = ITA

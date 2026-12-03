@@ -1,6 +1,5 @@
-owner = OIR# The Oirads united much of Mongolia
-controller = OIR
-add_core = OIR
+owner = ARB# The Oirads united much of Mongolia
+controller = ARB
 culture = oirats
 religion = tengri_pagan_reformed
 capital = "Monkhkhairkhan"
@@ -11,3 +10,4 @@ base_manpower = 2
 is_city = yes
 discovered_by = chinese
 discovered_by = nomad_group
+add_core = ARB

@@ -1,6 +1,6 @@
 # - Quero
-owner = CSU
-controller = CSU
+owner = LIT
+controller = LIT
 culture = inca
 religion = inti
 capital = "Quero"
@@ -9,6 +9,6 @@ base_tax = 1
 base_production = 1
 base_manpower = 1
 is_city = yes
-add_core = CSU
 discovered_by = south_american
 discovered_by = andean
+add_core = LIT

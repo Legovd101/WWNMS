@@ -1,7 +1,6 @@
 #1157 - Borno
-owner = KBO
-controller = KBO
-add_core = KBO
+owner = SEN
+controller = SEN
 culture = kanuri
 religion = sunni
 capital = "Gatiga"
@@ -13,4 +12,5 @@ base_production = 4
 discovered_by = sub_saharan
 extra_cost = 16
 center_of_trade = 2
+add_core = SEN
 fort_15th = yes

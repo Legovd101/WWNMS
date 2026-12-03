@@ -12,3 +12,6 @@ native_hostileness = 2
 tribal_owner = WAM
 discovered_by = north_american
 is_city = no
+add_core = BEN
+owner = BEN
+controller = BEN

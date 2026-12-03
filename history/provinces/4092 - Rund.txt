@@ -1,6 +1,5 @@
-owner = LND
-controller = LND
-add_core = LND
+owner = BPR
+controller = BPR
 culture = lunda
 religion = shamanism#Fetishism
 capital = "Musumba"
@@ -12,3 +11,4 @@ is_city = yes
 discovered_by = central_african
 extra_cost = 8
 center_of_trade = 1
+add_core = BPR

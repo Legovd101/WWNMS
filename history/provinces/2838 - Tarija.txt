@@ -1,7 +1,6 @@
 # - Tarija
-owner = CCQ
-controller = CCQ
-add_core = CCQ
+owner = SIO
+controller = SIO
 is_city = yes
 culture = aimara
 discovered_by = south_american
@@ -12,3 +11,4 @@ trade_goods = wool
 base_tax = 3
 base_production = 3
 base_manpower = 1
+add_core = SIO

@@ -1,7 +1,7 @@
 #237 - Oxfordshire
 #Oxfordshire+Bukinghamshire+Berkshire
-owner = ENG
-controller = ENG
+owner = VIJ
+controller = VIJ
 culture = english
 religion = catholic
 base_tax = 4
@@ -10,9 +10,9 @@ trade_goods = livestock
 base_manpower = 2
 capital = "Oxford"
 is_city = yes
-add_core = ENG
 seat_in_parliament = yes
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = eastern
+add_core = VIJ

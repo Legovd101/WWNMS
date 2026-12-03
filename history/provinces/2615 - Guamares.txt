@@ -1,9 +1,8 @@
 # No previous file for Guamares
 culture = guamares
 religion = animism
-owner = GAM
-controller = GAM
-add_core = GAM
+owner = DLH
+controller = DLH
 is_city = yes
 capital = "Pechichitane"
 trade_goods = gold
@@ -11,3 +10,4 @@ base_tax = 1
 base_production = 1
 base_manpower = 1
 discovered_by = mesoamerican
+add_core = DLH

@@ -15,3 +15,6 @@ discovered_by = CHV
 discovered_by = KMC
 discovered_by = nomad_group
 is_city = no
+add_core = NAH
+owner = NAH
+controller = NAH

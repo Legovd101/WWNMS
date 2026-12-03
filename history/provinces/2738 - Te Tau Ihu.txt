@@ -2,9 +2,8 @@
 latent_trade_goods = { 
 	coal 
 }
-add_core = WAI
-owner = WAI
-controller = WAI
+owner = CRI
+controller = CRI
 is_city = yes
 culture = maori
 religion = animism
@@ -14,3 +13,4 @@ base_tax = 2
 base_production = 1
 base_manpower = 1
 discovered_by = polynesian_tech
+add_core = CRI

@@ -1,6 +1,6 @@
 #2040 - Sadiya
-owner = SDY
-controller = SDY
+owner = SER
+controller = SER
 culture = assamese
 religion = hinduism
 capital = "Sadiya"
@@ -9,7 +9,7 @@ base_tax = 2
 base_production = 2
 base_manpower = 2
 is_city = yes
-add_core = SDY
 discovered_by = indian
 discovered_by = nomad_group
 discovered_by = chinese
+add_core = SER

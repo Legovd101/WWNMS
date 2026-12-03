@@ -1,7 +1,6 @@
 #4656 - Barunggam
-add_core = GMI
-owner = GMI
-controller = GMI
+owner = CRI
+controller = CRI
 culture = gamilaraay
 religion = dreamtime
 capital = "Barunggam"
@@ -14,3 +13,4 @@ native_ferocity = 1
 native_hostileness = 1
 discovered_by = aboriginal_tech
 is_city = no
+add_core = CRI

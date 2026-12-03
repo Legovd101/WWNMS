@@ -1,7 +1,6 @@
 #Ösel and Dagö, incl. Sonnenburg and Arensburg.
-owner = LIV
-controller = LIV
-add_core = LIV
+owner = SOM
+controller = SOM
 add_core = EST
 culture = estonian
 religion = catholic
@@ -13,3 +12,4 @@ capital = "Arensburg"
 is_city = yes
 discovered_by = western
 discovered_by = eastern
+add_core = SOM

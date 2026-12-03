@@ -1,7 +1,6 @@
 #933 - Catawba
-owner = COF
-controller = COF
-add_core = COF
+owner = GMI
+controller = GMI
 is_city = yes
 culture = catawba
 religion = totemism
@@ -14,3 +13,4 @@ base_tax = 2
 base_production = 2
 base_manpower = 1
 discovered_by = north_american
+add_core = GMI

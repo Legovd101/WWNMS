@@ -13,3 +13,6 @@ tribal_owner = MIK
 center_of_trade = 1
 discovered_by = north_american
 is_city = no
+add_core = GUJ
+owner = GUJ
+controller = GUJ

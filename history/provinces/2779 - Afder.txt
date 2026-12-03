@@ -1,7 +1,6 @@
 #2779 - Afder
-owner = OGD
-controller = OGD
-add_core = OGD
+owner = GUA
+controller = GUA
 culture = somali
 religion = sunni
 capital = "Afder"
@@ -14,3 +13,4 @@ base_production = 1
 base_manpower = 1
 discovered_by = east_african
 is_city = no
+add_core = GUA

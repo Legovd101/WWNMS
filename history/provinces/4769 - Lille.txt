@@ -1,7 +1,6 @@
 # 4769 - Lille, meant to represent Waals Vlaanderen. Principal cities: Lille, Douai, Orchies
-owner = FLA
-controller = FLA
-add_core = FLA
+owner = MIN
+controller = MIN
 is_city = yes
 capital = "Lille"
 culture = wallonian
@@ -14,4 +13,5 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = MIN
 fort_15th = yes

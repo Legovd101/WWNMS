@@ -1,7 +1,6 @@
 #748 - Grao Para
-owner = TPA
-controller = TPA
-add_core = TPA
+owner = BNG
+controller = BNG
 culture = tupinamba
 discovered_by = south_american
 religion = animism
@@ -14,3 +13,4 @@ base_manpower = 1
 native_size = 5
 native_ferocity = 1
 native_hostileness = 3
+add_core = BNG

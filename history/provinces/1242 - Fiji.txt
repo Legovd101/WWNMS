@@ -1,7 +1,6 @@
 #1242 - Fiji
-add_core = VIL
-owner = VIL
-controller = VIL
+owner = CRI
+controller = CRI
 culture = melanesian
 religion = animism
 capital = "Viseisei"
@@ -11,3 +10,4 @@ base_tax = 3
 base_production = 3
 base_manpower = 1
 discovered_by = polynesian_tech
+add_core = CRI

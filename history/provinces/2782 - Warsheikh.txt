@@ -1,7 +1,6 @@
 #2782 - Warsheikh
-owner = MDI
-controller = MDI
-add_core = MDI
+owner = GUA
+controller = GUA
 culture = somali
 religion = sunni
 capital = "Warsheikh"
@@ -14,3 +13,4 @@ discovered_by = east_african
 discovered_by = indian
 discovered_by = muslim
 discovered_by = ottoman
+add_core = GUA

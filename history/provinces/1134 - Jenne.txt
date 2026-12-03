@@ -1,6 +1,6 @@
 #1134 - Jenne
-owner = JNN#In effect independant in the wake of Mali's weakening
-controller = JNN
+owner = CAO#In effect independant in the wake of Mali's weakening
+controller = CAO
 culture = bozo
 is_city = yes
 base_manpower = 3
@@ -11,8 +11,8 @@ base_tax = 7
 base_production = 7
 native_ferocity = 4
 native_hostileness = 7
-add_core = JNN
 discovered_by = sub_saharan
 extra_cost = 16
 center_of_trade = 2
+add_core = CAO
 fort_15th = yes

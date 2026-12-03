@@ -1,7 +1,6 @@
 #4349 - Laguna
-owner = TDO
-controller = TDO
-add_core = TDO
+owner = MAL
+controller = MAL
 culture = filipino
 religion = animism
 capital = "Laguna"
@@ -11,3 +10,4 @@ base_production = 3
 base_manpower = 1
 is_city = yes
 discovered_by = chinese
+add_core = MAL

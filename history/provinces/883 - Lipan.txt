@@ -1,7 +1,6 @@
 #883 - Lipan
-owner = LIP
-controller = LIP
-add_core = LIP
+owner = ITA
+controller = ITA
 is_city = yes
 culture = lipan
 religion = totemism
@@ -14,3 +13,4 @@ native_size = 15
 native_ferocity = 2
 native_hostileness = 5
 discovered_by = north_american
+add_core = ITA

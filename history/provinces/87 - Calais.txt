@@ -1,6 +1,6 @@
 # 87 Calais - Principal cities: Calais
-owner = ENG
-controller = ENG
+owner = MIN
+controller = MIN
 capital = "Calais"
 culture = wallonian
 religion = catholic
@@ -8,7 +8,6 @@ base_tax = 5
 base_production = 5
 trade_goods = fish
 base_manpower = 3
-add_core = ENG
 discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
@@ -16,4 +15,5 @@ discovered_by = ottoman
 is_city = yes
 extra_cost = 8
 center_of_trade = 1
+add_core = MIN
 fort_15th = yes

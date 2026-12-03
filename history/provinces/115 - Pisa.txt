@@ -1,6 +1,6 @@
 #115 - Pisa
-owner = PIS
-controller = PIS
+owner = MAK
+controller = MAK
 culture = tuscan
 religion = catholic
 hre = yes
@@ -10,7 +10,6 @@ trade_goods = wine
 base_manpower = 3
 capital = "Pisa"
 is_city = yes# Estimated
-add_core = PIS
 add_core = LAN
 discovered_by = western
 discovered_by = eastern
@@ -18,3 +17,4 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 1
+add_core = MAK

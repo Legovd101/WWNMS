@@ -1,7 +1,6 @@
 #1240 - Hawaii
-add_core = HAW
-owner = HAW
-controller = HAW
+owner = CRI
+controller = CRI
 culture = polynesian
 religion = animism
 capital = "Kailua-Kona"
@@ -11,3 +10,4 @@ base_tax = 3
 base_production = 3
 base_manpower = 1
 discovered_by = polynesian_tech
+add_core = CRI

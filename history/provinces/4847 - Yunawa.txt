@@ -1,7 +1,6 @@
 #4847 - Yunawa
-add_core = YNU
-owner = YNU
-controller = YNU
+owner = CRI
+controller = CRI
 culture = paman
 religion = dreamtime
 capital = "Yunawa"
@@ -17,3 +16,4 @@ discovered_by = aboriginal_tech
 discovered_by = MKS
 discovered_by = TER
 discovered_by = TID
+add_core = CRI

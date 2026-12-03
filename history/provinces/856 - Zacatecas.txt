@@ -13,3 +13,6 @@ base_production = 1
 base_manpower = 1
 discovered_by = mesoamerican
 is_city = no
+add_core = DLH
+owner = DLH
+controller = DLH

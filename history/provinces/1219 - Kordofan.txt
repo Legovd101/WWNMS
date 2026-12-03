@@ -13,3 +13,6 @@ base_manpower = 1
 extra_cost = 8
 center_of_trade = 1
 is_city = no
+add_core = GER
+owner = GER
+controller = GER

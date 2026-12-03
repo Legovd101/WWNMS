@@ -1,7 +1,6 @@
 #944 - Potawatomi
-add_core = FOX
-owner = FOX
-controller = FOX
+owner = DAI
+controller = DAI
 culture = mesquakie
 religion = totemism
 capital = "Potawatomi"
@@ -16,3 +15,4 @@ native_hostileness = 4
 discovered_by = north_american
 extra_cost = 16
 center_of_trade = 2
+add_core = DAI

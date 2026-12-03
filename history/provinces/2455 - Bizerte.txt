@@ -1,6 +1,6 @@
 # - Bizerte
-owner = MNQ
-controller = MNQ
+owner = CHU
+controller = CHU
 culture = tunisian
 religion = sunni
 capital = "Bizerte"
@@ -13,4 +13,4 @@ discovered_by = muslim
 discovered_by = ottoman
 discovered_by = western
 discovered_by = eastern
-add_core = MNQ
+add_core = CHU

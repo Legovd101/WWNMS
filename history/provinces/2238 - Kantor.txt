@@ -1,7 +1,6 @@
 # No previous file for Kantor
-owner = MAL
-controller = MAL
-add_core = MAL
+owner = POL
+controller = POL
 add_core = KBU#Subjet province within the empire
 is_city = yes
 culture = senegambian
@@ -13,3 +12,4 @@ base_production = 1
 base_manpower = 1
 discovered_by = sub_saharan
 add_local_autonomy = 50
+add_core = POL

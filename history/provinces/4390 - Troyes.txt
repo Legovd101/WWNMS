@@ -1,6 +1,6 @@
 # 4390 - Troyes
-owner = FRA
-controller = FRA
+owner = MIN
+controller = MIN
 capital = "Troyes"
 is_city = yes
 culture = cosmopolitan_french
@@ -10,8 +10,8 @@ base_production = 5
 trade_goods = iron
 base_manpower = 3
 add_core = CHP
-add_core = FRA
 discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = MIN

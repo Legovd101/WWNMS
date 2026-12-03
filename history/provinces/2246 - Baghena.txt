@@ -1,7 +1,6 @@
 # No previous file for Baghena
-owner = TMB
-controller = TMB
-add_core = TMB
+owner = POL
+controller = POL
 is_city = yes
 culture = soninke
 religion = sunni
@@ -15,3 +14,4 @@ native_hostileness = 9
 base_manpower = 1
 add_core = SOF
 discovered_by = sub_saharan
+add_core = POL

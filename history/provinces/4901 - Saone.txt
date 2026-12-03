@@ -1,7 +1,6 @@
 # No previous file for Saone
-add_core = WCY
-owner = WCY
-controller = WCY
+owner = MOR
+controller = MOR
 is_city = yes
 culture = dakota
 religion = totemism
@@ -14,3 +13,4 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 6
 discovered_by = north_american
+add_core = MOR

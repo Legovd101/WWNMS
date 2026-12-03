@@ -1,7 +1,6 @@
 #895 - Arkansas
-owner = ANL
-controller = ANL
-add_core = ANL
+owner = GMI
+controller = GMI
 is_city = yes
 culture = yoron
 religion = totemism
@@ -14,3 +13,4 @@ native_size = 25
 native_ferocity = 2
 native_hostileness = 8
 discovered_by = north_american
+add_core = GMI

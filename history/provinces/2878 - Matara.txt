@@ -12,3 +12,6 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 1
 is_city = no
+add_core = SIO
+owner = SIO
+controller = SIO

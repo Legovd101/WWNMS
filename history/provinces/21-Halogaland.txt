@@ -1,7 +1,6 @@
 #Hålogaland, incl. Steig, Vågan, Trondenes, Andenes, Alstahaug
-owner = NOR
-controller = NOR
-add_core = NOR
+owner = HDA
+controller = HDA
 culture = norwegian
 religion = catholic
 base_tax = 2
@@ -13,3 +12,4 @@ add_local_autonomy = 25
 is_city = yes
 discovered_by = western
 discovered_by = eastern
+add_core = HDA

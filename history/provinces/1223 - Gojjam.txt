@@ -1,7 +1,6 @@
 #1223 - Gojjam
-owner = ETH
-controller = ETH
-add_core = ETH
+owner = GER
+controller = GER
 culture = amhara
 religion = coptic
 capital = "Debre Asbo"
@@ -14,3 +13,4 @@ discovered_by = east_african
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = indian
+add_core = GER

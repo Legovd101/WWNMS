@@ -1,7 +1,6 @@
 #1193 - Menabe
-owner = SKA
-controller = SKA
-add_core = SKA
+owner = AYU
+controller = AYU
 culture = madagasque
 religion = shamanism#Fetishism
 capital = "Morondava"
@@ -13,3 +12,4 @@ is_city = yes
 discovered_by = east_african
 extra_cost = 8
 center_of_trade = 1
+add_core = AYU

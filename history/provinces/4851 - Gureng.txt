@@ -11,3 +11,6 @@ native_hostileness = 2
 discovered_by = aboriginal_tech
 trade_goods = unknown
 is_city = no
+add_core = CRI
+owner = CRI
+controller = CRI

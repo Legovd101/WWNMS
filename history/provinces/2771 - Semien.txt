@@ -1,7 +1,6 @@
 #2771 - Semien
-owner = ETH
-controller = ETH
-add_core = ETH
+owner = GER
+controller = GER
 add_core = BTI
 culture = amhara
 religion = jewish
@@ -15,3 +14,4 @@ discovered_by = east_african
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = indian
+add_core = GER

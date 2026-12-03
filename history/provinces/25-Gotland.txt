@@ -1,7 +1,6 @@
 #Gotland- Visby etc
-owner = GOT
-controller = GOT
-add_core = GOT
+owner = SAL
+controller = SAL
 add_core = DAN
 add_core = SWE
 culture = swedish
@@ -20,4 +19,5 @@ discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 1
 #1439.9.24 = { revolt = { type = pretender_rebels size = 1 leader = "Eric Gryf" } controller = REB } # Eric settles at Visborg Castle, living off piracy
+add_core = SAL
 fort_15th = yes

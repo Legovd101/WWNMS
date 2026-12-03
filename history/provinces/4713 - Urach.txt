@@ -1,5 +1,5 @@
-owner = WUR
-controller = WUR
+owner = TIB
+controller = TIB
 capital = "Reutlingen"
 is_city = yes
 culture = swabian
@@ -9,8 +9,8 @@ base_tax = 3
 base_production = 3
 base_manpower = 2
 trade_goods = grain
-add_core = WUR
 discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = TIB

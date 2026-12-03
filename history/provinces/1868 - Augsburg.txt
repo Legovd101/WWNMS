@@ -1,7 +1,6 @@
 # 1868 - Augsburg
-owner = AUG
-controller = AUG
-add_core = AUG
+owner = TIB
+controller = TIB
 culture = swabian
 religion = catholic
 base_tax = 7
@@ -15,3 +14,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = TIB

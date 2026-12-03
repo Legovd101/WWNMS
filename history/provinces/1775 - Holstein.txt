@@ -1,7 +1,6 @@
 #1775 - Holstein
-owner = SHL
-controller = SHL
-add_core = SHL
+owner = ZNI
+controller = ZNI
 culture = lower_saxon
 religion = catholic
 hre = yes
@@ -17,3 +16,4 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 1
+add_core = ZNI

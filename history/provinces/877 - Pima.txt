@@ -1,7 +1,6 @@
 #877 - Pima
-add_core = PIM
-owner = PIM
-controller = PIM
+owner = ITA
+controller = ITA
 culture = piman
 religion = totemism
 capital = "Pima"
@@ -14,3 +13,4 @@ native_size = 5
 native_ferocity = 2
 native_hostileness = 1
 discovered_by = north_american
+add_core = ITA

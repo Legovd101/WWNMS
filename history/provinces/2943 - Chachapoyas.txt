@@ -1,6 +1,6 @@
 # - Chachapoyas
-owner = CYA
-controller = CYA
+owner = PRM
+controller = PRM
 culture = chachapoyan
 religion = inti
 capital = "Kuelap"
@@ -9,8 +9,8 @@ base_tax = 1
 base_production = 1
 base_manpower = 1
 is_city = yes
-add_core = CYA
 discovered_by = south_american
 discovered_by = andean
 discovered_by = CHM
+add_core = PRM
 fort_15th = yes

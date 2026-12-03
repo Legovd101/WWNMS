@@ -1,7 +1,6 @@
 #1038 - Karalveyem
-owner = HOD
-controller = HOD
-add_core = HOD
+owner = PER
+controller = PER
 culture = yukagyr
 religion = tengri_pagan_reformed
 capital = "Karalveyem"
@@ -17,3 +16,4 @@ discovered_by = CHU
 discovered_by = CHV
 discovered_by = KMC
 is_city = no
+add_core = PER

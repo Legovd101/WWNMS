@@ -1,6 +1,6 @@
 #2954 - Djerba
-owner = MNQ
-controller = MNQ
+owner = CHU
+controller = CHU
 culture = tunisian
 religion = ibadi
 capital = "Djerba"
@@ -16,5 +16,5 @@ discovered_by = ottoman
 discovered_by = eastern
 extra_cost = 8
 center_of_trade = 1
-add_core = MNQ
+add_core = CHU
 fort_15th = yes

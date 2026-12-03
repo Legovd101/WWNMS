@@ -13,3 +13,6 @@ discovered_by = east_african
 discovered_by = muslim
 discovered_by = ottoman
 is_city = no
+add_core = GER
+owner = GER
+controller = GER

@@ -1,7 +1,6 @@
 #4846 - Woolna
-add_core = LAR
-owner = LAR
-controller = LAR
+owner = CRI
+controller = CRI
 culture = gunwinyguan
 religion = dreamtime
 capital = "Woolna"
@@ -19,3 +18,4 @@ extra_cost = 8
 discovered_by = MKS
 discovered_by = TER
 discovered_by = TID
+add_core = CRI

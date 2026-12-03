@@ -1,6 +1,6 @@
 #2226 - Jalalabad
-owner = AFG
-controller = AFG
+owner = IRE
+controller = IRE
 culture = afghani
 religion = sunni
 capital = "Jalalabad"
@@ -10,9 +10,9 @@ base_production = 4
 base_manpower = 3
 is_city = yes
 add_core = TIM
-add_core = AFG
 discovered_by = KAS
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = indian
 discovered_by = nomad_group
+add_core = IRE

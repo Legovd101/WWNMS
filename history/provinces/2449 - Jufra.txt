@@ -1,6 +1,6 @@
 #2449 - Jufra
-owner = MNQ
-controller = MNQ
+owner = CHU
+controller = CHU
 culture = tunisian
 religion = sunni
 capital = "Hun"
@@ -14,4 +14,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = MNQ
+add_core = CHU

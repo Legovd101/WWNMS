@@ -1,7 +1,6 @@
 #110 - Trent
-owner = TNT
-controller = TNT
-add_core = TNT
+owner = TIB
+controller = TIB
 culture = venetian
 religion = catholic
 hre = yes
@@ -15,3 +14,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
+add_core = TIB

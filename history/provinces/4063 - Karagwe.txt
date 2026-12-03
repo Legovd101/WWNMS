@@ -1,7 +1,6 @@
 #Karagwe
-owner = KRW
-controller = KRW
-add_core = KRW
+owner = MAY
+controller = MAY
 culture = ganda
 religion = shamanism#Fetishism
 capital = "Karagwe"
@@ -11,3 +10,4 @@ base_production = 3
 base_manpower = 2
 is_city = yes
 discovered_by = central_african
+add_core = MAY

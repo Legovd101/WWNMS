@@ -1,7 +1,6 @@
 #989 - Ontario
-owner = AGG
-controller = AGG
-add_core = AGG
+owner = GUJ
+controller = GUJ
 is_city = yes
 culture = huron
 religion = totemism
@@ -14,3 +13,4 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 6
 discovered_by = north_american
+add_core = GUJ

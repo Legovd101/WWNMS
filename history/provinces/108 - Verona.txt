@@ -1,6 +1,6 @@
 #108 - Verona
-owner = MLO
-controller = MLO
+owner = TIB
+controller = TIB
 culture = venetian
 religion = catholic
 base_tax = 5
@@ -9,7 +9,6 @@ trade_goods = grain
 base_manpower = 3
 capital = "Verona"
 is_city = yes
-add_core = MLO
 add_core = VRN
 discovered_by = western
 discovered_by = eastern
@@ -17,3 +16,4 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 1
+add_core = TIB

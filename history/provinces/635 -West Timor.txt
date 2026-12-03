@@ -33,3 +33,6 @@ discovered_by = MGD
 discovered_by = TER
 discovered_by = TID
 is_city = no
+add_core = INC
+owner = INC
+controller = INC

@@ -1,6 +1,6 @@
 #117 - Siena
-owner = SIE
-controller = SIE
+owner = MAK
+controller = MAK
 culture = tuscan
 religion = catholic
 hre = yes
@@ -10,8 +10,8 @@ trade_goods = glass
 base_manpower = 4
 capital = "Siena"
 is_city = yes
-add_core = SIE
 discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
+add_core = MAK

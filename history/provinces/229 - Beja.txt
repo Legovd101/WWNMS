@@ -1,6 +1,6 @@
 #229 - Baixo Alentejo
-owner = POR
-controller = POR
+owner = KON
+controller = KON
 culture = portugese
 religion = catholic
 capital = "Beja"
@@ -9,8 +9,8 @@ base_tax = 3
 base_production = 3
 base_manpower = 3
 is_city = yes
-add_core = POR
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = eastern
+add_core = KON

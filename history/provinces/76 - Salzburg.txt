@@ -1,6 +1,6 @@
 #76 - Salzburg
-owner = SLZ
-controller = SLZ
+owner = TIB
+controller = TIB
 culture = bavarian
 religion = catholic
 capital = "Salzburg"
@@ -10,9 +10,9 @@ base_tax = 5
 base_production = 5
 base_manpower = 4
 is_city = yes
-add_core = SLZ
 center_of_trade = 1
 discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = TIB

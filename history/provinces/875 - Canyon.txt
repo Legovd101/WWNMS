@@ -13,3 +13,6 @@ tribal_owner = NAH
 # Francisco Vásquez de Coronado
 discovered_by = north_american
 is_city = no
+add_core = ITA
+owner = ITA
+controller = ITA

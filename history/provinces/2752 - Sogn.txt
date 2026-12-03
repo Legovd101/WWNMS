@@ -1,7 +1,6 @@
 #Romsdal
-owner = NOR
-controller = NOR
-add_core = NOR
+owner = HDA
+controller = HDA
 culture = norwegian
 religion = catholic
 base_tax = 1
@@ -12,3 +11,4 @@ is_city = yes
 capital = "Molde"
 discovered_by = western
 discovered_by = eastern
+add_core = HDA

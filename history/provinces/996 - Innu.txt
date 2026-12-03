@@ -12,3 +12,6 @@ native_hostileness = 8
 tribal_owner = INN
 discovered_by = north_american
 is_city = no
+add_core = GUJ
+owner = GUJ
+controller = GUJ

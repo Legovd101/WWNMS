@@ -1,6 +1,6 @@
 # No previous file for Tzul
-owner = ITZ
-controller = ITZ
+owner = HUN
+controller = HUN
 culture = putun
 religion = mesoamerican_religion
 capital = "Tute"
@@ -9,5 +9,5 @@ base_tax = 2
 base_production = 2
 base_manpower = 1
 is_city = yes
-add_core = ITZ
 discovered_by = mesoamerican
+add_core = HUN

@@ -1,7 +1,6 @@
 #222 - Almería
-owner = GRA#Mustapha Sa'd King of Granada
-controller = GRA
-add_core = GRA
+owner = KON#Mustapha Sa'd King of Granada
+controller = KON
 culture = andalucian
 religion = sunni
 base_tax = 2
@@ -14,3 +13,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
+add_core = KON

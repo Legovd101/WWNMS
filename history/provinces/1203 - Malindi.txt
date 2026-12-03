@@ -1,7 +1,6 @@
 #1203 - Malindi
-owner = MLI
-controller = MLI
-add_core = MLI
+owner = SCA
+controller = SCA
 culture = swahili
 religion = sunni
 capital = "Malindi"
@@ -17,3 +16,4 @@ discovered_by = ottoman
 discovered_by = central_african
 extra_cost = 8
 center_of_trade = 1
+add_core = SCA

@@ -1,7 +1,6 @@
 # 4751 - Cilli
-owner = CLI
-controller = CLI
-add_core = CLI
+owner = TIB
+controller = TIB
 culture = slovene
 religion = catholic
 base_tax = 3
@@ -20,3 +19,4 @@ discovered_by = CRI
 discovered_by = GOL
 discovered_by = AST
 discovered_by = QAS
+add_core = TIB

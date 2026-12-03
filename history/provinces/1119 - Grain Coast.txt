@@ -18,3 +18,6 @@ discovered_by = KBO
 discovered_by = OYO
 discovered_by = BEN
 is_city = no
+add_core = CAO
+owner = CAO
+controller = CAO

@@ -11,3 +11,6 @@ native_ferocity = 4
 native_hostileness = 3
 discovered_by = aboriginal_tech
 is_city = no
+add_core = CRI
+owner = CRI
+controller = CRI

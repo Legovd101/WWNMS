@@ -1,8 +1,7 @@
 # No previous file for Tehuantepec
 culture = zapotek
-owner = ZAP
-controller = ZAP
-add_core = ZAP
+owner = HUN
+controller = HUN
 is_city = yes
 religion = nahuatl
 capital = "Tehuantepec"
@@ -14,3 +13,4 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 2
 discovered_by = mesoamerican
+add_core = HUN

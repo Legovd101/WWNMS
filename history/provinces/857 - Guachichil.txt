@@ -1,7 +1,6 @@
 #857 - Guachichil
-owner = CCM
-controller = CCM
-add_core = CCM
+owner = DLH
+controller = DLH
 culture = chichimecan
 religion = animism
 capital = "Guachichil"
@@ -11,3 +10,4 @@ base_production = 1
 base_manpower = 1
 discovered_by = mesoamerican
 is_city = no
+add_core = DLH

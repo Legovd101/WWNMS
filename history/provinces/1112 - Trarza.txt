@@ -1,7 +1,6 @@
 #1112 - Trarza
-owner = JOL
-controller = JOL
-add_core = JOL
+owner = POL
+controller = POL
 is_city = yes
 culture = senegambian
 capital = "Awlil"
@@ -14,3 +13,4 @@ native_size = 50
 native_ferocity = 4
 native_hostileness = 9
 discovered_by = sub_saharan
+add_core = POL

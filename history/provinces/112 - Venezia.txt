@@ -1,6 +1,6 @@
 #112 - Venezia
-owner = VEN
-controller = VEN
+owner = TIB
+controller = TIB
 culture = venetian
 religion = catholic
 base_tax = 10
@@ -9,11 +9,11 @@ trade_goods = glass
 base_manpower = 5
 capital = "Venezia"
 is_city = yes# Estimated 
-add_core = VEN
 discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 24
 center_of_trade = 3
+add_core = TIB
 shipyard = yes

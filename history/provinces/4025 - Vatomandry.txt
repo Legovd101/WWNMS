@@ -1,7 +1,6 @@
 #4025 - Vatomandry
-owner = BTS
-controller = BTS
-add_core = BTS
+owner = AYU
+controller = AYU
 culture = madagasque
 religion = shamanism#Fetishism
 capital = "Vatomandry"
@@ -13,3 +12,4 @@ is_city = yes
 discovered_by = east_african
 extra_cost = 8
 center_of_trade = 1
+add_core = AYU

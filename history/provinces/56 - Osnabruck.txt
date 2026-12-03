@@ -1,6 +1,6 @@
 #56 - Osnabrück
-owner = MUN
-controller = MUN
+owner = ZNI
+controller = ZNI
 culture = hannoverian
 religion = catholic
 capital = "Osnabrück"
@@ -10,9 +10,9 @@ base_tax = 3
 base_production = 4
 base_manpower = 2
 is_city = yes
-add_core = MUN
 add_core = OSN
 discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = ZNI

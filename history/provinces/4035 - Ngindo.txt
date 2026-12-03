@@ -12,3 +12,6 @@ discovered_by = central_african
 discovered_by = east_african
 capital = "Ngindo"
 is_city = no
+add_core = SCA
+owner = SCA
+controller = SCA

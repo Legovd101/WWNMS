@@ -12,3 +12,6 @@ native_hostileness = 8
 tribal_owner = MSC
 discovered_by = north_american
 is_city = no
+add_core = ITA
+owner = ITA
+controller = ITA

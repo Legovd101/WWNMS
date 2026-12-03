@@ -1,7 +1,6 @@
 # 2243 - Termes
-owner = MAL
-controller = MAL
-add_core = MAL
+owner = POL
+controller = POL
 is_city = yes
 culture = soninke
 religion = sunni
@@ -15,3 +14,4 @@ native_hostileness = 9
 base_manpower = 1
 discovered_by = sub_saharan
 add_core = SOF
+add_core = POL

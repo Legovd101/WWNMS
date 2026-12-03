@@ -1,6 +1,6 @@
 # - Chimbote
-owner = CHM
-controller = CHM
+owner = LIT
+controller = LIT
 culture = chimuan
 religion = inti
 capital = "Chimbote"
@@ -9,7 +9,7 @@ base_tax = 1
 base_production = 1
 base_manpower = 1
 is_city = yes
-add_core = CHM
 discovered_by = CHM
 discovered_by = south_american
 discovered_by = andean
+add_core = LIT

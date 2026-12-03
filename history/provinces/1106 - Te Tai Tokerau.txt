@@ -1,7 +1,6 @@
 #1106 - Te Tai Tokerau
-add_core = TTT
-owner = TTT
-controller = TTT
+owner = CRI
+controller = CRI
 culture = maori
 religion = animism
 capital = "Whangarei"
@@ -11,3 +10,4 @@ base_tax = 4
 base_production = 4
 base_manpower = 2
 discovered_by = polynesian_tech
+add_core = CRI

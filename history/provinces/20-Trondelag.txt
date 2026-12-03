@@ -1,7 +1,6 @@
 #Tröndelag, incl. Trondheim, Frosta, Röros, Steinviksholm
-owner = NOR
-controller = NOR
-add_core = NOR
+owner = HDA
+controller = HDA
 culture = norwegian
 religion = catholic
 base_tax = 3
@@ -14,4 +13,5 @@ discovered_by = eastern
 discovered_by = western
 extra_cost = 8
 center_of_trade = 1
+add_core = HDA
 fort_15th = yes

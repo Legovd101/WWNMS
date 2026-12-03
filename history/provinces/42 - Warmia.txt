@@ -1,6 +1,6 @@
 #42 - Warmia
-owner = TEU
-controller = TEU
+owner = ZNI
+controller = ZNI
 capital = "Allenstein"
 culture = prussian
 religion = catholic
@@ -9,8 +9,8 @@ base_tax = 3
 base_production = 3
 base_manpower = 2
 is_city = yes
-add_core = TEU
 discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = ZNI

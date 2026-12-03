@@ -1,7 +1,6 @@
 #757 - Ilheus
-owner = TPQ
-controller = TPQ
-add_core = TPQ
+owner = JAP
+controller = JAP
 culture = tupinamba
 discovered_by = south_american
 religion = animism
@@ -14,3 +13,4 @@ base_manpower = 1
 native_size = 10
 native_ferocity = 1
 native_hostileness = 2
+add_core = JAP

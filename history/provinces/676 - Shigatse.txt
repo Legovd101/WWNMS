@@ -1,7 +1,6 @@
 #676 - U-Tsang
-owner = UTS
-controller = UTS
-add_core = UTS
+owner = HAW
+controller = HAW
 culture = tibetan
 religion = vajrayana
 capital = "Shigatse"
@@ -14,3 +13,4 @@ add_core = PHA
 discovered_by = chinese
 discovered_by = indian
 discovered_by = nomad_group
+add_core = HAW

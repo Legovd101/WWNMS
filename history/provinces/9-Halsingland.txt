@@ -1,7 +1,6 @@
 #Hälsingland-Gästrikland-Medelpad, from Gävle to Näs
-add_core = SWE
-owner = SWE
-controller = SWE
+owner = SAL
+controller = SAL
 culture = swedish
 religion = catholic
 base_tax = 2
@@ -12,3 +11,4 @@ capital = "Gävle"
 is_city = yes
 discovered_by = eastern
 discovered_by = western
+add_core = SAL

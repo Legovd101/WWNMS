@@ -1,6 +1,6 @@
 #602 - Chiang Rai
-owner = LNA
-controller = LNA
+owner = BLA
+controller = BLA
 culture = northern_thai
 religion = buddhism
 capital = "Chiang Rai"
@@ -9,6 +9,6 @@ base_tax = 5
 base_production = 4
 base_manpower = 3
 is_city = yes
-add_core = LNA
 discovered_by = chinese
 discovered_by = indian
+add_core = BLA

@@ -1,10 +1,9 @@
 #East Karelia
-owner = NOV
-controller = NOV
+owner = CCM
+controller = CCM
 capital = "Kem"
 culture = karelian
 religion = orthodox
-add_core = NOV
 add_core = KRL
 is_city = yes
 base_tax = 1
@@ -14,3 +13,4 @@ base_manpower = 1
 discovered_by = western
 discovered_by = eastern
 add_local_autonomy = 25
+add_core = CCM

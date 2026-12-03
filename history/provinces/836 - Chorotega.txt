@@ -13,3 +13,6 @@ native_hostileness = 5
 discovered_by = mesoamerican
 discovered_by = south_american
 is_city = no
+add_core = HUN
+owner = HUN
+controller = HUN

@@ -1,7 +1,6 @@
 #969 - Pocumtuk
-add_core = MAH
-owner = MAH
-controller = MAH
+owner = BEN
+controller = BEN
 culture = mahican
 religion = totemism
 capital = "Pocumtuk"
@@ -14,3 +13,4 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 4
 discovered_by = north_american
+add_core = BEN

@@ -1,6 +1,6 @@
 #832 - Tunja
-owner = MCA
-controller = MCA
+owner = KOR
+controller = KOR
 culture = muisca
 religion = inti
 capital = "Tunja"
@@ -9,7 +9,7 @@ trade_goods = salt
 base_tax = 5
 base_production = 5
 base_manpower = 2
-add_core = MCA
 discovered_by = south_american
 discovered_by = andean
 discovered_by = MCA
+add_core = KOR

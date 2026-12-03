@@ -1,7 +1,6 @@
 #Oplandene, incl. Hamar
-owner = NOR
-controller = NOR
-add_core = NOR
+owner = HDA
+controller = HDA
 culture = norwegian
 religion = catholic
 base_tax = 1
@@ -14,3 +13,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
+add_core = HDA

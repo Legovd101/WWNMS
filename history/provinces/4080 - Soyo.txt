@@ -1,6 +1,5 @@
-owner = KON
-controller = KON
-add_core = KON
+owner = BPR
+controller = BPR
 add_core = SYO
 culture = kongolese
 religion = shamanism#Fetishism
@@ -13,3 +12,4 @@ add_local_autonomy = 25
 is_city = yes
 discovered_by = central_african
 discovered_by = sub_saharan
+add_core = BPR

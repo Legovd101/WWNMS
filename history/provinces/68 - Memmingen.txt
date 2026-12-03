@@ -1,7 +1,6 @@
 #68 - Memmingen
-owner = MEM
-controller = MEM
-add_core = MEM
+owner = TIB
+controller = TIB
 culture = swabian
 religion = catholic
 hre = yes
@@ -15,3 +14,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = TIB

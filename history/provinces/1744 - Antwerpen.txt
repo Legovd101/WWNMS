@@ -1,7 +1,6 @@
 # 1744 Antwerp - Principal cities: Antwerp
-owner = BRB
-controller = BRB
-add_core = BRB
+owner = MIN
+controller = MIN
 is_city = yes
 capital = "Antwerp"
 hre = yes
@@ -17,4 +16,5 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 16
 center_of_trade = 2
+add_core = MIN
 fort_15th = yes

@@ -1,7 +1,6 @@
 #1146 - Ife
-owner = OYO
-controller = OYO
-add_core = OYO
+owner = CAO
+controller = CAO
 culture = yorumba
 religion = shamanism#Fetishism
 capital = "Ife Ile"
@@ -12,3 +11,4 @@ base_tax = 3
 base_production = 3
 add_province_triggered_modifier = city_of_401_deities
 discovered_by = sub_saharan
+add_core = CAO

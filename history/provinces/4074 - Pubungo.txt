@@ -1,7 +1,6 @@
 #Pubungo
-owner = BNY
-controller = BNY
-add_core = BNY
+owner = MAY
+controller = MAY
 culture = acholi
 religion = shamanism#Fetishism
 capital = "Pubungo"
@@ -11,3 +10,4 @@ base_production = 1
 base_manpower = 2
 is_city = yes
 discovered_by = central_african
+add_core = MAY

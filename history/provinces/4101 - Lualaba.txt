@@ -1,6 +1,5 @@
-owner = KZB
-controller = KZB
-add_core = KZB
+owner = MAY
+controller = MAY
 culture = luba
 religion = shamanism#Fetishism
 capital = "Kazembe Lualaba"
@@ -10,3 +9,4 @@ base_production = 3
 base_manpower = 2
 is_city = yes
 discovered_by = central_african
+add_core = MAY

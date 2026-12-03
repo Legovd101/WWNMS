@@ -1,7 +1,6 @@
 #1145 - Nupe
-owner = NUP
-controller = NUP
-add_core = NUP
+owner = CAO
+controller = CAO
 is_city = yes
 culture = nupe
 religion = shamanism#Fetishism
@@ -14,3 +13,4 @@ native_size = 40
 native_ferocity = 4
 native_hostileness = 9
 discovered_by = sub_saharan
+add_core = CAO

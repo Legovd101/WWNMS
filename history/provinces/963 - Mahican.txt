@@ -12,3 +12,6 @@ native_hostileness = 4
 tribal_owner = MAH
 discovered_by = north_american
 is_city = no
+add_core = BEN
+owner = BEN
+controller = BEN

@@ -1,8 +1,7 @@
 #854 - Sayultecas
 culture = tepic
-owner = XAL
-controller = XAL
-add_core = XAL
+owner = DLH
+controller = DLH
 is_city = yes
 religion = nahuatl
 capital = "Sayultecas"
@@ -16,3 +15,4 @@ native_hostileness = 5
 discovered_by = mesoamerican
 extra_cost = 8
 center_of_trade = 1
+add_core = DLH

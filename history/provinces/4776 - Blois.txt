@@ -1,5 +1,5 @@
-owner = FRA
-controller = FRA
+owner = MIN
+controller = MIN
 capital = "Blois"
 is_city = yes
 culture = cosmopolitan_french
@@ -13,3 +13,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = MIN

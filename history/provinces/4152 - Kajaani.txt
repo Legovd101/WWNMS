@@ -1,7 +1,6 @@
 #4152 - Kuusamo incl Maanselkä and Kitka
-owner = SWE
-controller = SWE
-add_core = SWE
+owner = CCM
+controller = CCM
 add_core = SMI
 culture = sapmi
 religion = catholic
@@ -14,3 +13,4 @@ capital = "Maanselkä"
 is_city = yes
 discovered_by = eastern
 discovered_by = western
+add_core = CCM

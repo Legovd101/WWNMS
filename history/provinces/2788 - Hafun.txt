@@ -1,7 +1,6 @@
 #2788 - Hafun
-owner = MRE
-controller = MRE
-add_core = MRE
+owner = GER
+controller = GER
 add_core = MJE
 culture = somali
 religion = sunni
@@ -15,3 +14,4 @@ discovered_by = east_african
 discovered_by = indian
 discovered_by = muslim
 discovered_by = ottoman
+add_core = GER

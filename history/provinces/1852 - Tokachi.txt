@@ -2,9 +2,8 @@
 latent_trade_goods = { 
 	coal 
 }
-owner = ANU
-controller = ANU
-add_core = ANU
+owner = PER
+controller = PER
 is_city = yes
 culture = ainu
 religion = animism
@@ -56,3 +55,4 @@ discovered_by = TTI
 discovered_by = ASK
 discovered_by = NVK
 discovered_by = NHX
+add_core = PER

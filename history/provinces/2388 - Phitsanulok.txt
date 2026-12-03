@@ -1,6 +1,6 @@
 #2388 - Phitsanulok
-owner = SUK
-controller = SUK
+owner = KBO
+controller = KBO
 culture = central_thai
 religion = buddhism
 capital = "Phitsanulok"
@@ -10,6 +10,6 @@ base_production = 4
 base_manpower = 3
 is_city = yes
 add_core = AYU
-add_core = SUK
 discovered_by = chinese
 discovered_by = indian
+add_core = KBO

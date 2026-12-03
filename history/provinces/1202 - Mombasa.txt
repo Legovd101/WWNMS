@@ -1,7 +1,6 @@
 #1202 - Mombasa
-owner = MBA
-controller = MBA
-add_core = MBA
+owner = SCA
+controller = SCA
 culture = swahili
 religion = sunni
 capital = "Mombasa"
@@ -17,3 +16,4 @@ discovered_by = ottoman
 discovered_by = central_african
 extra_cost = 16
 center_of_trade = 2
+add_core = SCA

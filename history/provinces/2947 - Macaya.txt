@@ -1,7 +1,6 @@
 # - Macaya
-owner = CLA
-controller = CLA
-add_core = CLA
+owner = LIT
+controller = LIT
 is_city = yes
 discovered_by = south_american
 discovered_by = andean
@@ -12,3 +11,4 @@ trade_goods = grain
 base_tax = 2
 base_production = 2
 base_manpower = 1
+add_core = LIT

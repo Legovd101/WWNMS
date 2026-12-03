@@ -1,7 +1,6 @@
 #1150 - Zamfara
-owner = ZZZ
-controller = ZZZ
-add_core = ZZZ
+owner = SEN
+controller = SEN
 culture = hausa
 is_city = yes
 base_manpower = 1
@@ -11,3 +10,4 @@ trade_goods = grain
 base_tax = 3
 base_production = 3
 discovered_by = sub_saharan
+add_core = SEN

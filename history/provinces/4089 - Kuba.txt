@@ -1,6 +1,5 @@
-owner = KUB
-controller = KUB
-add_core = KUB
+owner = BPR
+controller = BPR
 culture = kuba
 religion = shamanism#Fetishism
 capital = "Kuba"
@@ -12,3 +11,4 @@ is_city = yes
 discovered_by = central_african
 extra_cost = 8
 center_of_trade = 1
+add_core = BPR

@@ -13,3 +13,6 @@ tribal_owner = LIP
 discovered_by = mesoamerican
 discovered_by = north_american
 is_city = no
+add_core = ITA
+owner = ITA
+controller = ITA

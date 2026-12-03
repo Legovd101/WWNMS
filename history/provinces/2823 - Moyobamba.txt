@@ -1,6 +1,6 @@
 # - Moyobamba
-owner = CYA
-controller = CYA
+owner = LIT
+controller = LIT
 culture = chachapoyan
 religion = inti
 capital = "Moyobamba"
@@ -9,7 +9,7 @@ base_tax = 1
 base_production = 1
 base_manpower = 1
 is_city = yes
-add_core = CYA
 discovered_by = south_american
 discovered_by = andean
 discovered_by = CHM
+add_core = LIT

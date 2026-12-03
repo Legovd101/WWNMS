@@ -1,7 +1,6 @@
 #Dorpat
-owner = LIV
-controller = LIV
-add_core = LIV
+owner = SOM
+controller = SOM
 add_core = LTG
 add_core = EST
 culture = estonian
@@ -19,3 +18,4 @@ discovered_by = AST
 discovered_by = QAS
 discovered_by = western
 discovered_by = eastern
+add_core = SOM

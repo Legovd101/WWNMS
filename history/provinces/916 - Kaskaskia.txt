@@ -1,7 +1,6 @@
 #916 - Kaskaskia
-owner = KSK
-controller = KSK
-add_core = KSK
+owner = DAI
+controller = DAI
 is_city = yes
 culture = illini
 religion = totemism
@@ -14,3 +13,4 @@ native_size = 10
 native_ferocity = 1
 native_hostileness = 0
 discovered_by = north_american
+add_core = DAI

@@ -1,7 +1,6 @@
 #4869 - Peerapper
-add_core = PLW
-owner = PLW
-controller = PLW
+owner = CRI
+controller = CRI
 culture = palawa
 religion = dreamtime
 capital = "Peerapper"
@@ -14,3 +13,4 @@ native_size = 6
 native_ferocity = 6
 native_hostileness = 9
 discovered_by = aboriginal_tech
+add_core = CRI

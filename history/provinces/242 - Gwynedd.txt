@@ -1,6 +1,6 @@
 #242 - Gwynedd
-owner = ENG
-controller = ENG
+owner = VIJ
+controller = VIJ
 culture = welsh
 religion = catholic
 base_tax = 2
@@ -9,9 +9,9 @@ trade_goods = livestock
 base_manpower = 1
 capital = "Caernarvon"
 is_city = yes
-add_core = ENG
 add_core = WLS
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = eastern
+add_core = VIJ

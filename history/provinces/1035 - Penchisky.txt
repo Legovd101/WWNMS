@@ -1,7 +1,6 @@
 #1035 - Penchisky
-owner = CHU
-controller = CHU
-add_core = CHU
+owner = PER
+controller = PER
 culture = kamchatkan
 religion = tengri_pagan_reformed
 capital = "Penzhinsky"
@@ -18,3 +17,4 @@ discovered_by = CHU
 discovered_by = CHV
 discovered_by = KMC
 is_city = no
+add_core = PER

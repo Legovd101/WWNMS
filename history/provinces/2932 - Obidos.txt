@@ -1,7 +1,6 @@
 # - Waddai
-owner = WAD
-controller = WAD
-add_core = WAD
+owner = SEN
+controller = SEN
 culture = tunjur
 religion = shamanism#Fetishism
 capital = "Ouara"
@@ -14,3 +13,4 @@ base_production = 1
 base_manpower = 1
 discovered_by = sub_saharan
 is_city = no
+add_core = SEN

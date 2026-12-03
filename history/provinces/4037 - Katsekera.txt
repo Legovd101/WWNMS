@@ -1,7 +1,6 @@
 #Katsekera
-owner = MRA
-controller = MRA
-add_core = MRA
+owner = AYU
+controller = AYU
 culture = nyasa
 religion = shamanism#Fetishism
 capital = "Katsekera"
@@ -11,3 +10,4 @@ trade_goods = ivory
 base_tax = 2
 base_production = 3
 discovered_by = central_african
+add_core = AYU

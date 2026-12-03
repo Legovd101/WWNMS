@@ -14,3 +14,6 @@ discovered_by = sub_saharan
 extra_cost = 8
 center_of_trade = 1
 is_city = no
+add_core = CAO
+owner = CAO
+controller = CAO

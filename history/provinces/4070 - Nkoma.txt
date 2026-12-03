@@ -1,7 +1,6 @@
 #Nkoma
-owner = BUU
-controller = BUU
-add_core = BUU
+owner = MAY
+controller = MAY
 culture = rwandan
 religion = shamanism#Fetishism
 capital = "Nkoma"
@@ -11,3 +10,4 @@ base_production = 3
 base_manpower = 3
 is_city = yes
 discovered_by = central_african
+add_core = MAY

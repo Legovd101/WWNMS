@@ -1,6 +1,5 @@
-owner = BON
-controller = BON
-add_core = BON
+owner = CAO
+controller = CAO
 is_city = yes
 culture = aka
 religion = shamanism#Fetishism
@@ -10,3 +9,4 @@ base_tax = 3
 base_production = 3
 base_manpower = 1
 discovered_by = sub_saharan
+add_core = CAO

@@ -1,7 +1,6 @@
 # No previous file for Chickamauga
-owner = SAT
-controller = SAT
-add_core = SAT
+owner = GMI
+controller = GMI
 culture = creek
 religion = totemism
 capital = "Atali"
@@ -14,3 +13,4 @@ native_ferocity = 1
 native_hostileness = 2
 discovered_by = north_american
 is_city = no
+add_core = GMI

@@ -1,7 +1,6 @@
 #1122 - Konian
-owner = MAL
-controller = MAL
-add_core = MAL
+owner = CAO
+controller = CAO
 is_city = yes
 culture = dyola
 religion = shamanism#Fetishism
@@ -15,3 +14,4 @@ native_hostileness = 9
 base_manpower = 1
 discovered_by = sub_saharan
 add_local_autonomy = 25
+add_core = CAO

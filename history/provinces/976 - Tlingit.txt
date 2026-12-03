@@ -12,3 +12,6 @@ native_hostileness = 3
 tribal_owner = HDA
 discovered_by = north_american
 is_city = no
+add_core = RUS
+owner = RUS
+controller = RUS

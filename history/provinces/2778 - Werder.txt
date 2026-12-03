@@ -1,7 +1,6 @@
 #2778 - Werder
-owner = MRE
-controller = MRE
-add_core = MRE
+owner = GUA
+controller = GUA
 add_core = OGD
 culture = somali
 religion = sunni
@@ -15,3 +14,4 @@ discovered_by = east_african
 discovered_by = indian
 discovered_by = muslim
 discovered_by = ottoman
+add_core = GUA

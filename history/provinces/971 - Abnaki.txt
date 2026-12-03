@@ -1,7 +1,6 @@
 #971 - Abnaki
-add_core = PEN
-owner = PEN
-controller = PEN
+owner = BEN
+controller = BEN
 culture = abenaki
 religion = totemism
 capital = "Abnaki"
@@ -14,3 +13,4 @@ native_size = 15
 native_ferocity = 3
 native_hostileness = 8
 discovered_by = north_american
+add_core = BEN

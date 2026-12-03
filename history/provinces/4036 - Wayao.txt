@@ -12,3 +12,6 @@ capital = "Wayao"
 discovered_by = east_african
 discovered_by = central_african
 is_city = no
+add_core = SCA
+owner = SCA
+controller = SCA

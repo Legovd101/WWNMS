@@ -1,6 +1,6 @@
 #808 - Cuzco
-owner = CSU
-controller = CSU
+owner = LIT
+controller = LIT
 culture = inca
 religion = inti
 capital = "Cuzco"
@@ -9,9 +9,9 @@ base_tax = 6
 base_production = 6
 base_manpower = 2
 is_city = yes
-add_core = CSU
 discovered_by = south_american
 discovered_by = andean
 extra_cost = 8
 center_of_trade = 1
+add_core = LIT
 fort_15th = yes

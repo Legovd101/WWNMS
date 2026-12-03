@@ -1,8 +1,7 @@
 #60 - Lausitz
-owner = BOH
-controller = BOH
+owner = ZNI
+controller = ZNI
 add_core = SOR
-add_core = BOH
 capital = "Budyšín"
 culture = sorbian
 religion = catholic
@@ -21,3 +20,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = ZNI

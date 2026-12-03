@@ -1,7 +1,6 @@
 #839 - Pipil
-owner = CHT
-controller = CHT
-add_core = CHT
+owner = HUN
+controller = HUN
 is_city = yes
 culture = highland_mayan
 religion = mesoamerican_religion
@@ -17,3 +16,4 @@ discovered_by = MAY
 discovered_by = ZAP
 discovered_by = AZT
 discovered_by = mesoamerican
+add_core = HUN

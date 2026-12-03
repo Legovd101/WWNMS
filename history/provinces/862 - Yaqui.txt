@@ -1,7 +1,6 @@
 #862 - Yaqui
-owner = YAQ
-controller = YAQ
-add_core = YAQ
+owner = ITA
+controller = ITA
 is_city = yes
 culture = piman
 religion = totemism
@@ -15,3 +14,4 @@ native_ferocity = 1
 native_hostileness = 5
 discovered_by = north_american
 discovered_by = mesoamerican
+add_core = ITA

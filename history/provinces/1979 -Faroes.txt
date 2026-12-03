@@ -1,6 +1,6 @@
 #1979 - Färöarna
-owner = NOR
-controller = NOR
+owner = HDA
+controller = HDA
 culture = icelandic
 religion = catholic
 base_tax = 1
@@ -9,5 +9,5 @@ base_manpower = 1
 trade_goods = fish
 capital = "Torshavn"
 is_city = yes
-add_core = NOR
 discovered_by = western
+add_core = HDA

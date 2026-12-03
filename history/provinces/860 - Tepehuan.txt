@@ -12,3 +12,6 @@ native_hostileness = 5
 discovered_by = north_american
 discovered_by = mesoamerican
 is_city = no
+add_core = DLH
+owner = DLH
+controller = DLH

@@ -1,7 +1,6 @@
 #1160 - Mandara
-owner = KBO
-controller = KBO
-add_core = KBO
+owner = SEN
+controller = SEN
 culture = kanuri
 religion = shamanism#Fetishism
 capital = "Wandala"
@@ -11,3 +10,4 @@ trade_goods = tropical_wood
 base_tax = 1
 base_production = 1
 discovered_by = sub_saharan
+add_core = SEN

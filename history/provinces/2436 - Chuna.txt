@@ -10,3 +10,6 @@ native_size = 4
 native_ferocity = 1
 native_hostileness = 3
 is_city = no
+add_core = NAH
+owner = NAH
+controller = NAH

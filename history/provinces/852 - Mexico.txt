@@ -1,7 +1,6 @@
 #852 - Mexico
-owner = AZT
-controller = AZT
-add_core = AZT
+owner = DLH
+controller = DLH
 culture = aztek
 religion = nahuatl
 capital = "Tenochtitlan"
@@ -15,4 +14,5 @@ discovered_by = MAY
 discovered_by = ZAP
 extra_cost = 8
 center_of_trade = 1
+add_core = DLH
 fort_15th = yes

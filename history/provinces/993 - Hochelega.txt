@@ -1,7 +1,6 @@
 #993 - Hochelega
-owner = OSH
-controller = OSH
-add_core = OSH
+owner = GUJ
+controller = GUJ
 is_city = yes
 culture = laurentian
 religion = totemism
@@ -16,3 +15,4 @@ native_hostileness = 6
 discovered_by = north_american
 extra_cost = 8
 center_of_trade = 1
+add_core = GUJ

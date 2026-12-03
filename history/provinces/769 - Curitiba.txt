@@ -11,3 +11,6 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 2
 is_city = no
+add_core = JAP
+owner = JAP
+controller = JAP

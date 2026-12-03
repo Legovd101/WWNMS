@@ -1,7 +1,6 @@
 #794 - Jujuy
-owner = CCQ
-controller = CCQ
-add_core = CCQ
+owner = SIO
+controller = SIO
 culture = diaguita
 discovered_by = south_american
 discovered_by = andean
@@ -17,3 +16,4 @@ base_production = 3
 base_manpower = 1
 extra_cost = 8
 center_of_trade = 1
+add_core = SIO

@@ -16,3 +16,6 @@ native_ferocity = 1
 native_hostileness = 2
 discovered_by = mesoamerican
 is_city = no
+add_core = DLH
+owner = DLH
+controller = DLH

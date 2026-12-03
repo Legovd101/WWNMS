@@ -1,7 +1,6 @@
 #273 - Latgalia / Inflanty Duchy
-owner = LIV
-controller = LIV
-add_core = LIV
+owner = SOM
+controller = SOM
 add_core = LTG
 culture = latvian
 religion = catholic
@@ -18,4 +17,5 @@ discovered_by = AST
 discovered_by = QAS
 discovered_by = western
 discovered_by = eastern
+add_core = SOM
 fort_15th = yes

@@ -11,3 +11,6 @@ base_production = 1
 base_manpower = 1
 discovered_by = east_african
 is_city = no
+add_core = SCA
+owner = SCA
+controller = SCA

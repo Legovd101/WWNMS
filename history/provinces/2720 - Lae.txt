@@ -10,3 +10,6 @@ native_size = 40
 native_ferocity = 6
 native_hostileness = 4
 is_city = no
+add_core = CRI
+owner = CRI
+controller = CRI

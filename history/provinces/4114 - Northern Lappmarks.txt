@@ -13,3 +13,6 @@ native_ferocity = 2
 discovered_by = eastern
 discovered_by = western
 is_city = no
+add_core = CCM
+owner = CCM
+controller = CCM

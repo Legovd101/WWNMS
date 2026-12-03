@@ -1,7 +1,6 @@
 #1196 - Kilwa
-owner = ZAN
-controller = ZAN
-add_core = ZAN
+owner = SCA
+controller = SCA
 culture = swahili
 religion = sunni
 capital = "Kilwa Kisiwani"
@@ -17,3 +16,4 @@ discovered_by = ottoman
 discovered_by = central_african
 extra_cost = 8
 center_of_trade = 1
+add_core = SCA

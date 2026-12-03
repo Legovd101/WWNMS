@@ -10,3 +10,6 @@ native_hostileness = 0
 religion = animism
 culture = berber
 is_city = no
+add_core = KON
+owner = KON
+controller = KON

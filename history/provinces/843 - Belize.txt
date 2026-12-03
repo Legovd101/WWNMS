@@ -1,6 +1,6 @@
 #843 - Belize
-owner = CTM
-controller = CTM
+owner = FRA
+controller = FRA
 culture = yucatec
 religion = mesoamerican_religion
 capital = "Chactemal"
@@ -10,5 +10,5 @@ base_production = 4
 base_manpower = 1
 is_city = yes
 add_local_autonomy = 25
-add_core = CTM
 discovered_by = mesoamerican
+add_core = FRA

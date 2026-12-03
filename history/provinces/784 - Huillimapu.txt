@@ -1,7 +1,6 @@
 #784 - Huillimapu
-owner = MPC
-controller = MPC
-add_core = MPC
+owner = ARM
+controller = ARM
 culture = mapuche
 discovered_by = south_american
 religion = animism
@@ -14,3 +13,4 @@ base_manpower = 1
 native_size = 10
 native_ferocity = 2
 native_hostileness = 9
+add_core = ARM

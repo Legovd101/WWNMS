@@ -16,3 +16,6 @@ discovered_by = KON
 discovered_by = NDO
 discovered_by = LOA
 is_city = no
+add_core = SEN
+owner = SEN
+controller = SEN
