@@ -1,4 +1,4 @@
-culture = bemba
+culture = mayan
 religion = shamanism#Fetishism
 trade_goods = unknown
 capital = "Bemba"

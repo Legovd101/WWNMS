@@ -1,5 +1,5 @@
 #2718 - Fak-Fak
-culture = papuan
+culture = nogaybak
 religion = animism
 capital = "Fak-Fak"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #4459 - Saugor
 owner = NTZ
 controller = NTZ
-culture = gondi
+culture = yoron
 religion = hinduism
 capital = "Saugor"
 trade_goods = grain

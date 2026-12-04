@@ -1,7 +1,7 @@
 # - Manikya
 owner = AYU
 controller = AYU
-culture = shona
+culture = lao
 religion = shamanism
 capital = "Masakesa"
 is_city = yes

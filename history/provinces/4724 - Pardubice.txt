@@ -1,7 +1,7 @@
 owner = ZNI
 controller = ZNI
 capital = "Chlumec"
-culture = czech
+culture = pueblo
 religion = hussite
 trade_goods = grain
 hre = yes

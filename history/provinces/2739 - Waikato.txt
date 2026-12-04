@@ -1,7 +1,7 @@
 #2740 - Waikato
 owner = CRI
 controller = CRI
-culture = maori
+culture = crimean
 religion = animism
 capital = "Kirikiriroa"
 is_city = yes

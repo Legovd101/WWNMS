@@ -1,6 +1,6 @@
 owner = TIB
 controller = TIB
-culture = swiss
+culture = bai
 religion = catholic
 capital = "Illanz"
 trade_goods = livestock

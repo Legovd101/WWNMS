@@ -1,7 +1,7 @@
 #2414 - Azaraba
 owner = GBR
 controller = GBR
-culture = crimean
+culture = cornish
 religion = sunni
 base_tax = 3
 base_production = 3

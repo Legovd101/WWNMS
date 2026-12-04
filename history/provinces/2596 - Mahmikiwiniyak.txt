@@ -2,7 +2,7 @@
 owner = RUS
 controller = RUS
 is_city = yes
-culture = plains_cree
+culture = novgorodian
 religion = totemism
 capital = "Mahmikiwiniyak"
 trade_goods = unknown

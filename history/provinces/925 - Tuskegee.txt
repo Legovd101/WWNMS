@@ -1,7 +1,7 @@
 #925 - Tuskegee
 owner = GMI
 controller = GMI
-culture = creek
+culture = gamilaraay
 religion = totemism
 capital = "Tuskegee"
 trade_goods = cotton

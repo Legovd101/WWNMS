@@ -1,7 +1,7 @@
 #2396 - Mong Kawng
 owner = KHA
 controller = KHA
-culture = kachin
+culture = chahar
 religion = buddhism
 capital = "Mong Kawng"
 trade_goods = gems

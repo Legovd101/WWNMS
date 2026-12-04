@@ -1,7 +1,7 @@
 #2744 - Nyeongbyeon
 owner = ZIM
 controller = ZIM
-culture = korean
+culture = nyasa
 religion = confucianism
 capital = "Yeongbyeon"
 trade_goods = naval_supplies

@@ -1,7 +1,7 @@
 #2032 - Malenadu
 owner = CAD
 controller = CAD
-culture = kannada
+culture = wichita
 religion = hinduism
 capital = "Ikkeri"
 trade_goods = coffee

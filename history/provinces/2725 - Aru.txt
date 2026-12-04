@@ -1,5 +1,5 @@
 #2725 - Aru
-culture = moluccan
+culture = nogaybak
 religion = animism
 capital = "Aru"
 trade_goods = unknown

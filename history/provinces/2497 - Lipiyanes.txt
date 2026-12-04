@@ -1,5 +1,5 @@
 # No previous file for Lipiyanes
-culture = lipan
+culture = neapolitan
 religion = totemism
 capital = "Lipiyanes"
 trade_goods = unknown

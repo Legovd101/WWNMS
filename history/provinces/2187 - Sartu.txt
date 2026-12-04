@@ -1,7 +1,7 @@
 # 2187 - Sartu
 owner = PER
 controller = PER
-culture = chahar
+culture = khorasani
 religion = tengri_pagan_reformed
 capital = "Sartu"
 trade_goods = livestock

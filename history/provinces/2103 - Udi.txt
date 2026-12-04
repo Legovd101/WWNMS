@@ -1,7 +1,7 @@
 # 2103 - Udi
 owner = NAH
 controller = NAH
-culture = evenk
+culture = navajo
 religion = tengri_pagan_reformed
 capital = "Udi"
 trade_goods = fur

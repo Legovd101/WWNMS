@@ -1,5 +1,5 @@
 #4850 - Biri
-culture = paman
+culture = kazani
 religion = dreamtime
 capital = "Biri"
 base_manpower = 1

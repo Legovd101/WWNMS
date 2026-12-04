@@ -1,5 +1,5 @@
 #1043 - Okhotsk
-culture = yakut
+culture = persian
 religion = tengri_pagan_reformed
 capital = "Okhotsk"
 trade_goods = unknown

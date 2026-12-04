@@ -1,5 +1,5 @@
 #1162 - Wukari
-culture = jukun
+culture = iroquois
 religion = shamanism#Fetishism
 capital = "Wukari"
 trade_goods = unknown

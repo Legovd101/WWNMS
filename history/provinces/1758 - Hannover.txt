@@ -1,7 +1,7 @@
 #1758 - Hannover
 owner = ZNI
 controller = ZNI
-culture = lower_saxon
+culture = kiowa
 religion = catholic
 capital = "Hannover"
 trade_goods = cloth

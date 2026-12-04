@@ -1,5 +1,5 @@
 # - Rio Contas
-culture = tupinamba
+culture = togoku
 discovered_by = south_american
 religion = animism
 capital = "Rio de Contas"

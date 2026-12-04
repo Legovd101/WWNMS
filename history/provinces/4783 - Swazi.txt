@@ -1,5 +1,5 @@
 #9002 - Swazi
-culture = nguni
+culture = shan
 religion = shamanism#Fetishism
 capital = "Mbabane"
 trade_goods = unknown

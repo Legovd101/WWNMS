@@ -1,5 +1,5 @@
 #2442 - Ust-Kut
-culture = buryat
+culture = apache
 religion = tengri_pagan_reformed
 capital = "Ust-Kut"
 trade_goods = unknown

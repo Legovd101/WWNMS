@@ -1,7 +1,7 @@
 #813 - Cajamarca
 owner = PRM
 controller = PRM
-culture = inca
+culture = ostyaki
 religion = inti
 capital = "Cajamarca"
 trade_goods = cocoa

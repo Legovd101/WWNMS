@@ -1,5 +1,5 @@
 # No previous file for Mocama
-culture = yamasee
+culture = paman
 religion = totemism
 capital = "Mocama"
 trade_goods = unknown

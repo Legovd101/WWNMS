@@ -1,7 +1,7 @@
 #1099 - Socotra
 owner = GER
 controller = GER
-culture = mahri_culture
+culture = gothic_ger
 religion = coptic
 capital = "Suqutra"
 trade_goods = fish

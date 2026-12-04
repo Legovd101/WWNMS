@@ -1,7 +1,7 @@
 #162 - Zemplén
 owner = MSA
 controller = MSA
-culture = slovak
+culture = nusa_tenggara
 religion = catholic
 capital = "Kassa"
 trade_goods = grain

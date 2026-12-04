@@ -1,7 +1,7 @@
 #4393 - Arbil
 owner = MIS
 controller = MIS
-culture = kurdish
+culture = cara
 religion = sunni
 capital = "Arbil"
 trade_goods = cloth

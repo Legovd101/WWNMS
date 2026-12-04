@@ -1,7 +1,7 @@
 #2762 - Damot
 owner = GER
 controller = GER
-culture = amhara
+culture = bavarian
 religion = coptic
 capital = "Nekemte"
 is_city = yes

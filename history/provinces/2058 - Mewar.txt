@@ -1,7 +1,7 @@
 #2058 - Mewar (Kotharia/Udaipur)
 owner = NTZ
 controller = NTZ
-culture = rajput
+culture = creek
 religion = hinduism
 capital = "Kotharia"
 trade_goods = gold#trade_goods = coper #Zink and Silver mines

@@ -1,7 +1,7 @@
 #578 - Roh
 owner = IRE
 controller = IRE
-culture = afghani
+culture = highland_scottish
 religion = sunni
 capital = "Peshawar"
 trade_goods = livestock

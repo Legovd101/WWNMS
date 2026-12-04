@@ -1,6 +1,6 @@
 owner = BPR
 controller = BPR
-culture = kuba
+culture = kachin
 religion = shamanism#Fetishism
 capital = "Kuba"
 trade_goods = cloth

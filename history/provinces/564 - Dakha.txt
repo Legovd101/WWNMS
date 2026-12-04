@@ -1,7 +1,7 @@
 #564 - Dakha
 owner = SER
 controller = SER
-culture = bengali
+culture = serbian
 religion = hinduism
 capital = "Dakha"
 trade_goods = cloth

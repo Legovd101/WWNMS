@@ -1,5 +1,5 @@
 #2801 - Medwa
-culture = tunjur
+culture = swabian
 religion = shamanism#Fetishism
 capital = "Medowa"
 add_core = DAR

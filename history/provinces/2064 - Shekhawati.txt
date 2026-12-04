@@ -1,7 +1,7 @@
 #2064 - Shekhawati
 owner = CUA
 controller = CUA
-culture = rajput
+culture = charruan
 religion = hinduism
 capital = "Sikar"
 trade_goods = copper#Khetri

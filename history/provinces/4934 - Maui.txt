@@ -1,7 +1,7 @@
 #4934 - Maui
 owner = CRI
 controller = CRI
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Lahaina"
 is_city = yes

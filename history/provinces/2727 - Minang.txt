@@ -1,5 +1,5 @@
 #2727 - Minang
-culture = nyoongah
+culture = mishary
 religion = dreamtime
 capital = "Minang"
 trade_goods = unknown

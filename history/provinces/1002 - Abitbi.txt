@@ -1,5 +1,5 @@
 #1002 - Abitbi
-culture = algonquin
+culture = rajput
 religion = totemism
 capital = "Abitbi"
 trade_goods = unknown

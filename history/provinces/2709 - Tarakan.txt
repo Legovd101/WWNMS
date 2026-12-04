@@ -1,7 +1,7 @@
 #2709 - Tarakan
 owner = MAL
 controller = MAL
-culture = bornean
+culture = bozo
 religion = hinduism
 capital = "Tarakan"
 trade_goods = fish

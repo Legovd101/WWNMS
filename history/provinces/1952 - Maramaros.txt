@@ -1,7 +1,7 @@
 #1952 - Máramaros
 owner = MSA
 controller = MSA
-culture = ruthenian
+culture = nusa_tenggara
 religion = orthodox
 capital = "Huszt"
 trade_goods = naval_supplies

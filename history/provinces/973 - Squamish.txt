@@ -1,5 +1,5 @@
 #973 - Squamish
-culture = salish
+culture = ruthenian
 religion = totemism
 capital = "Squamish"
 trade_goods = unknown

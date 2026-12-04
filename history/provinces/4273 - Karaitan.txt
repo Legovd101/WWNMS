@@ -1,7 +1,7 @@
 #4273 - Karaitan
 owner = ZAP
 controller = ZAP
-culture = bedouin_arabic
+culture = tlapanec
 religion = sunni
 capital = "Kariatan"
 trade_goods = livestock

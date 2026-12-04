@@ -1,7 +1,7 @@
 #4410 - Kumari
 owner = GRE
 controller = GRE
-culture = malayalam
+culture = griko
 religion = hinduism
 capital = "Kumari"
 trade_goods = spices

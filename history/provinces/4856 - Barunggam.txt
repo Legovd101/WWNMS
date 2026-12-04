@@ -1,7 +1,7 @@
 #4656 - Barunggam
 owner = CRI
 controller = CRI
-culture = gamilaraay
+culture = kazani
 religion = dreamtime
 capital = "Barunggam"
 trade_goods = unknown

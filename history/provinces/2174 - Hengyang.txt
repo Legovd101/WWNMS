@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 add_core = CMI
-culture = xiang
+culture = oirats
 religion = animism
 capital = "Hengyang"
 trade_goods = gold

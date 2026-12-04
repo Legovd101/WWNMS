@@ -1,7 +1,7 @@
 # 2156 - Chaochow
 owner = KHA
 controller = KHA
-culture = chimin
+culture = turkmeni
 religion = confucianism
 capital = "Chaochow"
 trade_goods = chinaware

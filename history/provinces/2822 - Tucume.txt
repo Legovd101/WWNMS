@@ -1,7 +1,7 @@
 # - Tucume
 owner = PRM
 controller = PRM
-culture = chimuan
+culture = ostyaki
 religion = inti
 capital = "Tucume"
 trade_goods = cloth

@@ -1,7 +1,7 @@
 #596 - Malacca
 owner = GRE
 controller = GRE
-culture = malayan
+culture = greek
 religion = sunni
 capital = "Malacca"
 trade_goods = spices

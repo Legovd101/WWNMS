@@ -1,7 +1,7 @@
 #559 - Bundelkhand
 owner = NTZ
 controller = NTZ
-culture = vindhyan
+culture = yuchi
 religion = hinduism
 capital = "Jhansi"
 trade_goods = iron

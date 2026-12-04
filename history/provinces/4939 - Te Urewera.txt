@@ -1,7 +1,7 @@
 #4939 - Te Urewera
 owner = CRI
 controller = CRI
-culture = maori
+culture = crimean
 religion = animism
 capital = "Tauwhare"
 is_city = yes

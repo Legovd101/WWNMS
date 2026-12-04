@@ -1,5 +1,5 @@
 #983 - Epekwitk
-culture = mikmaq
+culture = saurashtri
 religion = totemism
 capital = "Epekwitk"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #432 - Kerman
 owner = SPA
 controller = SPA
-culture = persian
+culture = castillian
 religion = sunni
 capital = "Kerman"
 trade_goods = paper

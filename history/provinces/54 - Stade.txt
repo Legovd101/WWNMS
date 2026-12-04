@@ -1,7 +1,7 @@
 #54 - Stade
 owner = ZNI
 controller = ZNI
-culture = lower_saxon
+culture = kiowa
 religion = catholic
 capital = "Stade"
 trade_goods = fish

@@ -1,7 +1,7 @@
 #4158 - Janjero
 owner = GER
 controller = GER
-culture = sidamo
+culture = bavarian
 religion = shamanism
 capital = "Fofa"
 is_city = yes

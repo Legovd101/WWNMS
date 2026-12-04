@@ -1,5 +1,5 @@
 #985 - Micmac
-culture = mikmaq
+culture = saurashtri
 religion = totemism
 capital = "Micmac"
 trade_goods = unknown

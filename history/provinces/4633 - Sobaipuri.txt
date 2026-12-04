@@ -1,5 +1,5 @@
 # No previous file for Sobaipuri
-culture = piman
+culture = lombard
 religion = totemism
 capital = "Sobaipuri"
 trade_goods = unknown

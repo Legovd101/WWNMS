@@ -1,7 +1,7 @@
 #2798 - Soba
 owner = GER
 controller = GER
-culture = nubian
+culture = pommeranian
 religion = coptic
 capital = "Soba"
 is_city = yes

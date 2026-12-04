@@ -1,7 +1,7 @@
 #650 - Tidore
 owner = INC
 controller = INC
-culture = moluccan
+culture = chimuan
 religion = animism
 capital = "Tidore"
 trade_goods = cloves

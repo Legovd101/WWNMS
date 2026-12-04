@@ -1,5 +1,5 @@
 # No previous file for Eno
-culture = catawba
+culture = yura
 religion = totemism
 capital = "Eno"
 trade_goods = unknown

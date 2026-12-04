@@ -1,7 +1,7 @@
 # 4746 - Stargard
 owner = ZNI
 controller = ZNI
-culture = pommeranian
+culture = piman
 religion = catholic
 hre = yes
 base_tax = 3

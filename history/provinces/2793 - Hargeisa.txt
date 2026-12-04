@@ -1,7 +1,7 @@
 #2793 - Hargeisa
 owner = GER
 controller = GER
-culture = somali
+culture = hannoverian
 religion = sunni
 capital = "Hargeisa"
 is_city = yes

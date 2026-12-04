@@ -1,7 +1,7 @@
 #4760 - Innbaiern
 owner = TIB
 controller = TIB
-culture = bavarian
+culture = tibetan
 religion = catholic
 base_tax = 3
 base_production = 3

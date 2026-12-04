@@ -1,7 +1,7 @@
 #2082 - Raipur
 owner = CYA
 controller = CYA
-culture = gondi
+culture = jivaro
 religion = hinduism
 capital = "Raipur"
 trade_goods = grain

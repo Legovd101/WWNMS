@@ -1,7 +1,7 @@
 #Severia
 owner = CHD
 controller = CHD
-culture = ryazanian
+culture = gondi
 religion = orthodox
 base_tax = 1
 base_production = 2

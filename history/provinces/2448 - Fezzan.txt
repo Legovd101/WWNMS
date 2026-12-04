@@ -1,7 +1,7 @@
 #2448 - Fezzan
 owner = CHU
 controller = CHU
-culture = tunisian
+culture = nivkh
 religion = sunni
 capital = "Murzuk"
 trade_goods = ivory

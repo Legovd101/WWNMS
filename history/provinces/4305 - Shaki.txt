@@ -1,7 +1,7 @@
 #4305 - Shakhi
 owner = ZAN
 controller = ZAN
-culture = azerbaijani
+culture = madagasque
 religion = sunni
 capital = "Shaki"
 trade_goods = wool

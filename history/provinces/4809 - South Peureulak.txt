@@ -1,6 +1,6 @@
 owner = GRE
 controller = GRE
-culture = acehnese
+culture = cappadocian_greek
 religion = sunni
 capital = "Langkat"
 trade_goods = spices

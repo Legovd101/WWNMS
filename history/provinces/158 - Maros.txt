@@ -1,7 +1,7 @@
 #158 - Maros
 owner = MSA
 controller = MSA
-culture = transylvanian#Szeklers
+culture = malayan#Szeklers
 religion = catholic
 capital = "Targu Mures"
 trade_goods = wool

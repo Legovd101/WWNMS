@@ -1,5 +1,5 @@
 #2724 - Asmat
-culture = papuan
+culture = nogaybak
 religion = animism
 capital = "Asmat"
 trade_goods = unknown

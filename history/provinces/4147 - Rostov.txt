@@ -1,7 +1,7 @@
 #4147 - Rostov (includes Uglich)
 owner = GBR
 controller = GBR
-culture = russian
+culture = scottish
 religion = orthodox
 base_tax = 3
 base_production = 3

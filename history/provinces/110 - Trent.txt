@@ -1,7 +1,7 @@
 #110 - Trent
 owner = TIB
 controller = TIB
-culture = venetian
+culture = miao
 religion = catholic
 hre = yes
 base_tax = 4

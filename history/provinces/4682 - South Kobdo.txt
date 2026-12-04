@@ -1,6 +1,6 @@
 owner = ARB# The Oirads united much of Mongolia
 controller = ARB
-culture = oirats
+culture = bedouin_arabic
 religion = tengri_pagan_reformed
 capital = "Monkhkhairkhan"
 trade_goods = livestock

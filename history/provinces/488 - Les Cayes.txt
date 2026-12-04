@@ -1,5 +1,5 @@
 #488 - Les Cayes
-culture = arawak
+culture = occitain
 religion = animism
 capital = "Les Cayes"
 trade_goods = unknown

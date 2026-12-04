@@ -1,7 +1,7 @@
 #433 - Nasik
 owner = RWA
 controller = RWA
-culture = marathi
+culture = rwandan
 religion = hinduism
 capital = "Nasik"
 trade_goods = paper

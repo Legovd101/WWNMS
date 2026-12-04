@@ -1,7 +1,7 @@
 #2705 - Sigalang
 owner = GRE
 controller = GRE
-culture = bornean
+culture = pontic_greek
 religion = sunni
 capital = "Sigalang"
 trade_goods = gems

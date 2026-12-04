@@ -1,7 +1,7 @@
 #1826 - Lika
 owner = MSA
 controller = MSA
-culture = croatian
+culture = acehnese
 religion = catholic
 capital = "Senj"
 trade_goods = fish

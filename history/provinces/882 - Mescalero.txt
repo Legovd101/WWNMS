@@ -2,7 +2,7 @@
 owner = ITA
 controller = ITA
 is_city = yes
-culture = mescalero
+culture = umbrian
 religion = totemism
 capital = "Mescalero"
 trade_goods = wool

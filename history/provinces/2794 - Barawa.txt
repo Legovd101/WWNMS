@@ -1,7 +1,7 @@
 #2794 - Barawa
 owner = SCA
 controller = SCA
-culture = somali
+culture = swedish
 religion = sunni
 capital = "Barawa"
 trade_goods = livestock

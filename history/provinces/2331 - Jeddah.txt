@@ -1,7 +1,7 @@
 #2331 - Jeddah
 owner = ZAP
 controller = ZAP
-culture = hejazi_culture
+culture = zapotek
 religion = sunni
 capital = "Jiddah"
 trade_goods = incense

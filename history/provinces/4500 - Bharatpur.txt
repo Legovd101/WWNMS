@@ -1,7 +1,7 @@
 #4500 - Bharatpur
 owner = CUA
 controller = CUA
-culture = rajput
+culture = charruan
 religion = hinduism
 capital = "Bharatpur"
 trade_goods = livestock

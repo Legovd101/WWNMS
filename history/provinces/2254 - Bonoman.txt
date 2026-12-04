@@ -1,7 +1,7 @@
 owner = CAO
 controller = CAO
 is_city = yes
-culture = aka
+culture = mesquakie
 religion = shamanism#Fetishism
 capital = "Bono Manso"
 trade_goods = tropical_wood

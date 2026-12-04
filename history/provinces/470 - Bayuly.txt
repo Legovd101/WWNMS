@@ -1,7 +1,7 @@
 #470 - Bayuly
 owner = MIK
 controller = MIK
-culture = nogaybak
+culture = mikmaq
 religion = sunni
 capital = "Bayuly"
 trade_goods = livestock

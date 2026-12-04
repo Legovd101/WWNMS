@@ -1,7 +1,7 @@
 #147 - Salonica
 owner = EGY
 controller = EGY
-culture = greek
+culture = old_egyptian
 religion = orthodox
 capital = "Trikala"
 trade_goods = wool

@@ -1,7 +1,7 @@
 #293 - Smolensk
 owner = SOM
 controller = SOM
-culture = ryazanian
+culture = oromo
 religion = orthodox
 base_tax = 4
 base_production = 4

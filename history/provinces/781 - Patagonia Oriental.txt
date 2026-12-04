@@ -1,5 +1,5 @@
 #781 - Patagonia Oriental
-culture = patagonian
+culture = circassian
 religion = animism
 capital = "Puerto Desaedo"
 trade_goods = unknown

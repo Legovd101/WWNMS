@@ -1,7 +1,7 @@
 #588 - Mong Nai
 owner = BLA
 controller = BLA
-culture = shan
+culture = cheyenne
 religion = buddhism
 capital = "Mong Nai"
 trade_goods = cotton

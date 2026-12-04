@@ -1,7 +1,7 @@
 #2058 - Vagad
 owner = NTZ#Dungarpur State
 controller = NTZ
-culture = rajput
+culture = creek
 religion = hinduism
 capital = "Dungarpur"
 trade_goods = copper

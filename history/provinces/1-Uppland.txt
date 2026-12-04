@@ -1,7 +1,7 @@
 #Uppland, contains Stockholm, Uppsala & Nyköping.
 owner = SAL
 controller = SAL
-culture = swedish
+culture = salish
 religion = catholic
 base_tax = 5
 base_production = 5

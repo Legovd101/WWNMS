@@ -1,7 +1,7 @@
 #2077 - Margalla
 owner = IRE
 controller = IRE
-culture = panjabi
+culture = highland_scottish
 religion = hinduism
 capital = "Rawalpindi"
 trade_goods = iron

@@ -1,5 +1,5 @@
 #912 - Sauk
-culture = chiwere
+culture = khmer
 religion = totemism
 capital = "Sauk"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #1850 - Yaran
 owner = PER
 controller = PER
-culture = manchu
+culture = baluchi
 religion = tengri_pagan_reformed
 capital = "Yaran"
 trade_goods = fish

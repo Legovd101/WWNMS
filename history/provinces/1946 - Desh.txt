@@ -1,7 +1,7 @@
 #1946 - (Southern) Desh
 owner = RWA
 controller = RWA
-culture = marathi
+culture = masaba
 religion = hinduism
 capital = "Satara"
 trade_goods = naval_supplies

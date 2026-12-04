@@ -1,7 +1,7 @@
 #4468 - Bandogarh
 owner = NTZ
 controller = NTZ
-culture = vindhyan
+culture = yuchi
 religion = hinduism
 capital = "Bandogarh"
 trade_goods = grain

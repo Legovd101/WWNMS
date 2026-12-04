@@ -1,7 +1,7 @@
 #728 - Tuwan
 owner = PER
 controller = PER
-culture = manchu
+culture = khorasani
 religion = tengri_pagan_reformed
 capital = "Tuwan"
 trade_goods = livestock

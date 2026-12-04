@@ -1,7 +1,7 @@
 #118 - Roma
 owner = MAK
 controller = MAK
-culture = umbrian
+culture = nubian
 religion = catholic
 base_tax = 9
 base_production = 9

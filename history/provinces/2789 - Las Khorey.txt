@@ -1,7 +1,7 @@
 #2789 - Las Khorey
 owner = GER
 controller = GER
-culture = somali
+culture = prussian
 religion = sunni
 capital = "Las Khorey"
 trade_goods = incense

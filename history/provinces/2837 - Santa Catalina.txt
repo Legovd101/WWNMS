@@ -2,7 +2,7 @@
 owner = SIO
 controller = SIO
 is_city = yes
-culture = diaguita
+culture = dakota
 discovered_by = south_american
 discovered_by = andean
 religion = inti

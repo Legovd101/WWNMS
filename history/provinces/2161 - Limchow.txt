@@ -1,7 +1,7 @@
 # 2161 - Limchow
 owner = KHA
 controller = KHA
-culture = cantonese
+culture = mongol
 religion = confucianism
 capital = "Limchow"
 trade_goods = incense

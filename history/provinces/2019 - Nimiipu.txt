@@ -1,5 +1,5 @@
 # 2019 - Nimiipu
-culture = chinook
+culture = ryazanian
 religion = totemism
 capital = "Nimiipu"
 trade_goods = unknown

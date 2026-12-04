@@ -1,7 +1,7 @@
 #503 - Kutch
 owner = NTZ
 controller = NTZ
-culture = saurashtri
+culture = chickasaw
 religion = hinduism
 capital = "Lakhiyarvira"
 trade_goods = salt

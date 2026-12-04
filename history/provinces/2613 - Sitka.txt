@@ -1,5 +1,5 @@
 # No previous file for Sitka
-culture = haida
+culture = byelorussian
 religion = totemism
 capital = "Sitka"
 trade_goods = unknown

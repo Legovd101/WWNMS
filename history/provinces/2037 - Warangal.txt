@@ -1,7 +1,7 @@
 #2037 - Warangal
 owner = CAD
 controller = CAD
-culture = telegu
+culture = pawnee
 religion = hinduism
 capital = "Warangal"
 trade_goods = cotton

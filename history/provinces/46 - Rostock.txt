@@ -1,7 +1,7 @@
 #46 - Rostock
 owner = ZNI
 controller = ZNI
-culture = pommeranian
+culture = piman
 religion = catholic
 hre = yes
 base_tax = 4

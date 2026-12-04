@@ -1,7 +1,7 @@
 #229 - Baixo Alentejo
 owner = KON
 controller = KON
-culture = portugese
+culture = chokwe
 religion = catholic
 capital = "Beja"
 trade_goods = livestock

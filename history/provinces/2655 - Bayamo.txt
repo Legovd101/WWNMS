@@ -1,5 +1,5 @@
 # No previous file for Bayamo
-culture = arawak
+culture = burgundian
 religion = animism
 capital = "Bayamo"
 trade_goods = unknown

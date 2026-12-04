@@ -1,5 +1,5 @@
 #906 - Lakota
-culture = dakota
+culture = algerian
 religion = totemism
 capital = "Lakota"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #4336 - Tus
 owner = SPA
 controller = SPA
-culture = khorasani
+culture = castillian
 religion = sunni
 capital = "Tun"
 trade_goods = spices#Saffron

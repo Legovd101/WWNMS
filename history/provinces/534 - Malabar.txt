@@ -1,7 +1,7 @@
 #534 - Calicut
 owner = GRE
 controller = GRE
-culture = malayalam
+culture = griko
 religion = hinduism
 capital = "Calicut"
 trade_goods = spices

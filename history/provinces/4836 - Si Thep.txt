@@ -1,7 +1,7 @@
 #592 - Ratchaburi
 owner = KBO
 controller = KBO
-culture = khmer
+culture = tuareg
 religion = buddhism
 capital = "Si Thep"
 trade_goods = grain

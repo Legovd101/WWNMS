@@ -1,5 +1,5 @@
 # No previous file for Lenca
-culture = miskito
+culture = transylvanian
 religion = animism
 capital = "Lenca"
 trade_goods = unknown

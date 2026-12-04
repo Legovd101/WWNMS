@@ -1,7 +1,7 @@
 #383 - Tabouk
 owner = MNQ
 controller = MNQ
-culture = bedouin_arabic
+culture = aleutian
 religion = sunni
 capital = "Tabuk"
 trade_goods = livestock

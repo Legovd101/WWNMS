@@ -1,7 +1,7 @@
 #Ndorwe
 owner = MAY
 controller = MAY
-culture = ganda
+culture = chontales
 religion = shamanism#Fetishism
 capital = "Nkore"
 trade_goods = grain

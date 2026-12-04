@@ -1,7 +1,7 @@
 #2470 - Haha
 owner = KON
 controller = KON
-culture = berber
+culture = jukun
 religion = sunni
 capital = "Mogador"
 trade_goods = grain

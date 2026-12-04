@@ -1,7 +1,7 @@
 #603 - Nakhon Thung Yai
 owner = KBO
 controller = KBO
-culture = central_thai
+culture = fulani
 religion = buddhism
 capital = "Nakhon Thung Yai"
 trade_goods = gems#Rubies etc

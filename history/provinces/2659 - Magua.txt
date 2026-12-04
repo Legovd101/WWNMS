@@ -1,5 +1,5 @@
 # No previous file for Magua
-culture = arawak
+culture = occitain
 religion = animism
 capital = "Magua"
 trade_goods = unknown

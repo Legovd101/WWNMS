@@ -1,7 +1,7 @@
 #414 - Hamadan
 owner = SPA
 controller = SPA
-culture = luri
+culture = basque
 religion = sunni
 capital = "Hamedan"
 trade_goods = cloth

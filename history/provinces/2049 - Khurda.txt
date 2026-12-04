@@ -1,7 +1,7 @@
 #2103 - Khurda (Orissa Tributary States)
 owner = SER
 controller = SER
-culture = garjati
+culture = croatian
 religion = hinduism
 capital = "Khurda"
 trade_goods = grain

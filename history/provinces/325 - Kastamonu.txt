@@ -1,7 +1,7 @@
 #325 - Kastamonu
 owner = ZAN
 controller = ZAN
-culture = turkish
+culture = bantu
 religion = sunni
 capital = "Kastamonu"
 trade_goods = copper

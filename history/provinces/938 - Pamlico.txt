@@ -1,5 +1,5 @@
 #938 - Pamlico
-culture = powhatan
+culture = nyoongah
 religion = totemism
 capital = "Pamlico"
 trade_goods = unknown

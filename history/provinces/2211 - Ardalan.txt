@@ -1,7 +1,7 @@
 #2211 - Ardalan
 owner = SPA
 controller = SPA
-culture = kurdish
+culture = basque
 religion = sunni
 capital = "Sanandaj"
 trade_goods = cloth

@@ -1,7 +1,7 @@
 # 2147 - Huizhou
 owner = KHA
 controller = KHA
-culture = wu
+culture = uyghur
 religion = confucianism
 capital = "Huizhou"
 trade_goods = paper

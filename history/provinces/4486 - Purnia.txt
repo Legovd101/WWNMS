@@ -1,7 +1,7 @@
 #4486 - Purnia
 owner = SER
 controller = SER
-culture = kochi
+culture = bulgarian
 religion = hinduism
 capital = "Purnia"
 trade_goods = silk

@@ -2,7 +2,7 @@
 owner = CAD
 controller = CAD
 capital = "Salem"
-culture = tamil
+culture = wichita
 religion = hinduism
 trade_goods = cotton
 base_tax = 3

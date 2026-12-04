@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 capital = "Bolgar"
-culture = kazani
+culture = abenaki
 religion = sunni
 trade_goods = iron
 base_tax = 2

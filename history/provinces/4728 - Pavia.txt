@@ -1,7 +1,7 @@
 # 4728 - Pavia
 owner = MAK
 controller = MAK
-culture = lombard
+culture = acholi
 religion = catholic
 hre = yes
 base_tax = 6

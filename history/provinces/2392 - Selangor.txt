@@ -1,7 +1,7 @@
 #2392 - Selangor
 owner = GRE
 controller = GRE
-culture = malayan
+culture = greek
 religion = sunni
 capital = "Kelang"
 trade_goods = grain

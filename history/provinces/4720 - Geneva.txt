@@ -1,6 +1,6 @@
 owner = MIN
 controller = MIN
-culture = swiss
+culture = cantonese
 religion = catholic
 capital = "Geneva"
 trade_goods = cloth

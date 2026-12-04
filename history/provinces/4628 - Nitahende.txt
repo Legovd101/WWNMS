@@ -1,5 +1,5 @@
 # No previous file for Nitahende
-culture = mescalero
+culture = umbrian
 religion = totemism
 capital = "Nitahendé"
 trade_goods = grain

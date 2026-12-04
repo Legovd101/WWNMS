@@ -1,7 +1,7 @@
 #4498 - Sambhal
 owner = CUA
 controller = CUA
-culture = kanauji
+culture = ge
 religion = hinduism
 capital = "Sambhal"
 trade_goods = cotton#Calicoes

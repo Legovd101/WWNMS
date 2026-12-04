@@ -1,7 +1,7 @@
 #274 - Pskov
 owner = SOM
 controller = SOM
-culture = novgorodian
+culture = amhara
 religion = orthodox
 base_tax = 5
 base_production = 5

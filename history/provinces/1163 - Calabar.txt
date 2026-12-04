@@ -1,5 +1,5 @@
 #1163 - Calabar
-culture = sawabantu
+culture = iroquois
 religion = shamanism#Fetishism
 capital = "Calabar"
 trade_goods = slaves

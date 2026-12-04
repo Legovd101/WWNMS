@@ -1,7 +1,7 @@
 #931 - Chiaha
 owner = GMI
 controller = GMI
-culture = creek
+culture = aboriginal
 religion = totemism
 capital = "Chiaha"
 trade_goods = fur

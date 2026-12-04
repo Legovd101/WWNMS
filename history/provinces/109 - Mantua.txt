@@ -1,7 +1,7 @@
 #109 - Mantua
 owner = MAK
 controller = MAK
-culture = romagnan
+culture = acholi
 religion = catholic
 hre = yes
 base_tax = 8

@@ -1,7 +1,7 @@
 #561 - Bengal Delta
 owner = SER
 controller = SER
-culture = bengali
+culture = croatian
 religion = hinduism
 capital = "Howrah"
 trade_goods = silk

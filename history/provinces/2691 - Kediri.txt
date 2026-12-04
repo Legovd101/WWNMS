@@ -1,7 +1,7 @@
 #2691 - Kediri
 owner = GRE
 controller = GRE
-culture = javanese
+culture = cappadocian_greek
 religion = hinduism
 capital = "Kediri"
 trade_goods = fish

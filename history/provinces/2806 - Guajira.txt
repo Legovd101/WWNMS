@@ -2,7 +2,7 @@
 latent_trade_goods = { 
 	coal 
 }
-culture = guajiro
+culture = ingrian
 discovered_by = south_american
 religion = animism
 capital = "Guajira"

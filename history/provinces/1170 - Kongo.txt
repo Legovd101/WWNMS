@@ -1,7 +1,7 @@
 #1170 - Kongo
 owner = BPR
 controller = BPR
-culture = kongolese
+culture = burmese
 religion = shamanism#Fetishism
 capital = "M'banza Kongo"
 trade_goods = iron

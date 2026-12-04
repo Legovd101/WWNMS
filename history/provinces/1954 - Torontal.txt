@@ -1,7 +1,7 @@
 #1954 - Torontál
 owner = MSA
 controller = MSA
-culture = hungarian
+culture = javanese
 religion = catholic
 capital = "Nagybecskerek"
 trade_goods = livestock

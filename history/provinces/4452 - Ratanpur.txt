@@ -1,7 +1,7 @@
 #4452 - Ratanpur
 owner = CYA
 controller = CYA
-culture = gondi
+culture = jivaro
 religion = hinduism
 capital = "Ratanpur"
 trade_goods = grain

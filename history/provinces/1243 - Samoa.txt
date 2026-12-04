@@ -1,7 +1,7 @@
 #1243 - Samoa
 owner = CRI
 controller = CRI
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Falealupo"
 is_city = yes

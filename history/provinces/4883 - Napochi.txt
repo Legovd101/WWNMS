@@ -1,5 +1,5 @@
 # No previous file for Napochi
-culture = chickasaw
+culture = aboriginal
 religion = totemism
 capital = "Napochi"
 trade_goods = unknown

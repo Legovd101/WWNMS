@@ -1,7 +1,7 @@
 #Smålenene, incl. Mossedal, Heggen og Fröland, Vemme, Rakkestad, Idd og Marker, Onsöy, Verne Kloster, Moss, Tune og Åbygge and part of Nedre Romerike.
 owner = HDA
 controller = HDA
-culture = norwegian
+culture = athabascan
 religion = catholic
 base_tax = 3
 base_production = 3

@@ -1,7 +1,7 @@
 #4505 - Khairpur
 owner = IRE
 controller = IRE
-culture = sindhi
+culture = irish
 religion = sunni
 capital = "Khairpur"
 trade_goods = livestock

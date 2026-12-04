@@ -1,7 +1,7 @@
 #2070 - Chaubisi Rayja
 owner = HAW
 controller = HAW
-culture = nepali
+culture = papuan
 religion = hinduism
 capital = "Ghurka"
 trade_goods = naval_supplies

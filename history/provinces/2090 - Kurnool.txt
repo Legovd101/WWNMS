@@ -1,7 +1,7 @@
 #2090 - Kurnool, Srisailam
 owner = CAD
 controller = CAD
-culture = telegu
+culture = pawnee
 religion = hinduism
 capital = "Srisailam"
 trade_goods = iron

@@ -1,7 +1,7 @@
 #1759 - Potsdam
 owner = ZNI
 controller = ZNI
-culture = saxon
+culture = piman
 religion = catholic
 hre = yes
 base_tax = 3

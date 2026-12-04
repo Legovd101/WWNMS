@@ -1,7 +1,7 @@
 #392 - Al-Arid
 owner = ZAP
 controller = ZAP
-culture = bedouin_arabic
+culture = tlapanec
 religion = sunni
 capital = "Diriyah"
 trade_goods = livestock

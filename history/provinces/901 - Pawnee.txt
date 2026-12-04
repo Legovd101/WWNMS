@@ -1,7 +1,7 @@
 #901 - Pawnee
 owner = MOR
 controller = MOR
-culture = pawnee
+culture = moroccan
 religion = totemism
 capital = "Pawnee"
 trade_goods = grain

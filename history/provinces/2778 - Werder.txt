@@ -2,7 +2,7 @@
 owner = GUA
 controller = GUA
 add_core = OGD
-culture = somali
+culture = chacoan
 religion = sunni
 capital = "Wardheer"
 trade_goods = slaves

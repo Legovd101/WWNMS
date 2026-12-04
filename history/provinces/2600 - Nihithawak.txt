@@ -1,5 +1,5 @@
 # No previous file for Nihithawak
-culture = chipewyan
+culture = novgorodian
 religion = totemism
 capital = "Nihithawak"
 trade_goods = unknown

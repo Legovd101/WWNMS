@@ -1,7 +1,7 @@
 owner = MSA
 controller = MSA
 capital = "Hradiste"
-culture = czech
+culture = sumatran
 religion = catholic
 trade_goods = grain
 hre = yes

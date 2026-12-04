@@ -1,6 +1,6 @@
 owner = GRE
 controller = GRE
-culture = javanese
+culture = cappadocian_greek
 religion = hinduism
 capital = "Pekalongan"
 trade_goods = naval_supplies

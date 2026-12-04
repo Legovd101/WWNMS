@@ -1,7 +1,7 @@
 #1218 - Sidamo
 owner = GER
 controller = GER
-culture = sidamo
+culture = bavarian
 religion = shamanism
 capital = "Irgalem"
 is_city = yes

@@ -1,7 +1,7 @@
 #4429 - Rajapur
 owner = RWA
 controller = RWA
-culture = marathi
+culture = masaba
 religion = hinduism
 capital = "Rajapur"
 trade_goods = spices

@@ -1,7 +1,7 @@
 #2758 - Illubabor
 owner = GER
 controller = GER
-culture = sidamo
+culture = bavarian
 religion = coptic
 capital = "Illubabor"
 is_city = yes

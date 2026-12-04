@@ -1,5 +1,5 @@
 #756 - Bahia
-culture = tupinamba
+culture = togoku
 discovered_by = south_american
 religion = animism
 capital = "Bahia"

@@ -1,5 +1,5 @@
 # No previous file for Natahende
-culture = mescalero
+culture = umbrian
 religion = totemism
 capital = "Natahéndé"
 trade_goods = unknown

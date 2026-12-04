@@ -1,7 +1,7 @@
 #555 - Jaunpur
 owner = SER
 controller = SER
-culture = avadhi
+culture = bosnian
 religion = hinduism
 capital = "Jaunpur"
 trade_goods = paper#And Carpets

@@ -1,7 +1,7 @@
 #1123 - Segu
 owner = POL
 controller = POL
-culture = bambara
+culture = slovak
 is_city = yes
 base_manpower = 2
 religion = shamanism#Fetishism

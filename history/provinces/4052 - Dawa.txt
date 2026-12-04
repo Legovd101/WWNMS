@@ -1,5 +1,5 @@
 #4052 - Dawa
-culture = somali
+culture = norwegian
 religion = sunni
 capital = "Dawa"
 native_size = 40

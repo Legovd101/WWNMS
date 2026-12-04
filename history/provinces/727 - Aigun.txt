@@ -1,7 +1,7 @@
 #727 - Aigun
 owner = PER
 controller = PER
-culture = manchu
+culture = mazandarani
 religion = tengri_pagan_reformed
 capital = "Aigun"
 trade_goods = fur

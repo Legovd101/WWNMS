@@ -1,7 +1,7 @@
 # No previous file for Piekougami
 owner = GUJ
 controller = GUJ
-culture = innu
+culture = malvi
 religion = totemism
 capital = "Piekougami"
 trade_goods = fur

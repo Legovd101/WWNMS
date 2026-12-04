@@ -1,5 +1,5 @@
 # - Ofaie
-culture = ge
+culture = tungus
 discovered_by = south_american
 religion = animism
 capital = "Tres Lagoas"

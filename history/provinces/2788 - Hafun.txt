@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 add_core = MJE
-culture = somali
+culture = saxon
 religion = sunni
 capital = "Hafun"
 trade_goods = incense#also cinnamon, spices, cloves and ivory

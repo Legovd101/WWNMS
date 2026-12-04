@@ -1,7 +1,7 @@
 #430 - Bushehr
 owner = MIS
 controller = MIS
-culture = persian
+culture = muisca
 religion = shiite
 capital = "Bushehr"
 trade_goods = silk

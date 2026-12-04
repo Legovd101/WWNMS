@@ -1,7 +1,7 @@
 #709 - Alxa
 owner = ARB
 controller = ARB
-culture = mongol
+culture = hejazi_culture
 religion = vajrayana
 capital = "Alxa"
 trade_goods = gems#Manao Jade

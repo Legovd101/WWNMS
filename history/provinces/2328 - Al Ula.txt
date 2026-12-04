@@ -1,7 +1,7 @@
 #2328 - Al-Ula
 owner = MNQ
 controller = MNQ
-culture = bedouin_arabic
+culture = aleutian
 religion = sunni
 capital = "Al-Ula"
 trade_goods = salt

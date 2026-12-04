@@ -1,7 +1,7 @@
 #2397 - Tamanthi
 owner = KHA
 controller = KHA
-culture = shan
+culture = chahar
 religion = animism
 capital = "Tamanthi"
 trade_goods = tea

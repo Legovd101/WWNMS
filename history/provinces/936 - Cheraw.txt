@@ -1,7 +1,7 @@
 #936 - Cheraw
 owner = GMI
 controller = GMI
-culture = catawba
+culture = yura
 religion = totemism
 capital = "Cheraw"
 trade_goods = tobacco

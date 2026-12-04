@@ -1,7 +1,7 @@
 # 2145 - Zhenjiang
 owner = KHA
 controller = KHA
-culture = jianghuai
+culture = uyghur
 religion = confucianism
 capital = "Zhenjiang"
 trade_goods = naval_supplies

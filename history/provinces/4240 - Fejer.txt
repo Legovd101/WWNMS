@@ -1,7 +1,7 @@
 #4240 - Fejér (Fejér + Veszprém + Györ + parts of Komárom)
 owner = MSA
 controller = MSA
-culture = hungarian
+culture = madagascan
 religion = catholic
 capital = "Fehérvár"
 trade_goods = livestock

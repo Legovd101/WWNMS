@@ -1,7 +1,7 @@
 #811 - Jauja
 owner = LIT
 controller = LIT
-culture = inca
+culture = lithuanian
 religion = inti
 capital = "Jauja"
 trade_goods = wool

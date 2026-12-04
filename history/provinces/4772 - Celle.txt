@@ -1,7 +1,7 @@
 #4772 - Celle
 owner = ZNI
 controller = ZNI
-culture = lower_saxon
+culture = kiowa
 religion = catholic
 capital = "Celle"
 trade_goods = livestock

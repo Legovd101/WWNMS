@@ -1,7 +1,7 @@
 #1821 - Nanjing
 owner = KHA
 controller = KHA
-culture = jianghuai
+culture = uyghur
 religion = confucianism
 capital = "Nanjing"
 trade_goods = silk

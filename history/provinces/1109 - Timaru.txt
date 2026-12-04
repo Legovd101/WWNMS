@@ -1,5 +1,5 @@
 #1109 - Timaru
-culture = maori
+culture = crimean
 religion = animism
 capital = "Kaiapoi"
 trade_goods = naval_supplies

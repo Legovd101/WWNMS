@@ -1,5 +1,5 @@
 #4055 - Shamba
-culture = swahili
+culture = sapmi
 religion = shamanism#Fetishism
 trade_goods = unknown
 base_tax = 1

@@ -1,7 +1,7 @@
 # No previous file for Moran
 owner = FRA
 controller = FRA
-culture = putun
+culture = normand
 religion = mesoamerican_religion
 capital = "Moran"
 trade_goods = cocoa

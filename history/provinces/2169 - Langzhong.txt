@@ -1,7 +1,7 @@
 # 2169 - Langzhong
 owner = HAW
 controller = HAW
-culture = sichuanese
+culture = maori
 religion = confucianism
 capital = "Langzhong"
 trade_goods = grain

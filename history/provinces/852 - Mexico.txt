@@ -1,7 +1,7 @@
 #852 - Mexico
 owner = DLH
 controller = DLH
-culture = aztek
+culture = kashmiri
 religion = nahuatl
 capital = "Tenochtitlan"
 trade_goods = gold

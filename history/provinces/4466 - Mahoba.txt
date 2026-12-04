@@ -1,7 +1,7 @@
 #559 - Mahoba
 owner = NTZ
 controller = NTZ
-culture = vindhyan
+culture = yuchi
 religion = hinduism
 capital = "Mahoba"
 trade_goods = grain

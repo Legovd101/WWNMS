@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = RUS
 controller = RUS
-culture = blackfoot
+culture = russian
 religion = totemism
 capital = "Niitsitapi"
 trade_goods = fur

@@ -1,5 +1,5 @@
 #646 - Ambon
-culture = moluccan
+culture = chimuan
 religion = animism
 capital = "Ambon"
 trade_goods = unknown

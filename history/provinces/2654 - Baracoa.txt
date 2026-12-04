@@ -1,5 +1,5 @@
 # No previous file for Baracoa
-culture = arawak
+culture = burgundian
 religion = animism
 capital = "Baracoa"
 trade_goods = unknown

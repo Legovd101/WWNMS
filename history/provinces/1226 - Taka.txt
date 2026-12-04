@@ -1,7 +1,7 @@
 #1226 - Taka
 owner = GER
 controller = GER
-culture = beja
+culture = pommeranian
 religion = sunni
 capital = "Qoz Rajab"
 base_manpower = 2

@@ -1,7 +1,7 @@
 #1955 - Kholmogory
 owner = CCM
 controller = CCM
-culture = novgorodian
+culture = tepic
 religion = orthodox
 base_tax = 2
 base_production = 2

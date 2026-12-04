@@ -1,7 +1,7 @@
 #4398 - Mawkmai
 owner = BLA
 controller = BLA
-culture = shan
+culture = cheyenne
 religion = animism
 capital = "Mawkmai"
 trade_goods = grain

@@ -1,7 +1,7 @@
 #2391 - Thalang
 owner = GRE
 controller = GRE
-culture = malayan
+culture = greek
 religion = sunni
 capital = "Thalang"
 trade_goods = fish

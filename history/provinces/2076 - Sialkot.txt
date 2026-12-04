@@ -1,7 +1,7 @@
 #2076 - Sialkot
 owner = IRE
 controller = IRE
-culture = panjabi
+culture = highland_scottish
 religion = hinduism
 capital = "Sialkot"
 trade_goods = paper

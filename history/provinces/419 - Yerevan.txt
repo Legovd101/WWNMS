@@ -1,7 +1,7 @@
 #419 - Yerevan
 owner = ZAN
 controller = ZAN
-culture = armenian
+culture = takama
 religion = coptic
 capital = "Yerevan"
 trade_goods = wine

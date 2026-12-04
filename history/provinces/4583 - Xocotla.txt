@@ -1,7 +1,7 @@
 # No previous file for Xocotla
 owner = DLH
 controller = DLH
-culture = aztek
+culture = kanauji
 religion = nahuatl
 capital = "Xocotla"
 trade_goods = sugar

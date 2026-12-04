@@ -1,5 +1,5 @@
 # No previous file for Xochipillan
-culture = guamares
+culture = vindhyan
 religion = animism
 #owner = GAM
 #controller = GAM

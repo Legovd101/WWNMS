@@ -1,7 +1,7 @@
 #730 - Girin
 owner = PER
 controller = PER
-culture = manchu
+culture = baluchi
 religion = confucianism
 capital = "Girin"
 trade_goods = grain

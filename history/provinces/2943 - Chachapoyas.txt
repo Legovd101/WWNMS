@@ -1,7 +1,7 @@
 # - Chachapoyas
 owner = PRM
 controller = PRM
-culture = chachapoyan
+culture = samoyed
 religion = inti
 capital = "Kuelap"
 trade_goods = grain

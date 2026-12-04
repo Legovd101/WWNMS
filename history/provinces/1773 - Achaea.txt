@@ -1,7 +1,7 @@
 #1773 - Achaea
 owner = EGY
 controller = EGY
-culture = greek
+culture = old_egyptian
 religion = orthodox
 capital = "Nafplio"
 trade_goods = wine

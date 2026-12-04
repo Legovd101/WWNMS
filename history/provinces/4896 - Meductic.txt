@@ -1,5 +1,5 @@
 # No previous file for Meductic
-culture = maliseet
+culture = gujarati
 religion = totemism
 capital = "Meductic"
 trade_goods = unknown

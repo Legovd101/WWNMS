@@ -1,5 +1,5 @@
 #639 - Banjar
-culture = bornean
+culture = pontic_greek
 religion = hinduism
 capital = "Banjar"
 trade_goods = unknown

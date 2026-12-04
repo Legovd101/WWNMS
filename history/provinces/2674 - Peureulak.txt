@@ -1,7 +1,7 @@
 #2674 - Peureulak
 owner = GRE
 controller = GRE
-culture = acehnese
+culture = cappadocian_greek
 religion = sunni
 capital = "Peureulak"
 trade_goods = spices

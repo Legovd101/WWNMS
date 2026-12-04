@@ -1,7 +1,7 @@
 #4345 - Saidabad
 owner = MIS
 controller = MIS
-culture = persian
+culture = muisca
 religion = shiite
 capital = "Saidabad"
 trade_goods = livestock

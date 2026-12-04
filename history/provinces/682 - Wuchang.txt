@@ -1,7 +1,7 @@
 #682 - Hanyang
 owner = KHA
 controller = KHA
-culture = hubei
+culture = uzbehk
 religion = confucianism
 capital = "Wuchang"
 trade_goods = salt

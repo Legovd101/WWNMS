@@ -1,7 +1,7 @@
 # - Skopje
 owner = MPC
 controller = MPC
-culture = bulgarian
+culture = mapuche
 religion = orthodox
 capital = "Skopje"
 trade_goods = copper

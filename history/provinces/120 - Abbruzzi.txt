@@ -1,7 +1,7 @@
 #120 - Abbruzzi
 owner = MAK
 controller = MAK
-culture = neapolitan
+culture = nubian
 religion = catholic
 base_tax = 5
 base_production = 5

@@ -1,7 +1,7 @@
 #1778 - Kasimov
 owner = GBR
 controller = GBR
-culture = mishary
+culture = english
 religion = sunni
 base_tax = 4
 base_production = 4

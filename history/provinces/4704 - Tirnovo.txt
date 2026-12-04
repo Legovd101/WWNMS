@@ -1,6 +1,6 @@
 owner = CAB
 controller = CAB
-culture = bulgarian
+culture = maipurean
 religion = orthodox
 capital = "Tarnovo"
 trade_goods = cloth

@@ -1,7 +1,7 @@
 # Tetouan
 owner = KON
 controller = KON
-culture = moroccan
+culture = jukun
 religion = sunni
 capital = "Tetouan"
 trade_goods = grain

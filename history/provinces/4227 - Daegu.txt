@@ -1,7 +1,7 @@
 #4227 - Daegu
 owner = ZIM
 controller = ZIM
-culture = korean
+culture = bemba
 religion = confucianism
 capital = "Jinju"
 trade_goods = paper

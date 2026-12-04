@@ -1,7 +1,7 @@
 #416 - Azerbaijan
 owner = MIS
 controller = MIS
-culture = azerbaijani
+culture = cara
 religion = shiite
 capital = "Tabriz"
 trade_goods = silk

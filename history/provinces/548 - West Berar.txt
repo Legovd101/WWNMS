@@ -1,7 +1,7 @@
 #548 - Illichpur
 owner = CYA
 controller = CYA
-culture = marathi
+culture = chachapoyan
 religion = hinduism
 capital = "Illichpur"
 trade_goods = copper

@@ -1,5 +1,5 @@
 #1036 - Podzhiversk
-culture = yukagyr
+culture = persian
 religion = tengri_pagan_reformed
 capital = "Srednekolymsk"
 trade_goods = unknown

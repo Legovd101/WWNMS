@@ -1,4 +1,4 @@
-culture = bemba
+culture = lao
 religion = shamanism#Fetishism
 trade_goods = unknown
 capital = "Lenje"

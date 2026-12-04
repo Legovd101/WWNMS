@@ -2,7 +2,7 @@
 owner = GUJ
 controller = GUJ
 is_city = yes
-culture = huron
+culture = malvi
 religion = totemism
 capital = "Arendaronon"
 trade_goods = fur

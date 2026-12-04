@@ -1,7 +1,7 @@
 #1159 - Bagirmi
 owner = SEN
 controller = SEN
-culture = bilala#bagirmi
+culture = tionontate#bagirmi
 religion = shamanism#Fetishism
 capital = "Massenya"
 is_city = yes

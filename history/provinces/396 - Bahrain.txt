@@ -1,7 +1,7 @@
 #396 - Bahrain
 owner = ZAP
 controller = ZAP
-culture = gulf_arabic
+culture = mixtec
 religion = shiite
 capital = "Manama"
 trade_goods = gems#Pearls

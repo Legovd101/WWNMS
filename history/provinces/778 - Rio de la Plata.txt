@@ -1,7 +1,7 @@
 #778 - Rio de la Plata
 owner = ARM
 controller = ARM
-culture = charruan
+culture = dagestani
 discovered_by = south_american
 religion = animism
 capital = "Rio de la Plata"

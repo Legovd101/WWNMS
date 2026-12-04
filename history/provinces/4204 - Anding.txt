@@ -1,7 +1,7 @@
 #4204 - Anding
 owner = HAW
 controller = HAW
-culture = oirats
+culture = melanesian
 religion = vajrayana
 capital = "Anding"
 trade_goods = livestock

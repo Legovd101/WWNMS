@@ -1,7 +1,7 @@
 #4214 - Kalar
 owner = PER
 controller = PER
-culture = nivkh
+culture = azerbaijani
 religion = tengri_pagan_reformed
 capital = "Kalar"
 trade_goods = fur

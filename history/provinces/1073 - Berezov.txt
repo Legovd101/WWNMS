@@ -1,5 +1,5 @@
 #1073 - Berezov
-culture = samoyed
+culture = lipan
 religion = tengri_pagan_reformed#Sami Shamanism
 capital = "Berezov"
 trade_goods = unknown

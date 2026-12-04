@@ -2,7 +2,7 @@
 owner = ITA
 controller = ITA
 is_city = yes
-culture = caddo
+culture = neapolitan
 religion = totemism
 capital = "Hasinai"
 trade_goods = unknown

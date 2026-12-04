@@ -1,5 +1,5 @@
 #494 - St. Kitts	
-culture = arawak
+culture = gascon
 religion = animism
 capital = "St. Kitts"
 trade_goods = unknown

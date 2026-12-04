@@ -1,5 +1,5 @@
 # No previous file for Yustaga
-culture = yamasee
+culture = paman
 religion = totemism
 capital = "Yustaga"
 trade_goods = unknown

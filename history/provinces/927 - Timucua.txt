@@ -1,5 +1,5 @@
 #927 - Timucua
-culture = yamasee
+culture = paman
 religion = totemism
 capital = "Timucua"
 trade_goods = unknown

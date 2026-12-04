@@ -1,7 +1,7 @@
 #971 - Abnaki
 owner = BEN
 controller = BEN
-culture = abenaki
+culture = nupe
 religion = totemism
 capital = "Abnaki"
 trade_goods = naval_supplies

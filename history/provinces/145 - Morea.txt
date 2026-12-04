@@ -1,7 +1,7 @@
 #145 - Morea
 owner = EGY
 controller = EGY
-culture = greek
+culture = old_egyptian
 religion = orthodox
 capital = "Mystras"
 trade_goods = wine

@@ -1,7 +1,7 @@
 #301 - Ryazan
 owner = GBR
 controller = GBR
-culture = ryazanian
+culture = welsh
 religion = orthodox
 base_tax = 5
 base_production = 5

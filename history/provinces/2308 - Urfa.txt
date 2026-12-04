@@ -1,7 +1,7 @@
 #2308 - Urfa
 owner = ZAN
 controller = ZAN
-culture = kurdish
+culture = swahili
 religion = sunni
 capital = "Urfa"
 trade_goods = wool

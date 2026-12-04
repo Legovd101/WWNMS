@@ -1,5 +1,5 @@
 # No previous file for Outoulibi
-culture = cree
+culture = rajput
 religion = totemism
 capital = "Outoulibi"
 trade_goods = unknown

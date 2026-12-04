@@ -1,7 +1,7 @@
 #2403 - Martaban
 owner = KBO
 controller = KBO
-culture = mon
+culture = hausa
 religion = buddhism
 capital = "Moulmein"
 trade_goods = chinaware

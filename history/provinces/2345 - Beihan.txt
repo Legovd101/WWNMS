@@ -1,7 +1,7 @@
 #2345 - Beihan
 owner = GER#Tahirids
 controller = GER#Tahirids
-culture = yemeni_culture
+culture = lower_saxon
 religion = shiite
 capital = "Beihan"
 trade_goods = livestock

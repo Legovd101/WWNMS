@@ -1,7 +1,7 @@
 # 84 - Berg
 owner = MIN
 controller = MIN
-culture = hessian
+culture = zhongyuan
 religion = catholic
 trade_goods = cloth
 capital = "Düsseldorf"

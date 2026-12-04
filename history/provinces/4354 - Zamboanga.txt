@@ -1,5 +1,5 @@
 #4354 - Zamboanga
-culture = filipino
+culture = songhai
 religion = animism
 capital = "Zamboanga"
 trade_goods = unknown

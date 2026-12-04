@@ -2,7 +2,7 @@
 owner = DLH
 controller = DLH
 is_city = yes
-culture = otomi
+culture = panjabi
 religion = nahuatl
 capital = "Metztitlan"
 trade_goods = grain

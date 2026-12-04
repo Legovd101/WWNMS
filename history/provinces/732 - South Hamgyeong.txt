@@ -1,7 +1,7 @@
 #732 - Hamgyeong
 owner = ZIM
 controller = ZIM
-culture = korean
+culture = nyasa
 religion = confucianism
 trade_goods = fish
 base_tax = 1

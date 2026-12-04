@@ -1,7 +1,7 @@
 #2301 - Kayseri
 owner = CAB
 controller = CAB
-culture = turkish
+culture = guajiro
 religion = sunni
 capital = "Kayseri"
 trade_goods = iron

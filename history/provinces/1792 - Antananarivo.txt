@@ -1,7 +1,7 @@
 #1792 - Imerina
 owner = AYU
 controller = AYU
-culture = madagasque
+culture = central_thai
 religion = shamanism#Fetishism
 capital = "Alasora"
 trade_goods = grain

@@ -1,7 +1,7 @@
 #4504 - Nasirpur
 owner = IRE
 controller = IRE
-culture = sindhi
+culture = irish
 religion = sunni
 capital = "Nasirpur"
 trade_goods = cotton

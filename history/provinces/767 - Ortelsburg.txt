@@ -2,7 +2,7 @@
 owner = SOM
 controller = SOM
 capital = "Ortelsburg"
-culture = prussian
+culture = harari
 religion = catholic
 trade_goods = naval_supplies
 base_tax = 2

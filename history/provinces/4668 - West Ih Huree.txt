@@ -1,6 +1,6 @@
 owner = ARB
 controller = ARB
-culture = khalkha
+culture = turkish
 religion = tengri_pagan_reformed
 capital = "Orkhon"
 trade_goods = fur

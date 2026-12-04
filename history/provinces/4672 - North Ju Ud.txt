@@ -1,6 +1,6 @@
 owner = ZIM
 controller = ZIM
-culture = chahar
+culture = shona
 religion = vajrayana
 capital = "Josutu"
 trade_goods = livestock

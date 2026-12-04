@@ -1,7 +1,7 @@
 #4025 - Vatomandry
 owner = AYU
 controller = AYU
-culture = madagasque
+culture = central_thai
 religion = shamanism#Fetishism
 capital = "Vatomandry"
 trade_goods = slaves

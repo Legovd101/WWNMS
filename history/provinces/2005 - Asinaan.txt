@@ -1,5 +1,5 @@
 #2005 - Asinaan
-culture = blackfoot
+culture = russian
 religion = totemism
 capital = "Asinaan"
 trade_goods = unknown

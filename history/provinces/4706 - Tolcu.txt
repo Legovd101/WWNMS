@@ -1,6 +1,6 @@
 owner = MSA
 controller = MSA
-culture = bulgarian
+culture = bornean
 religion = orthodox
 capital = "Tolcu"
 trade_goods = wool

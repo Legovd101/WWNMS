@@ -1,7 +1,7 @@
 #842 - Petén
 owner = HUN
 controller = HUN
-culture = putun
+culture = romanian
 religion = mesoamerican_religion
 capital = "Petén"
 trade_goods = cocoa

@@ -1,7 +1,7 @@
 # - Buyogoma
 owner = MAY
 controller = MAY
-culture = rwandan#Ha
+culture = wastek#Ha
 religion = shamanism#Fetishism
 trade_goods = grain
 capital = "Buyogoma"

@@ -1,7 +1,7 @@
 #4456 - Jhalavad
 owner = NTZ
 controller = NTZ
-culture = saurashtri
+culture = chickasaw
 religion = hinduism
 capital = "Halwad"
 trade_goods = cotton

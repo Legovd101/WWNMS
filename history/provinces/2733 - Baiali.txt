@@ -1,5 +1,5 @@
 #2733 - Baiali
-culture = paman
+culture = kazani
 religion = dreamtime
 capital = "Baiali"
 trade_goods = unknown

@@ -1,6 +1,6 @@
 owner = MAY
 controller = MAY
-culture = luba
+culture = mayan
 religion = shamanism#Fetishism
 capital = "Kazembe Luapula"
 trade_goods = copper

@@ -1,4 +1,4 @@
-culture = bemba
+culture = karen
 religion = shamanism#Fetishism
 trade_goods = unknown
 capital = "Kaonde"

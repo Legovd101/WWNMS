@@ -1,7 +1,7 @@
 #2226 - Jalalabad
 owner = IRE
 controller = IRE
-culture = afghani
+culture = highland_scottish
 religion = sunni
 capital = "Jalalabad"
 trade_goods = livestock

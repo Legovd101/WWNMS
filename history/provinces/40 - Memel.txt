@@ -1,7 +1,7 @@
 #40 - Memel
 owner = SOM
 controller = SOM
-culture = lithuanian
+culture = somali
 religion = catholic
 capital = "Memel"
 trade_goods = livestock

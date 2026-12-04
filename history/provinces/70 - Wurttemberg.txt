@@ -1,4 +1,4 @@
-culture = swabian
+culture = bai
 owner = TIB
 controller = TIB
 capital = "Stuttgart"

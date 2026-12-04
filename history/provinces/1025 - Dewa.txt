@@ -1,7 +1,7 @@
 #1025 - Dewa
 owner = AZT
 controller = AZT
-culture = togoku
+culture = totonac
 religion = shinto
 capital = "Yamagata"
 trade_goods = grain

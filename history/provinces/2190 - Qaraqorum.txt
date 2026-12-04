@@ -1,7 +1,7 @@
 # 2190 - Bayankhongor
 owner = ARB
 controller = ARB
-culture = khalkha
+culture = bedouin_arabic
 religion = tengri_pagan_reformed
 capital = "Sain Noyon"
 trade_goods = livestock

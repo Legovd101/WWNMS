@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 capital = "Marienburg"
-culture = prussian
+culture = shoshone
 religion = catholic
 trade_goods = naval_supplies
 base_tax = 4

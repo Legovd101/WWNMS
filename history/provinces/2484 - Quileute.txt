@@ -1,5 +1,5 @@
 # No previous file for Quileute
-culture = salish
+culture = ruthenian
 religion = totemism
 capital = "Quileute"
 trade_goods = unknown

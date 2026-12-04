@@ -1,7 +1,7 @@
 # Cirebon
 owner = GRE
 controller = GRE
-culture = sundanese
+culture = cappadocian_greek
 religion = hinduism
 capital = "Cirebon"
 trade_goods = spices

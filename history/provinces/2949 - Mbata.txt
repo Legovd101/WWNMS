@@ -1,7 +1,7 @@
 # - Mbata
 owner = BPR
 controller = BPR
-culture = kongolese
+culture = chin
 religion = shamanism#Fetishism
 capital = "Mbata"
 trade_goods = grain

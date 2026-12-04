@@ -1,5 +1,5 @@
 #738 - Taiwan
-culture = polynesian
+culture = khoisan
 religion = animism
 capital = "Sakam"
 trade_goods = unknown

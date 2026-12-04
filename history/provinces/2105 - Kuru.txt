@@ -1,7 +1,7 @@
 # 2105 - Kuru
 owner = PER
 controller = PER
-culture = manchu
+culture = azerbaijani
 religion = tengri_pagan_reformed
 capital = "Kuru"
 trade_goods = naval_supplies

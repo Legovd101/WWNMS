@@ -1,5 +1,5 @@
 #1239 - Vanuatu
-culture = melanesian
+culture = siberian
 religion = animism
 capital = "Vanuatu"
 trade_goods = unknown

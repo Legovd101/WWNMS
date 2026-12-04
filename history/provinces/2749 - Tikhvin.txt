@@ -1,7 +1,7 @@
 # 2749 - Tikhvin
 owner = SOM
 controller = SOM
-culture = novgorodian
+culture = tigray
 religion = orthodox
 base_tax = 4
 base_production = 5

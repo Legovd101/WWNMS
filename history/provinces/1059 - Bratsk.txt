@@ -1,5 +1,5 @@
 #1059 - East Tunguska
-culture = tungus
+culture = apache
 religion = tengri_pagan_reformed
 capital = "Kezemskoe"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #Lundu
 owner = AYU
 controller = AYU
-culture = nyasa
+culture = northern_thai
 religion = shamanism#Fetishism
 capital = "Mbebwe"
 is_city = yes

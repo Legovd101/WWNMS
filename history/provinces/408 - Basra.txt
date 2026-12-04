@@ -1,7 +1,7 @@
 #408 - Basra
 owner = MIS
 controller = MIS
-culture = al_iraqiya_arabic
+culture = miskito
 religion = shiite
 capital = "Basra"
 trade_goods = salt

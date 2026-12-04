@@ -1,5 +1,5 @@
 #4353 - Leyte
-culture = filipino
+culture = dyola
 religion = animism
 capital = "Leyte"
 trade_goods = unknown

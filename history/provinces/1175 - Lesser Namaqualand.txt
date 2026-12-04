@@ -1,5 +1,5 @@
 #1175 - Lesser Namaqualand
-culture = khoisan
+culture = zhuang
 religion = shamanism#Fetishism
 capital = "Lesser Namaqualand"
 trade_goods = unknown

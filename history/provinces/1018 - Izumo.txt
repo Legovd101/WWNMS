@@ -1,7 +1,7 @@
 #1018 - Izumo
 owner = AZT
 controller = AZT
-culture = japanese
+culture = matlatzinca
 religion = shinto
 capital = "Matsue"
 trade_goods = iron

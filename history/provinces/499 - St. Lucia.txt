@@ -1,5 +1,5 @@
 #499 - St. Lucia
-culture = carib
+culture = wallonian
 religion = animism
 capital = "St. Lucia"
 trade_goods = unknown

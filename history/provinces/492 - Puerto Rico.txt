@@ -1,5 +1,5 @@
 #492 - Puerto Rico
-culture = arawak
+culture = gascon
 religion = animism
 capital = "Puerto Rico"
 trade_goods = unknown

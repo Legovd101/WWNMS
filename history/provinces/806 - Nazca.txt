@@ -1,5 +1,5 @@
 #806 - Nazca
-culture = inca
+culture = lithuanian
 religion = inti
 capital = "Nazca"
 trade_goods = fish

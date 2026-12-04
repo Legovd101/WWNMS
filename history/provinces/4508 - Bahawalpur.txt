@@ -1,7 +1,7 @@
 #4508 - Bahawalpur
 owner = IRE
 controller = IRE
-culture = panjabi
+culture = irish
 religion = sunni
 capital = "Bahawalpur"
 trade_goods = livestock

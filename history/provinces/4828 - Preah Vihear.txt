@@ -1,6 +1,6 @@
 owner = KBO
 controller = KBO
-culture = khmer
+culture = tunjur
 religion = hinduism
 capital = "Preah Vihear"
 trade_goods = grain

@@ -1,5 +1,5 @@
 #4862 - Ngadjuri
-culture = yura
+culture = astrakhani
 religion = dreamtime
 capital = "Ngadjuri"
 trade_goods = unknown

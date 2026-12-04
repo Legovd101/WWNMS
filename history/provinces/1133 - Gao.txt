@@ -1,7 +1,7 @@
 #1133 - Gao
 owner = POL
 controller = POL
-culture = songhai
+culture = czech
 is_city = yes
 base_manpower = 2
 religion = sunni

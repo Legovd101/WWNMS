@@ -2,7 +2,7 @@
 owner = CAO
 controller = CAO
 is_city = yes
-culture = dagomba
+culture = shawnee
 religion = shamanism#Fetishism
 capital = "Bussa"
 base_tax = 1

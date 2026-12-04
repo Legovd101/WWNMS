@@ -1,7 +1,7 @@
 #2068 - Siwistan
 owner = IRE
 controller = IRE
-culture = baluchi
+culture = irish
 religion = sunni
 capital = "Siwi"
 trade_goods = wool

@@ -1,7 +1,7 @@
 #2761 - Arsi
 owner = GER
 controller = GER
-culture = amhara
+culture = bavarian
 religion = sunni
 capital = "Assela"
 is_city = yes

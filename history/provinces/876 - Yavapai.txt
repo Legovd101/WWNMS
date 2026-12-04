@@ -1,5 +1,5 @@
 #876 - Yavapai
-culture = piman
+culture = tuscan
 religion = totemism
 capital = "Yavapai"
 trade_goods = unknown

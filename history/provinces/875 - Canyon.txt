@@ -1,5 +1,5 @@
 #875 - Canyon
-culture = navajo
+culture = tuscan
 religion = totemism
 capital = "Canyon"
 trade_goods = salt

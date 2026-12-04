@@ -1,7 +1,7 @@
 #2048 - Jeypore
 owner = CYA
 controller = CYA
-culture = garjati
+culture = jivaro
 religion = hinduism
 capital = "Jeypore"
 trade_goods = tropical_wood

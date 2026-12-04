@@ -1,5 +1,5 @@
 # No previous file for Toboso
-culture = chichimecan
+culture = lombard
 religion = animism
 capital = "Toboso"
 trade_goods = unknown

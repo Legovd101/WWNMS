@@ -1,7 +1,7 @@
 # 2140 - Yanzhou
 owner = ARB
 controller = ARB
-culture = zhongyuan
+culture = al_misr_arabic
 religion = confucianism
 capital = "Yanzhou"
 trade_goods = grain

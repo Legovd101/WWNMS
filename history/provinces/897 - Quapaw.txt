@@ -2,7 +2,7 @@
 owner = MOR
 controller = MOR
 is_city = yes
-culture = yoron
+culture = tunisian
 religion = totemism
 capital = "Quapaw"
 trade_goods = unknown

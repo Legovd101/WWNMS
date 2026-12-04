@@ -1,5 +1,5 @@
 # No previous file for Champutun
-culture = yucatec
+culture = romanian
 owner = HUN
 controller = HUN
 is_city = yes

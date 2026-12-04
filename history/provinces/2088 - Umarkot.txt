@@ -1,7 +1,7 @@
 #2088 - Umarkot
 owner = IRE
 controller = IRE
-culture = sindhi
+culture = irish
 religion = sunni
 capital = "Umarkot"
 trade_goods = wool

@@ -1,7 +1,7 @@
 #2383 - Khukhanor Surin
 owner = KBO
 controller = KBO
-culture = khmer
+culture = tuareg
 religion = buddhism
 capital = "Khukhan"
 trade_goods = grain

@@ -1,5 +1,5 @@
 # No previous file for Mingan
-culture = innu
+culture = marathi
 religion = totemism
 capital = "Mingan"
 trade_goods = unknown

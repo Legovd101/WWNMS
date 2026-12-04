@@ -1,5 +1,5 @@
 # - São Tomé
-culture = yorumba
+culture = arakanese
 religion = shamanism#Fetishism
 capital = "São Tomé"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #2675 - Rokan
 owner = GRE
 controller = GRE
-culture = sumatran
+culture = cappadocian_greek
 religion = sunni
 capital = "Rokan"
 trade_goods = fish

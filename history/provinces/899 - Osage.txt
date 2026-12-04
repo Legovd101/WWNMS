@@ -1,5 +1,5 @@
 #899 - Osage
-culture = yoron
+culture = tunisian
 religion = totemism
 capital = "Pahatsi"
 trade_goods = grain

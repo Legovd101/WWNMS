@@ -1,7 +1,7 @@
 #4362 - West March (Dumfriesshire+Kircudbrightshire)
 owner = VIJ
 controller = VIJ
-culture = scottish
+culture = tamil
 religion = catholic
 base_tax = 3
 base_production = 3

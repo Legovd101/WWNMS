@@ -1,5 +1,5 @@
 #4859 - Gundungurra
-culture = aboriginal
+culture = bashkir
 religion = dreamtime
 capital = "Gundungurra"
 trade_goods = unknown

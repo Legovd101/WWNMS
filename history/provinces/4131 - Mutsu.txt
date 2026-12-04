@@ -1,7 +1,7 @@
 #Northern Mutsu
 owner = AZT
 controller = AZT
-culture = togoku
+culture = purepecha
 religion = shinto
 capital = "Sannohe"
 trade_goods = livestock

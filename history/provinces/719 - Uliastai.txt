@@ -1,7 +1,7 @@
 #719 - Sayin Noyan
 owner = ARB# The Oirads united much of Mongolia
 controller = ARB
-culture = khalkha
+culture = bedouin_arabic
 religion = tengri_pagan_reformed
 capital = "Uliastai"
 trade_goods = wool

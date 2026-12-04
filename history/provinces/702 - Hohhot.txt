@@ -1,7 +1,7 @@
 #702 - Ulanqab
 owner = ARB
 controller = ARB
-culture = mongol
+culture = hejazi_culture
 religion = vajrayana
 capital = "Hohhot"
 trade_goods = iron

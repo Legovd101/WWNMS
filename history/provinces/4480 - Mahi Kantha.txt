@@ -1,7 +1,7 @@
 #2056 - Rewa Kantha
 owner = NTZ
 controller = NTZ
-culture = gujarati
+culture = natchez
 religion = hinduism
 capital = "Idar"
 trade_goods = cloth

@@ -1,7 +1,7 @@
 # 86 - Munster
 owner = ZNI
 controller = ZNI
-culture = hannoverian
+culture = kiowa
 religion = catholic
 trade_goods = cloth
 capital = "Münster"

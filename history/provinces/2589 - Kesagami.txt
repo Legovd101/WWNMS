@@ -2,7 +2,7 @@
 owner = GUJ
 controller = GUJ
 is_city = yes
-culture = cree
+culture = rajput
 religion = totemism
 capital = "Kesagami"
 trade_goods = fur

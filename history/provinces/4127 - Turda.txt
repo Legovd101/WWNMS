@@ -1,7 +1,7 @@
 #1951 - Hunyad
 owner = MSA
 controller = MSA
-culture = transylvanian
+culture = malayan
 religion = orthodox
 capital = "Turda"
 trade_goods = salt# Famous salt mines

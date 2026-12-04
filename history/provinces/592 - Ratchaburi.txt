@@ -1,7 +1,7 @@
 #592 - Ratchaburi
 owner = KBO
 controller = KBO
-culture = central_thai
+culture = bilala
 religion = buddhism
 capital = "Ratchaburi"
 trade_goods = grain

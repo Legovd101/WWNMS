@@ -1,7 +1,7 @@
 # 2134 - Rebgong
 owner = HAW
 controller = HAW
-culture = tibetan
+culture = melanesian
 religion = vajrayana
 capital = "Rebgong"
 trade_goods = livestock

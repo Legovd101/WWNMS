@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = KHA
 controller = KHA
-culture = hubei
+culture = uzbehk
 religion = confucianism
 capital = "Huangzhou"
 trade_goods = grain

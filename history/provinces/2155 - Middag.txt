@@ -1,5 +1,5 @@
 # 2155 - Middag
-culture = polynesian
+culture = khoisan
 religion = animism
 capital = "Middag"
 trade_goods = unknown

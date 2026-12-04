@@ -1,7 +1,7 @@
 # 4754 - Kotor
 owner = MPC
 controller = MPC
-culture = serbian
+culture = patagonian
 religion = orthodox
 capital = "Kotor"
 trade_goods = naval_supplies

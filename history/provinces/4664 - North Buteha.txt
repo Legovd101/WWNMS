@@ -1,6 +1,6 @@
 owner = NAH
 controller = NAH
-culture = evenk
+culture = navajo
 religion = tengri_pagan_reformed
 capital = "Oroqen"
 trade_goods = livestock

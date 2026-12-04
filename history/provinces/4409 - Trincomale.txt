@@ -1,7 +1,7 @@
 #4409 - Trincomale
 owner = GRE
 controller = GRE
-culture = sinhala
+culture = griko
 religion = buddhism
 capital = "Trincomale"
 trade_goods = spices#Cinnamon

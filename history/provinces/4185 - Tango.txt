@@ -1,7 +1,7 @@
 #4185 - Tango
 owner = AZT
 controller = AZT
-culture = japanese
+culture = matlatzinca
 religion = shinto
 capital = "Miyazu"
 trade_goods = fish

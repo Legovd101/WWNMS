@@ -1,5 +1,5 @@
 #2020 - Bannock
-culture = shoshone
+culture = ryazanian
 religion = totemism
 capital = "Bannock"
 trade_goods = fur

@@ -1,5 +1,5 @@
 #1092 - Gubbi-Gubbi
-culture = aboriginal
+culture = kazani
 religion = dreamtime
 capital = "Gubbi-Gubbi"
 trade_goods = unknown

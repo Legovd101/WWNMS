@@ -1,5 +1,5 @@
 #856 - Zacatecas
-culture = chichimecan
+culture = vindhyan
 religion = animism
 #is_city = yes
 #owner = CCM

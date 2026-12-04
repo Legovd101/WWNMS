@@ -2,7 +2,7 @@
 owner = TPA
 controller = TPA
 is_city = yes
-culture = tuareg
+culture = guarani
 religion = sunni
 capital = "In Gall"
 trade_goods = salt

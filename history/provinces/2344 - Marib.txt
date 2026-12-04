@@ -1,7 +1,7 @@
 #2344 - Marib
 owner = GER
 controller = GER
-culture = yemeni_culture
+culture = lower_saxon
 religion = shiite
 capital = "Marib"
 trade_goods = livestock

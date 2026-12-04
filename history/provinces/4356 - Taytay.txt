@@ -1,5 +1,5 @@
 #4356 - Taytay
-culture = filipino
+culture = dyola
 religion = animism
 capital = "Taytay"
 trade_goods = unknown

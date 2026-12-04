@@ -1,7 +1,7 @@
 #1188 - Masapa
 owner = AYU
 controller = AYU
-culture = shona
+culture = lao
 religion = shamanism
 capital = "Massapa"
 is_city = yes

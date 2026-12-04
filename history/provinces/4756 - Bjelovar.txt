@@ -1,7 +1,7 @@
 # 4756 - Bjelovar
 owner = MSA
 controller = MSA
-culture = croatian
+culture = acehnese
 religion = catholic
 capital = "Bjelovar"
 trade_goods = grain

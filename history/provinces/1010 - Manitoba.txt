@@ -1,5 +1,5 @@
 #1010 - Manitoba
-culture = chipewyan
+culture = novgorodian
 religion = totemism
 capital = "Manitoba"
 trade_goods = unknown

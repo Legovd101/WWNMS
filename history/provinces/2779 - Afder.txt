@@ -1,7 +1,7 @@
 #2779 - Afder
 owner = GUA
 controller = GUA
-culture = somali
+culture = chacoan
 religion = sunni
 capital = "Afder"
 native_size = 40

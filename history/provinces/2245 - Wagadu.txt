@@ -2,7 +2,7 @@
 owner = POL
 controller = POL
 is_city = yes
-culture = soninke
+culture = slovak
 religion = shamanism#Fetishism
 capital = "Dia"
 trade_goods = wool

@@ -1,5 +1,5 @@
 #4852 - Wuli Wuli
-culture = gamilaraay
+culture = kazani
 religion = dreamtime
 capital = "Wuli"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #1751 - Ceuta
 owner = KON
 controller = KON
-culture = moroccan
+culture = jukun
 religion = sunni
 capital = "Cebta"
 trade_goods = fish

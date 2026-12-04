@@ -1,5 +1,5 @@
 # No previous file for Managua
-culture = miskito
+culture = hungarian
 religion = animism
 capital = "Managua"
 trade_goods = unknown

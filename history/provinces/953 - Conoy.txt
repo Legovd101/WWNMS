@@ -1,5 +1,5 @@
 #953 - Conoy
-culture = powhatan
+culture = aka
 religion = totemism
 capital = "Conoy"
 trade_goods = unknown

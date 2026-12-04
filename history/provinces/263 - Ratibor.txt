@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = MSA
 controller = MSA
-culture = schlesian
+culture = sumatran
 religion = catholic
 hre = yes
 base_tax = 3

@@ -1,5 +1,5 @@
 #2800 - Kosti
-culture = nubian
+culture = swabian
 religion = shamanism#Fetishism
 capital = "Kosti"
 native_size = 50

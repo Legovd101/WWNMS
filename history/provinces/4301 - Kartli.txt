@@ -1,7 +1,7 @@
 #4301 - Kartli
 owner = ZAN
 controller = ZAN
-culture = georgian
+culture = bena
 religion = orthodox
 capital = "Gori"
 trade_goods = silk

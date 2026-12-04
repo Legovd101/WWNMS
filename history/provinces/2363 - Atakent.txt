@@ -1,7 +1,7 @@
 # 2363 - Atakent
 owner = SPA
 controller = SPA
-culture = khazak
+culture = leonese
 religion = sunni
 capital = "Atakent"
 trade_goods = livestock

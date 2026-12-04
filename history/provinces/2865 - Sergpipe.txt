@@ -1,5 +1,5 @@
 # - Puelches
-culture = het
+culture = dagestani
 discovered_by = south_american
 religion = animism
 capital = "Puelches"

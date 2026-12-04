@@ -1,7 +1,7 @@
 #602 - Chiang Rai
 owner = BLA
 controller = BLA
-culture = northern_thai
+culture = plains_cree
 religion = buddhism
 capital = "Chiang Rai"
 trade_goods = grain

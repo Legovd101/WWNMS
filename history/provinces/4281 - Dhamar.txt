@@ -1,7 +1,7 @@
 #4281 - Dhamar
 owner = GER#Tahirids
 controller = GER#Tahirids
-culture = yemeni_culture
+culture = lower_saxon
 religion = shiite
 capital = "Dhamar"
 trade_goods = livestock

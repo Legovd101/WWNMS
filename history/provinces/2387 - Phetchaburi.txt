@@ -1,7 +1,7 @@
 #2387 - Phetchaburi
 owner = KBO
 controller = KBO
-culture = central_thai
+culture = bilala
 religion = buddhism
 capital = "Phetchaburi"
 trade_goods = tropical_wood

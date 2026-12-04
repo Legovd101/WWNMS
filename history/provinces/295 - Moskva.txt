@@ -1,7 +1,7 @@
 #295 - Moskva
 owner = GBR
 controller = GBR
-culture = russian
+culture = welsh
 religion = orthodox
 base_tax = 6
 base_production = 6

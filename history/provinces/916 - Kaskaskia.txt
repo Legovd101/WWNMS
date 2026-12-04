@@ -2,7 +2,7 @@
 owner = DAI
 controller = DAI
 is_city = yes
-culture = illini
+culture = khmer
 religion = totemism
 capital = "Kaskaskia"
 trade_goods = fur

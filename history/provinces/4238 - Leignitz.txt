@@ -2,7 +2,7 @@
 #Coal
 owner = ZNI
 controller = ZNI
-culture = schlesian
+culture = pueblo
 religion = catholic
 capital = "Liegnitz"
 trade_goods = glass

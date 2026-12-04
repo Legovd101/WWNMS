@@ -1,5 +1,5 @@
 # No previous file for Sipiwininiwak
-culture = chipewyan
+culture = novgorodian
 religion = totemism
 capital = "Sipiwininiwak"
 trade_goods = unknown

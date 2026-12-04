@@ -2,7 +2,7 @@
 owner = SEN
 controller = SEN
 is_city = yes
-culture = yorumba
+culture = iroquois
 religion = shamanism#Fetishism
 capital = "Ondo"
 trade_goods = coffee#Kola nuts

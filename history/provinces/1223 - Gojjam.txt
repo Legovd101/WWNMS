@@ -1,7 +1,7 @@
 #1223 - Gojjam
 owner = GER
 controller = GER
-culture = amhara
+culture = austrian
 religion = coptic
 capital = "Debre Asbo"
 is_city = yes

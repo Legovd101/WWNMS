@@ -1,5 +1,5 @@
 #867 - Mojave
-culture = piman
+culture = tuscan
 religion = totemism
 capital = "Cahuila"
 trade_goods = unknown

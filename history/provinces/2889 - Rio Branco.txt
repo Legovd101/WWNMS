@@ -1,5 +1,5 @@
 # - Rio Branco
-culture = carib
+culture = assamese
 discovered_by = south_american
 religion = animism
 capital = "Rio Branco"

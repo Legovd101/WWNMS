@@ -1,7 +1,7 @@
 #397 - Abu Dhabi
 owner = ZAP
 controller = ZAP
-culture = gulf_arabic
+culture = mixtec
 religion = shiite
 capital = "Abu Dhabi"
 trade_goods = livestock#Pearls

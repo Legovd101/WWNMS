@@ -1,5 +1,5 @@
 #1104 - Eiriksfjord
-culture = inuit
+culture = parsi
 religion = totemism
 capital = "Eiriksfjord"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #1824 - Wenzhou
 owner = KHA
 controller = KHA
-culture = wu
+culture = turkmeni
 religion = confucianism
 capital = "Wenzhou"
 trade_goods = chinaware

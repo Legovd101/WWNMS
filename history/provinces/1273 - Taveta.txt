@@ -1,5 +1,5 @@
 #1273 - Taveta
-culture = bantu#thagiicu
+culture = karelian#thagiicu
 religion = shamanism#Fetishism
 trade_goods = unknown
 base_tax = 1

@@ -1,5 +1,5 @@
 # No previous file for Cuetlaxtlan
-culture = totonac
+culture = panjabi
 owner = DLH
 controller = DLH
 is_city = yes

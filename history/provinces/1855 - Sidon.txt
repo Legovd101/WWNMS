@@ -1,7 +1,7 @@
 #1855 - Sidon
 owner = MNQ
 controller = MNQ
-culture = al_suryah_arabic
+culture = aleutian
 religion = shiite
 capital = "Sayda"
 trade_goods = naval_supplies

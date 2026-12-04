@@ -2,7 +2,7 @@
 owner = CAO
 controller = CAO
 is_city = yes
-culture = bozo
+culture = cree
 religion = shamanism#Fetishism
 capital = "San"
 trade_goods = iron

@@ -1,7 +1,7 @@
 #2039 - Sunderbans
 owner = SER
 controller = SER
-culture = bengali
+culture = croatian
 religion = hinduism
 capital = "Bagerhat"
 trade_goods = grain#Rice

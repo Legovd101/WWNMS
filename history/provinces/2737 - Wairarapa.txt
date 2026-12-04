@@ -1,7 +1,7 @@
 #2737 - Wairarapa
 owner = CRI
 controller = CRI
-culture = maori
+culture = crimean
 religion = animism
 capital = "Ahuriri"
 is_city = yes

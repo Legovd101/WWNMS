@@ -1,7 +1,7 @@
 #693 - Taiyuan
 owner = ARB
 controller = ARB
-culture = jin
+culture = al_suryah_arabic
 religion = confucianism
 capital = "Taiyuan"
 trade_goods = iron

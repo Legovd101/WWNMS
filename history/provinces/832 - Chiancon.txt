@@ -1,7 +1,7 @@
 #832 - Tunja
 owner = KOR
 controller = KOR
-culture = muisca
+culture = korean
 religion = inti
 capital = "Tunja"
 is_city = yes

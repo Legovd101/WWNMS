@@ -1,7 +1,7 @@
 #2069 - Kumaon
 owner = CUA
 controller = CUA
-culture = pahari
+culture = ge
 religion = hinduism
 capital = "Champawat"
 trade_goods = naval_supplies

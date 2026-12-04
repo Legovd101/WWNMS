@@ -1,7 +1,7 @@
 #1116 - Wolof
 owner = POL
 controller = POL
-culture = senegambian
+culture = sorbian
 is_city = yes
 base_manpower = 2
 religion = shamanism#Fetishism

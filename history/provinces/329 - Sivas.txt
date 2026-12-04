@@ -1,7 +1,7 @@
 #329 - Sivas
 owner = ZAN
 controller = ZAN
-culture = turkish
+culture = swahili
 religion = shiite
 capital = "Sivas"
 trade_goods = livestock

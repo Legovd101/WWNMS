@@ -1,6 +1,6 @@
 #Lapland, the far north wastelands.
 capital = "Jokkmokk"
-culture = sapmi
+culture = tecos
 add_core = SMI
 religion = catholic
 base_tax = 1

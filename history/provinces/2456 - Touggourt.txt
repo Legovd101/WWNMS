@@ -1,7 +1,7 @@
 # - Touggourt
 owner = CHU
 controller = CHU
-culture = algerian
+culture = nivkh
 religion = sunni
 capital = "Touggourt"
 trade_goods = spices

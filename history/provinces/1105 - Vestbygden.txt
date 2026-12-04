@@ -1,5 +1,5 @@
 #1105 - Vestbygden
-culture = inuit
+culture = parsi
 religion = totemism
 capital = "Vestbygden"
 trade_goods = unknown

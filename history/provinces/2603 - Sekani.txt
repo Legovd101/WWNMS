@@ -1,5 +1,5 @@
 # No previous file for Sekani
-culture = athabascan
+culture = novgorodian
 religion = totemism
 capital = "Sekani"
 trade_goods = unknown

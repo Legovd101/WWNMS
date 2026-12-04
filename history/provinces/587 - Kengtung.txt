@@ -1,7 +1,7 @@
 #587 - Kengtung
 owner = BLA
 controller = BLA
-culture = shan
+culture = plains_cree
 religion = animism
 capital = "Kengtung"
 trade_goods = tropical_wood

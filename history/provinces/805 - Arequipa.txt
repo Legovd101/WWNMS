@@ -1,5 +1,5 @@
 #805 - Arequipa
-culture = aimara
+culture = livonian
 religion = inti
 capital = "Arequipa"
 trade_goods = grain

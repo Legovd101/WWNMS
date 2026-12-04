@@ -1,7 +1,7 @@
 #641 - Makassar
 owner = INC
 controller = INC
-culture = sulawesi
+culture = aimara
 religion = animism
 capital = "Makassar"
 trade_goods = spices

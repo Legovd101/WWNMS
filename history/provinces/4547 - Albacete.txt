@@ -1,7 +1,7 @@
 #221 - Murcia
 owner = KON# Juan II of Castille
 controller = KON
-culture = andalucian
+culture = kongolese
 religion = catholic
 base_tax = 2
 base_production = 2

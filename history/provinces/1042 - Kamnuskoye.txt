@@ -1,5 +1,5 @@
 #1042 - Kamnuskoye
-culture = yakut
+culture = persian
 religion = tengri_pagan_reformed
 capital = "Sakha"
 trade_goods = unknown

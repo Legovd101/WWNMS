@@ -1,5 +1,5 @@
 #910 - Chippewa
-culture = anishinabe
+culture = vietnamese
 religion = totemism
 capital = "Makoua"
 trade_goods = unknown

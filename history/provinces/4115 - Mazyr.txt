@@ -1,7 +1,7 @@
 # - Mazyr
 owner = CHD
 controller = CHD
-culture = byelorussian
+culture = jharkhandi
 religion = orthodox
 base_tax = 2
 base_production = 2

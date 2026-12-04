@@ -1,7 +1,7 @@
 #1013 - Cheongju
 owner = ZIM
 controller = ZIM
-culture = korean
+culture = nguni
 religion = confucianism
 capital = "Cheongju"
 trade_goods = grain

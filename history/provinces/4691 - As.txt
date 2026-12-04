@@ -1,5 +1,5 @@
 # 4691 - As
-culture = ostyaki
+culture = lipan
 religion = tengri_pagan_reformed
 capital = "As"
 trade_goods = unknown

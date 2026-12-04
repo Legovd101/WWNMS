@@ -1,7 +1,7 @@
 #4408 - Salavata
 owner = GRE
 controller = GRE
-culture = sinhala
+culture = griko
 religion = buddhism
 capital = "Salavata"
 trade_goods = spices#Cinnamon

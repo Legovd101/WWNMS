@@ -1,5 +1,5 @@
 #1127 - Tuat
-culture = tuareg
+culture = jukun
 capital = "Tawat"
 religion = sunni
 trade_goods = unknown

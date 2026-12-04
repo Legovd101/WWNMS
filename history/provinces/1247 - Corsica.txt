@@ -1,7 +1,7 @@
 #1247 - Corsica
 owner = MAK
 controller = MAK
-culture = sardinian
+culture = nubian
 religion = catholic
 capital = "Bastia"
 hre = yes

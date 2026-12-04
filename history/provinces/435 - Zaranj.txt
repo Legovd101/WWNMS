@@ -1,7 +1,7 @@
 #435 - Sistan
 owner = SPA
 controller = SPA
-culture = khorasani
+culture = castillian
 religion = sunni
 capital = "Zaranj"
 trade_goods = wool

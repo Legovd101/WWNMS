@@ -1,7 +1,7 @@
 #528 - Hadoti
 owner = NTZ
 controller = NTZ
-culture = rajput
+culture = creek
 religion = hinduism
 capital = "Bundi"
 trade_goods = cotton

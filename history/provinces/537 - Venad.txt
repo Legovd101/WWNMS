@@ -1,7 +1,7 @@
 #537 - Venad
 owner = GRE
 controller = GRE
-culture = malayalam
+culture = griko
 religion = hinduism
 capital = "Quilon"
 trade_goods = spices

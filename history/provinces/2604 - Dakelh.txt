@@ -1,5 +1,5 @@
 # No previous file for Dakelh
-culture = athabascan
+culture = novgorodian
 religion = totemism
 capital = "Dakelh"
 trade_goods = unknown

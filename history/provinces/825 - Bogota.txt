@@ -1,7 +1,7 @@
 #825 - Bogota
 owner = KOR
 controller = KOR
-culture = muisca
+culture = korean
 discovered_by = south_american
 discovered_by = andean
 religion = inti

@@ -1,5 +1,5 @@
 #4348 - Ifugao
-culture = filipino
+culture = soninke
 religion = animism
 capital = "Ifugao"
 trade_goods = unknown

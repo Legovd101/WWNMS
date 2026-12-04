@@ -1,5 +1,5 @@
 #4059 - Shaga
-culture = masaba
+culture = lacandon
 religion = shamanism#Fetishism
 trade_goods = unknown
 base_tax = 2

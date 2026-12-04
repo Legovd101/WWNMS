@@ -1,7 +1,7 @@
 #2196 - Guria
 owner = ZAN
 controller = ZAN
-culture = georgian
+culture = bantu
 religion = orthodox
 capital = "Batumi"
 trade_goods = fish

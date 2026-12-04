@@ -1,6 +1,6 @@
 owner = MAL
 controller = MAL
-culture = bornean
+culture = bozo
 religion = hinduism
 capital = "Sangkulirang"
 trade_goods = spices

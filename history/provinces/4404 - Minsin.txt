@@ -1,7 +1,7 @@
 #4404 - Minsin
 owner = KHA
 controller = KHA
-culture = kachin
+culture = chahar
 religion = animism
 capital = "Minsin"
 trade_goods = grain

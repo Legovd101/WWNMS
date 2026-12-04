@@ -1,7 +1,7 @@
 #526 - Mandu
 owner = NTZ
 controller = NTZ
-culture = malvi
+culture = yamasee
 religion = hinduism
 capital = "Mandu"
 trade_goods = dyes

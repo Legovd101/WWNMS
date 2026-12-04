@@ -1,7 +1,7 @@
 #689 - Hanzhong
 owner = HAW
 controller = HAW
-culture = xibei
+culture = maori
 religion = confucianism
 capital = "Hanzhong"
 trade_goods = iron

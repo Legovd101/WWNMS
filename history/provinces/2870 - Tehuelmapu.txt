@@ -1,5 +1,5 @@
 # - Tehuelmapu
-culture = patagonian
+culture = armenian
 religion = animism
 capital = "Tehuelmapu"
 trade_goods = unknown

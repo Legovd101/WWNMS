@@ -1,7 +1,7 @@
 #2703 - Lehad Datu
 owner = MAL
 controller = MAL
-culture = bornean
+culture = bozo
 religion = sunni
 capital = "Lehad Datu"
 trade_goods = spices

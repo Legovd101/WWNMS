@@ -1,7 +1,7 @@
 #2057 - Bhelsa
 owner = NTZ
 controller = NTZ
-culture = malvi
+culture = yoron
 religion = hinduism
 capital = "Bhelsa"
 trade_goods = cloth

@@ -1,5 +1,5 @@
 # No previous file for Hualapai
-culture = piman
+culture = tuscan
 religion = totemism
 capital = "Hualapai"
 trade_goods = unknown

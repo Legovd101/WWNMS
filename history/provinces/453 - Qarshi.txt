@@ -1,7 +1,7 @@
 #453 - Qarshi
 owner = SPA
 controller = SPA
-culture = uzbehk
+culture = leonese
 religion = sunni
 capital = "Qarshi"
 trade_goods = cotton

@@ -1,5 +1,5 @@
 # No previous file for Honniasont
-culture = tionontate
+culture = fon
 religion = totemism
 capital = "Honniasont"
 trade_goods = unknown

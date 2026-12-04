@@ -1,7 +1,7 @@
 #79 - Würzburg
 owner = MIN
 controller = MIN
-culture = franconian
+culture = chihan
 religion = catholic
 base_tax = 4
 base_production = 4

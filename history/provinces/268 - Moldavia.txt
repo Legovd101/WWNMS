@@ -1,7 +1,7 @@
 #268 - Moldavia
 owner = CHD
 controller = CHD
-culture = romanian
+culture = garjati
 religion = orthodox
 base_tax = 5
 base_production = 4

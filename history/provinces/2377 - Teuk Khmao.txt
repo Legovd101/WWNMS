@@ -1,7 +1,7 @@
 #2377- Teuk Khmao
 owner = KBO
 controller = KBO
-culture = khmer
+culture = senegambian
 religion = hinduism
 capital = "Oc Eo"
 trade_goods = fish

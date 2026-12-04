@@ -1,7 +1,7 @@
 #418 - Diyarbakir
 owner = ZAN
 controller = ZAN
-culture = kurdish
+culture = swahili
 religion = sunni
 capital = "Diyar Bekir"
 trade_goods = livestock

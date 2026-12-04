@@ -1,5 +1,5 @@
 # No previous file for Okanagan
-culture = salish
+culture = russian
 religion = totemism
 capital = "Okanagan"
 trade_goods = unknown

@@ -1,5 +1,5 @@
 #2802 - Kobbe
-culture = tunjur
+culture = swabian
 religion = shamanism#Fetishism
 capital = "Kobbe"
 add_core = DAR

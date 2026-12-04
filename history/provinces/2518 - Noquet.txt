@@ -1,5 +1,5 @@
 # No previous file for Noquet
-culture = anishinabe
+culture = vietnamese
 religion = totemism
 capital = "Noquet"
 trade_goods = unknown

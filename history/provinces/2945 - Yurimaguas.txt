@@ -1,5 +1,5 @@
 # - Yurimaguas
-culture = jivaro
+culture = samoyed
 religion = animism
 capital = "Yurimaguas"
 trade_goods = unknown

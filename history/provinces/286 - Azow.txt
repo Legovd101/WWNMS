@@ -1,7 +1,7 @@
 #286 - Azow
 owner = GBR
 controller = GBR
-culture = crimean
+culture = english
 religion = sunni
 base_tax = 3
 base_production = 3

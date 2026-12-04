@@ -1,6 +1,6 @@
 owner = PER
 controller = PER
-culture = manchu
+culture = baluchi
 religion = confucianism
 capital = "Ningguta"
 trade_goods = iron

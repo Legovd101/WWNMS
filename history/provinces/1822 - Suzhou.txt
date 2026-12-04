@@ -1,7 +1,7 @@
 #1822 - Suzhou
 owner = KHA
 controller = KHA
-culture = wu
+culture = uyghur
 religion = confucianism
 capital = "Suzhou"
 trade_goods = silk

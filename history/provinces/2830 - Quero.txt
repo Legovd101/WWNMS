@@ -1,7 +1,7 @@
 # - Quero
 owner = LIT
 controller = LIT
-culture = inca
+culture = pruthenian
 religion = inti
 capital = "Quero"
 trade_goods = wool

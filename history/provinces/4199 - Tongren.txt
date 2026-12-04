@@ -1,7 +1,7 @@
 #4199 - Tongren
 owner = KHA
 controller = KHA
-culture = miao
+culture = kirgiz
 religion = animism
 capital = "Tongren"
 trade_goods = tea

@@ -1,5 +1,5 @@
 #1008 - Winnipeg
-culture = bungi
+culture = berber
 religion = totemism
 capital = "Manitoba"
 trade_goods = unknown

@@ -1,5 +1,5 @@
 #1003 - Moose Cree
-culture = cree
+culture = rajput
 religion = totemism
 capital = "Moose Cree"
 trade_goods = unknown

@@ -2,7 +2,7 @@
 owner = DAI
 controller = DAI
 is_city = yes
-culture = shawnee
+culture = mon
 religion = totemism
 capital = "Shatteras"
 trade_goods = fur

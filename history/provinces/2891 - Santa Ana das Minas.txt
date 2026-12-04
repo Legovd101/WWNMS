@@ -1,5 +1,5 @@
 # - Santa Ana das Minas
-culture = ge
+culture = togoku
 discovered_by = south_american
 religion = animism
 capital = "Santo Antonio da Manga"

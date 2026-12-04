@@ -1,5 +1,5 @@
 #482 - Bahamas
-culture = arawak
+culture = burgundian
 religion = animism
 capital = "Bahamas"
 trade_goods = unknown

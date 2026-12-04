@@ -1,7 +1,7 @@
 #2036 - Baglana
 owner = NTZ
 controller = NTZ
-culture = marathi
+culture = natchez
 religion = hinduism
 capital = "Mayuragiri"
 trade_goods = grain#Millet

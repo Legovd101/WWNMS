@@ -1,7 +1,7 @@
 # - Sternberg
 owner = ZNI
 controller = ZNI
-culture = saxon
+culture = piman
 religion = catholic
 hre = yes
 base_tax = 3

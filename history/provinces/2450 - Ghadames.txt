@@ -1,7 +1,7 @@
 # - Ghadames
 owner = CHU
 controller = CHU
-culture = tunisian
+culture = nivkh
 religion = sunni
 capital = "Ghadames"
 trade_goods = spices#Dates

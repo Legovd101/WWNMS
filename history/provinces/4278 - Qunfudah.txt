@@ -1,7 +1,7 @@
 #4278 - Qunfudhah
 owner = ZAP
 controller = ZAP
-culture = hejazi_culture
+culture = zapotek
 religion = shiite
 capital = "Qunfudhah"
 trade_goods = incense

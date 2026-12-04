@@ -1,7 +1,7 @@
 #711 - Qarqan
 owner = HAW
 controller = HAW
-culture = uyghur
+culture = polynesian
 religion = vajrayana
 capital = "Qarqan"
 trade_goods = livestock

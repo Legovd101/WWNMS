@@ -1,7 +1,7 @@
 #443 - Ust Yurt
 owner = MIK
 controller = MIK
-culture = nogaybak
+culture = mikmaq
 religion = sunni
 capital = "Ust Yurt"
 trade_goods = livestock

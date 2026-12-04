@@ -1,7 +1,7 @@
 #2787 - Hamasien
 owner = GER
 controller = GER
-culture = tigray
+culture = franconian
 religion = coptic
 capital = "Debarwa"
 is_city = yes

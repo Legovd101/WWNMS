@@ -1,7 +1,7 @@
 #1108 - Te Moana a Toi
 owner = CRI
 controller = CRI
-culture = maori
+culture = crimean
 religion = animism
 capital = "Tauranga"
 is_city = yes

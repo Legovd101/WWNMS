@@ -1,5 +1,5 @@
 #2698 - Pangasinan
-culture = filipino
+culture = soninke
 religion = animism
 capital = "Binalatongan"
 trade_goods = salt

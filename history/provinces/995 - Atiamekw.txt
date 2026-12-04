@@ -1,5 +1,5 @@
 #995 - Atiamekw
-culture = innu
+culture = sindhi
 religion = totemism
 capital = "Tadoussac"
 trade_goods = unknown

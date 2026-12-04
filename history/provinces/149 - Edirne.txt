@@ -1,7 +1,7 @@
 #149 - Edirne
 owner = CAB
 controller = CAB
-culture = greek
+culture = maipurean
 religion = orthodox
 capital = "Edirne"
 trade_goods = cloth

@@ -1,6 +1,6 @@
 owner = MAY
 controller = MAY
-culture = luba
+culture = putun
 religion = shamanism#Fetishism
 capital = "Kazembe Lualaba"
 trade_goods = salt

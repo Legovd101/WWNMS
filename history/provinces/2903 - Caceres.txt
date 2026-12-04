@@ -1,5 +1,5 @@
 # - Caceres
-culture = maipurean
+culture = manchu
 discovered_by = south_american
 religion = animism
 capital = "Caceres"

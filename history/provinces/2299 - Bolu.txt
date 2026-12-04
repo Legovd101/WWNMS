@@ -1,7 +1,7 @@
 #2299 - Bolu
 owner = ZAN
 controller = ZAN
-culture = turkish
+culture = bantu
 religion = sunni
 capital = "Bolu"
 trade_goods = fish

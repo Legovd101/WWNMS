@@ -1,7 +1,7 @@
 #556 - Lower Doab
 owner = SER
 controller = SER
-culture = avadhi
+culture = bosnian
 religion = hinduism
 capital = "Allahabad"
 trade_goods = cloth

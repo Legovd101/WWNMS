@@ -1,7 +1,7 @@
 #4415 - Negapatam 
 owner = GRE
 controller = GRE
-culture = tamil
+culture = griko
 religion = hinduism
 capital = "Negapatam"
 trade_goods = cloth

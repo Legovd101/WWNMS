@@ -2,7 +2,7 @@
 owner = ITA
 controller = ITA
 is_city = yes
-culture = pueblo
+culture = umbrian
 religion = totemism
 capital = "Zia"
 trade_goods = grain

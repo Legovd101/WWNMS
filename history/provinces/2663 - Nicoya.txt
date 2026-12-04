@@ -1,5 +1,5 @@
 # No previous file for Nicoya
-culture = muisca
+culture = hungarian
 discovered_by = MCA
 religion = animism
 capital = "Nicoya"

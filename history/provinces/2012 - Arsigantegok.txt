@@ -1,5 +1,5 @@
 #2012 - Arsigantegok
-culture = abenaki
+culture = nupe
 religion = totemism
 capital = "Arsigantegok"
 trade_goods = unknown

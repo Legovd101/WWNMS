@@ -1,7 +1,7 @@
 # 2160 - Ngaichow
 owner = KHA
 controller = KHA
-culture = chimin
+culture = mongol
 religion = confucianism
 capital = "Ngaichow"
 trade_goods = incense

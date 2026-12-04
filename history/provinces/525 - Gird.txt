@@ -1,7 +1,7 @@
 #525 - Gird
 owner = CUA
 controller = CUA
-culture = vindhyan
+culture = charruan
 religion = hinduism
 capital = "Gwalior"
 trade_goods = dyes

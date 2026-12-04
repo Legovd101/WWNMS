@@ -1,7 +1,7 @@
 #2311 - Samawah
 owner = MIS
 controller = MIS
-culture = al_iraqiya_arabic
+culture = miskito
 religion = shiite
 capital = "Najaf"
 trade_goods = spices#Dates

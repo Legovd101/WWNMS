@@ -1,7 +1,7 @@
 #624 - Banten
 owner = GRE
 controller = GRE
-culture = sundanese
+culture = cappadocian_greek
 religion = hinduism
 capital = "Banten"
 trade_goods = spices

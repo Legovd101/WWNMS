@@ -1,7 +1,7 @@
 #659 - Lingga
 owner = GRE
 controller = GRE
-culture = sumatran
+culture = greek
 religion = sunni
 capital = "Lingga"
 trade_goods = fish

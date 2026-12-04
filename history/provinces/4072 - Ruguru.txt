@@ -1,7 +1,7 @@
 # - Ruguru
 owner = MAY
 controller = MAY
-culture = rwandan#Ha
+culture = yucatec#Ha
 religion = shamanism#Fetishism
 trade_goods = salt
 capital = "Ruguru"

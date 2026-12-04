@@ -1,5 +1,5 @@
 #9001 - Twsana
-culture = khoisan
+culture = zhuang
 religion = shamanism#Fetishism
 capital = "Vryburg"
 trade_goods = unknown

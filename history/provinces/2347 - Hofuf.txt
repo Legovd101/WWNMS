@@ -1,7 +1,7 @@
 #2347 - Hofuf
 owner = ZAP
 controller = ZAP
-culture = gulf_arabic
+culture = tlapanec
 religion = shiite
 capital = "Hofuf"
 trade_goods = spices#Dates

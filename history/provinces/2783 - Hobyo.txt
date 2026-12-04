@@ -2,7 +2,7 @@
 owner = GUA
 controller = GUA
 add_core = HOB
-culture = somali
+culture = chacoan
 religion = sunni
 capital = "Hobyo"
 trade_goods = grain

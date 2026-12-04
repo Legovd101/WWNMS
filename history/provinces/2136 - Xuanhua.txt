@@ -1,7 +1,7 @@
 # 2136 - Xuanhua
 owner = ARB
 controller = ARB
-culture = jin
+culture = gulf_arabic
 religion = confucianism
 capital = "Xuanhua"
 trade_goods = grain

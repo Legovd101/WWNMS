@@ -1,5 +1,5 @@
 #2717 - Sula
-culture = moluccan
+culture = chimuan
 religion = animism
 capital = "Sula"
 trade_goods = unknown

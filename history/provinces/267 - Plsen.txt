@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 capital = "Plzen"
-culture = czech
+culture = pueblo
 religion = catholic
 trade_goods = naval_supplies
 hre = yes

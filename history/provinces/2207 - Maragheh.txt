@@ -1,7 +1,7 @@
 #2207 - Maragheh
 owner = MIS
 controller = MIS
-culture = azerbaijani
+culture = cara
 religion = shiite
 capital = "Marageh"
 trade_goods = wool

@@ -1,5 +1,5 @@
 #754 - Itamaraca
-culture = tupinamba
+culture = oriya
 discovered_by = south_american
 religion = animism
 capital = "Filipeia"

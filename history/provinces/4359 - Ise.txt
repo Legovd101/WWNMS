@@ -1,7 +1,7 @@
 #4359 - Ise
 owner = AZT
 controller = AZT
-culture = japanese
+culture = matlatzinca
 religion = shinto
 capital = "Kiriyama"
 trade_goods = fish

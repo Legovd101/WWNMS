@@ -1,7 +1,7 @@
 #4457 - Cambay/Khambhat
 owner = NTZ
 controller = NTZ
-culture = gujarati
+culture = chickasaw
 religion = hinduism
 capital = "Khambhat"
 trade_goods = cloth#Chintz

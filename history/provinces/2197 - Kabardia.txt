@@ -1,7 +1,7 @@
 #2197 - Kabardia
 owner = ZAN
 controller = ZAN
-culture = circassian
+culture = madagasque
 religion = orthodox
 capital = "Nalchik"
 trade_goods = wool

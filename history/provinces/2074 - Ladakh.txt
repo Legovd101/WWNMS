@@ -1,7 +1,7 @@
 #2074 - Ladakh
 owner = HAW
 controller = HAW
-culture = tibetan
+culture = polynesian
 religion = vajrayana
 capital = "Leh"
 trade_goods = wool

@@ -1,7 +1,7 @@
 #410 - Iraq-i-Arab
 owner = MIS
 controller = MIS
-culture = al_iraqiya_arabic
+culture = miskito
 religion = sunni
 capital = "Baghdad"
 trade_goods = cloth

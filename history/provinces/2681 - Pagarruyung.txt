@@ -1,7 +1,7 @@
 #2681 - Pagarruyung
 owner = GRE
 controller = GRE
-culture = sumatran
+culture = cappadocian_greek
 religion = buddhism
 capital = "Pagarruyung"
 trade_goods = gold

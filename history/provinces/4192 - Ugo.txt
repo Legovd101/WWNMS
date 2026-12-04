@@ -1,7 +1,7 @@
 #4192 - Ugo
 owner = AZT
 controller = AZT
-culture = togoku
+culture = purepecha
 religion = shinto
 capital = "Akita"
 trade_goods = fish

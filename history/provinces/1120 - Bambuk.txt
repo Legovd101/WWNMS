@@ -1,7 +1,7 @@
 #1120 - Bambuk
 owner = POL
 controller = POL
-culture = soninke
+culture = polish
 is_city = yes
 base_manpower = 2
 religion = shamanism#Fetishism

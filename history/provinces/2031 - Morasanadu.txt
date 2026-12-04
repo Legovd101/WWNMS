@@ -1,7 +1,7 @@
 #2031 - Morasanadu
 owner = CAD
 controller = CAD
-culture = kannada
+culture = wichita
 religion = hinduism
 capital = "Devarayanagara"
 trade_goods = grain

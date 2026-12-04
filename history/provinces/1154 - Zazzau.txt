@@ -1,7 +1,7 @@
 #1154 - Zazzau
 owner = SEN
 controller = SEN
-culture = hausa
+culture = huron
 is_city = yes
 base_manpower = 3
 religion = shamanism#Fetishism

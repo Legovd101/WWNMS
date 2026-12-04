@@ -1,7 +1,7 @@
 #Tunhe
 owner = PER
 controller = PER
-culture = manchu
+culture = luri
 religion = tengri_pagan_reformed
 capital = "Tunhe"
 trade_goods = livestock

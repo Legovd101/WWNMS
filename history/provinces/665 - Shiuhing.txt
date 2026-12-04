@@ -1,7 +1,7 @@
 #665 - Jiangmen
 owner = KHA
 controller = KHA
-culture = cantonese
+culture = mongol
 religion = confucianism
 capital = "Shiuhing"
 trade_goods = chinaware

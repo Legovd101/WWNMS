@@ -2,7 +2,7 @@
 owner = BEN
 controller = BEN
 is_city = yes
-culture = susquehannock
+culture = fon
 religion = totemism
 capital = "Atrakwaye"
 trade_goods = grain

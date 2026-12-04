@@ -1,5 +1,5 @@
 #2438 - Kharya
-culture = yakut
+culture = persian
 religion = tengri_pagan_reformed
 capital = "Kharya"
 trade_goods = unknown

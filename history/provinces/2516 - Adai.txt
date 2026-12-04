@@ -1,5 +1,5 @@
 # No previous file for Adai
-culture = caddo
+culture = cosmopolitan_french
 religion = totemism
 capital = "Adai"
 trade_goods = unknown

@@ -1,5 +1,5 @@
 # No previous file for Galam
-culture = fulani
+culture = sorbian
 religion = shamanism#Fetishism
 capital = "Galam"
 trade_goods = unknown

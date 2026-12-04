@@ -1,7 +1,7 @@
 #2332 - Truba
 owner = ZAP
 controller = ZAP
-culture = hejazi_culture
+culture = zapotek
 religion = sunni
 capital = "Truba"
 trade_goods = livestock

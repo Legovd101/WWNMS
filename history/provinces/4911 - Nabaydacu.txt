@@ -1,5 +1,5 @@
 # No previous file for Nabaydacu
-culture = caddo
+culture = neapolitan
 religion = totemism
 capital = "Nabaydacu"
 trade_goods = unknown

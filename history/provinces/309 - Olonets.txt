@@ -1,7 +1,7 @@
 #309 - Olonets
 owner = SOM
 controller = SOM
-culture = karelian
+culture = tigray
 religion = orthodox
 base_tax = 3
 base_production = 3

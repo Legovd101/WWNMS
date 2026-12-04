@@ -1,7 +1,7 @@
 # 2112 - Andong
 owner = ZIM
 controller = ZIM
-culture = manchu
+culture = shona
 religion = confucianism
 capital = "Andong"
 trade_goods = grain

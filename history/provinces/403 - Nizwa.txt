@@ -1,7 +1,7 @@
 #403 - Nizwa
 owner = ZAP
 controller = ZAP
-culture = omani_culture
+culture = mixtec
 religion = ibadi
 capital = "Nizwa"
 trade_goods = wool

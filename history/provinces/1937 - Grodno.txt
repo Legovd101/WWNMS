@@ -1,7 +1,7 @@
 #277 - Grodno
 owner = SOM
 controller = SOM
-culture = byelorussian
+culture = harari
 religion = orthodox
 base_tax = 2
 base_production = 2

@@ -1,7 +1,7 @@
 # No previous file for Kituwah
 owner = GMI
 controller = GMI
-culture = cherokee
+culture = yura
 religion = totemism
 capital = "Kituwah"
 trade_goods = tobacco

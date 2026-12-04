@@ -1,7 +1,7 @@
 #2742 - North Hamgyeong
 owner = PER
 controller = PER
-culture = manchu
+culture = baluchi
 religion = confucianism
 capital = "Gyeongwon"
 trade_goods = naval_supplies

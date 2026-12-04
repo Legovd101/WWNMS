@@ -1,7 +1,7 @@
 #4472 - Monghyr
 owner = SER
 controller = SER
-culture = bihari
+culture = bulgarian
 religion = hinduism
 capital = "Monghyr"
 trade_goods = silk

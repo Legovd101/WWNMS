@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = ARB
 controller = ARB
-culture = mongol
+culture = hejazi_culture
 religion = vajrayana
 capital = "Ordos"
 trade_goods = livestock

@@ -1,7 +1,7 @@
 #Makua
 owner = SCA
 controller = SCA
-culture = makua
+culture = danish
 religion = shamanism#Fetishism
 capital = "Makua"
 is_city = yes

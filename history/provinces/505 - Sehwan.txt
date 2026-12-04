@@ -1,7 +1,7 @@
 #505 - Sehwan
 owner = IRE
 controller = IRE
-culture = sindhi
+culture = irish
 religion = sunni
 capital = "Sehwan"
 trade_goods = silk#Silk cloth, fine calicoes, painted cloth

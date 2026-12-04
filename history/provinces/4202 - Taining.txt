@@ -1,7 +1,7 @@
 # 4202 - Taining
 owner = ZIM
 controller = ZIM
-culture = chahar
+culture = shona
 religion = vajrayana
 capital = "Baichungtze"
 trade_goods = livestock

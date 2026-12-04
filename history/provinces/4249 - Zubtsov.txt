@@ -1,7 +1,7 @@
 #4249 - Zubtsov
 owner = GBR
 controller = GBR
-culture = russian
+culture = scottish
 religion = orthodox
 base_tax = 2
 base_production = 2

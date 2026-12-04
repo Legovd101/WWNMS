@@ -1,7 +1,7 @@
 #1815 - Pathein
 owner = BLA
 controller = BLA
-culture = mon
+culture = blackfoot
 religion = buddhism
 capital = "Pathein"
 trade_goods = grain

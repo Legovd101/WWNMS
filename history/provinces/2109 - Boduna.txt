@@ -1,7 +1,7 @@
 # 2109 - Boduna
 owner = ZIM
 controller = ZIM
-culture = chahar
+culture = shona
 religion = vajrayana
 capital = "Boduna"
 trade_goods = iron

@@ -1,7 +1,7 @@
 #305 - Perm
 owner = NAH
 controller = NAH
-culture = uralic
+culture = mescalero
 religion = tengri_pagan_reformed#Sami Shamanism
 base_tax = 4
 base_production = 4

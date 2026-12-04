@@ -1,5 +1,5 @@
 # No previous file for Mengkonkia
-culture = miami
+culture = khmer
 religion = totemism
 capital = "Mengkonkia"
 trade_goods = unknown

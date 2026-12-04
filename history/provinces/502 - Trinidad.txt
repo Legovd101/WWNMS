@@ -1,5 +1,5 @@
 #502 - Trinidad
-culture = carib
+culture = wallonian
 religion = animism
 capital = "Trinidad"
 trade_goods = unknown

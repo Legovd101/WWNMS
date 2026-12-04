@@ -1,7 +1,7 @@
 #2729 - Yolngu
 owner = CRI
 controller = CRI
-culture = gunwinyguan
+culture = mishary
 religion = dreamtime
 capital = "Yolngu"
 is_city = yes

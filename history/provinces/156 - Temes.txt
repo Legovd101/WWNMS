@@ -1,7 +1,7 @@
 #156 - Temes
 owner = MSA
 controller = MSA
-culture = transylvanian
+culture = cham
 religion = catholic
 capital = "Temesvár"
 trade_goods = wool

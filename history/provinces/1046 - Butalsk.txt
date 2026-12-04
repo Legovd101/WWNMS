@@ -1,5 +1,5 @@
 #1046 - Butalsk
-culture = yakut
+culture = navajo
 religion = tengri_pagan_reformed
 capital = "Ust-Maya"
 trade_goods = unknown

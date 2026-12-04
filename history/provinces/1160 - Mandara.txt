@@ -1,7 +1,7 @@
 #1160 - Mandara
 owner = SEN
 controller = SEN
-culture = kanuri
+culture = cherokee
 religion = shamanism#Fetishism
 capital = "Wandala"
 is_city = yes

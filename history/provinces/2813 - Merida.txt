@@ -1,5 +1,5 @@
 # - Merida
-culture = carib
+culture = uralic
 discovered_by = south_american
 discovered_by = MCA
 religion = animism

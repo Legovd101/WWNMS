@@ -1,7 +1,7 @@
 #4442 - Washim
 owner = CYA
 controller = CYA
-culture = marathi
+culture = chachapoyan
 religion = hinduism
 capital = "Washim"
 trade_goods = cloth

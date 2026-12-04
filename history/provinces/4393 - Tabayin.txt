@@ -1,7 +1,7 @@
 #4393 - Tabayin
 owner = BLA
 controller = BLA
-culture = burmese
+culture = bungi
 religion = buddhism
 capital = "Tabayin"
 trade_goods = cotton

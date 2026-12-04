@@ -1,7 +1,7 @@
 #615 - Luang Prabang
 owner = BLA
 controller = BLA
-culture = lao
+culture = plains_cree
 religion = animism
 capital = "Xieng Tong"
 trade_goods = chinaware

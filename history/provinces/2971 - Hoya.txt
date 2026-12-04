@@ -1,7 +1,7 @@
 #2971 - Hoya
 owner = ZNI
 controller = ZNI
-culture = hannoverian
+culture = kiowa
 religion = catholic
 capital = "Hoya"
 trade_goods = livestock

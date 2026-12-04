@@ -1,7 +1,7 @@
 #1837 - Etchu
 owner = AZT
 controller = AZT
-culture = togoku
+culture = totonac
 religion = shinto
 capital = "Kanazawa"
 trade_goods = grain

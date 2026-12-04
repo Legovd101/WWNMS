@@ -1,5 +1,5 @@
 #1165 - Gabon
-culture = kongolese
+culture = arakanese
 religion = shamanism#Fetishism
 capital = "Gabon"
 trade_goods = unknown

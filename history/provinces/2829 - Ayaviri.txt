@@ -1,7 +1,7 @@
 # - Ayaviri
 owner = LIT
 controller = LIT
-culture = aimara
+culture = pruthenian
 religion = inti
 capital = "Ayaviri"
 is_city = yes

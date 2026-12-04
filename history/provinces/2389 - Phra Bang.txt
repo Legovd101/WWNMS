@@ -1,7 +1,7 @@
 #2389 - Phra Bang
 owner = KBO
 controller = KBO
-culture = central_thai
+culture = fulani
 religion = buddhism
 capital = "Phra Bang"
 trade_goods = tropical_wood

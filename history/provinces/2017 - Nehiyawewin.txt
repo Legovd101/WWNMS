@@ -1,5 +1,5 @@
 #2017 - Nehiyawewin
-culture = chipewyan
+culture = novgorodian
 religion = totemism
 capital = "Nehiyawewin"
 trade_goods = unknown

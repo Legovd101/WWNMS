@@ -1,7 +1,7 @@
 #Buzinza
 owner = MAY
 controller = MAY
-culture = takama
+culture = lacandon
 religion = shamanism#Fetishism
 capital = "Buzinza"
 trade_goods = iron

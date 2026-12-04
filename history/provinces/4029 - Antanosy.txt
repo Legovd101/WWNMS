@@ -1,7 +1,7 @@
 #4029 - Antanosy
 owner = AYU
 controller = AYU
-culture = madagasque
+culture = central_thai
 religion = sunni
 capital = "Antanosy"
 trade_goods = slaves

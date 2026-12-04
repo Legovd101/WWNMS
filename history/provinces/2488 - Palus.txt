@@ -1,5 +1,5 @@
 # No previous file for Palus
-culture = salish
+culture = ryazanian
 religion = totemism
 capital = "Palus"
 trade_goods = unknown

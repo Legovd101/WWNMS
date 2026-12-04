@@ -1,5 +1,5 @@
 # No previous file for Quinnipiac
-culture = pequot
+culture = yorumba
 religion = totemism
 capital = "Quinnipiac"
 trade_goods = unknown

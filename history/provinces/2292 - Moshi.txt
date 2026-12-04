@@ -2,7 +2,7 @@
 owner = CAO
 controller = CAO
 is_city = yes
-culture = yorumba
+culture = shawnee
 religion = shamanism#Fetishism
 capital = "Bajibo"
 trade_goods = tropical_wood

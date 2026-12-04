@@ -1,7 +1,7 @@
 #2763 - Asosa
 owner = GER
 controller = GER
-culture = amhara
+culture = flemish
 religion = coptic
 capital = "Assosa"
 is_city = yes

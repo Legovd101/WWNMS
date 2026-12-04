@@ -1,7 +1,7 @@
 #1953 - Szabolcs
 owner = MSA
 controller = MSA
-culture = hungarian
+culture = moluccan
 religion = catholic
 capital = "Debrecen"
 trade_goods = livestock

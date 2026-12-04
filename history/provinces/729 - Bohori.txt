@@ -1,7 +1,7 @@
 #729 - Bohori
 owner = PER
 controller = PER
-culture = manchu
+culture = afghani
 religion = tengri_pagan_reformed
 capital = "Bohori"
 trade_goods = fish

@@ -1,5 +1,5 @@
 # No previous file for Aroostook
-culture = maliseet
+culture = gujarati
 religion = totemism
 capital = "Aroostook"
 trade_goods = unknown

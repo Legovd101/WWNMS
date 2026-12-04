@@ -1,7 +1,7 @@
 #Ust-Sysolsk
 owner = NAH
 controller = NAH
-culture = uralic
+culture = mescalero
 religion = orthodox
 base_tax = 1
 base_production = 1

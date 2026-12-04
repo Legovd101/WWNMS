@@ -1,7 +1,7 @@
 #2236 - Bojnord
 owner = SPA
 controller = SPA
-culture = khorasani
+culture = catalan
 religion = sunni
 capital = "Bojnord"
 trade_goods = wool

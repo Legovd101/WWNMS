@@ -1,5 +1,5 @@
 #4848 - Mingin
-culture = paman
+culture = mishary
 religion = dreamtime
 capital = "Mingin"
 trade_goods = unknown

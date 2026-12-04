@@ -1,7 +1,7 @@
 # - Pisqupampa
 owner = LIT
 controller = LIT
-culture = inca
+culture = latvian
 religion = inti
 capital = "Pisqupampa"
 trade_goods = grain

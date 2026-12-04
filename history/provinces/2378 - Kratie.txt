@@ -1,7 +1,7 @@
 #2378 - Kratie
 owner = KBO
 controller = KBO
-culture = khmer
+culture = senegambian
 religion = animism
 capital = "Kratie"
 trade_goods = grain

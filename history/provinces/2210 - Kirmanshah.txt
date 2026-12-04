@@ -1,7 +1,7 @@
 #2210 - Kirmanshah
 owner = SPA
 controller = SPA
-culture = luri
+culture = basque
 religion = sunni
 capital = "Kirmanshah"
 trade_goods = cloth

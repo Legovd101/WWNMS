@@ -4,7 +4,7 @@
 #add_core = CCM
 #is_city = yes
 tribal_owner = CCM
-culture = chichimecan
+culture = panjabi
 religion = animism
 capital = "Pame"
 trade_goods = unknown

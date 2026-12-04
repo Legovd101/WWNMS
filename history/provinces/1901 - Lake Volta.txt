@@ -1,7 +1,7 @@
 # - Mpangu
 owner = BPR
 controller = BPR
-culture = kongolese
+culture = chin
 religion = shamanism#Fetishism
 capital = "Sundi"
 trade_goods = copper

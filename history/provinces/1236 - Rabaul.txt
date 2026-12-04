@@ -1,5 +1,5 @@
 #1236 - Rabaul
-culture = papuan
+culture = siberian
 religion = animism
 capital = "Rabaul"
 trade_goods = unknown

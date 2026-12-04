@@ -1,7 +1,7 @@
 #2201 - Alania
 owner = ZAN
 controller = ZAN
-culture = circassian
+culture = madagasque
 religion = orthodox
 capital = "Dzaudzhikau"
 trade_goods = wool

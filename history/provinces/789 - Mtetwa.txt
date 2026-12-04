@@ -1,5 +1,5 @@
 # - Mtetwa
-culture = nguni
+culture = shan
 religion = shamanism#Fetishism
 capital = "Mtetwa"
 native_size = 50

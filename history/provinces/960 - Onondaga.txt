@@ -1,7 +1,7 @@
 #960 - Onondaga
 owner = BEN
 controller = BEN
-culture = iroquois
+culture = mossi
 religion = totemism
 capital = "Onondaga"
 trade_goods = fur

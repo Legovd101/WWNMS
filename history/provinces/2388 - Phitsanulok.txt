@@ -1,7 +1,7 @@
 #2388 - Phitsanulok
 owner = KBO
 controller = KBO
-culture = central_thai
+culture = hausa
 religion = buddhism
 capital = "Phitsanulok"
 trade_goods = livestock

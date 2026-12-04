@@ -1,5 +1,5 @@
 #950 - Chesapeake
-culture = powhatan
+culture = aka
 religion = totemism
 capital = "Chesapeake"
 trade_goods = unknown

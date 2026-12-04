@@ -1,7 +1,7 @@
 #722 - Jurim
 owner = ZIM
 controller = ZIM
-culture = chahar
+culture = shona
 religion = vajrayana
 capital = "Jirem"
 trade_goods = livestock

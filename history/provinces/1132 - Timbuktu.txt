@@ -1,7 +1,7 @@
 #1132 - Timbuktu
 owner = POL
 controller = POL# under Tuareg rule to 1468
-culture = tuareg
+culture = czech
 is_city = yes
 base_manpower = 2
 religion = sunni

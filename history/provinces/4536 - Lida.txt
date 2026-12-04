@@ -2,7 +2,7 @@
 owner = SOM
 controller = SOM
 religion = "catholic"
-culture = lithuanian
+culture = harari
 capital = "Lyda"
 trade_goods = livestock
 base_tax = 2

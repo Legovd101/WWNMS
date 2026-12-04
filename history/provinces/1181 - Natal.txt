@@ -1,5 +1,5 @@
 #1181 - Natal
-culture = nguni
+culture = zhuang
 religion = shamanism#Fetishism
 capital = "Magulu"
 native_size = 50

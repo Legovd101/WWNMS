@@ -1,5 +1,5 @@
 #947 - Erie
-culture = tionontate
+culture = mon
 religion = totemism
 capital = "Erie"
 trade_goods = unknown

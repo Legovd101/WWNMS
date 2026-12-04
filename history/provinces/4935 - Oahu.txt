@@ -1,7 +1,7 @@
 #4935 - Oahu
 owner = CRI
 controller = CRI
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Honolulu"
 is_city = yes

@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = SER
 controller = SER
-culture = bengali
+culture = bosnian
 religion = hinduism
 capital = "Lakhnor"
 trade_goods = naval_supplies

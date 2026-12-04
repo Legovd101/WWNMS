@@ -1,5 +1,5 @@
 # - Coro
-culture = guajiro
+culture = uralic
 discovered_by = south_american
 religion = animism
 capital = "Coro"

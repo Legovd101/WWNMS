@@ -1,7 +1,7 @@
 #535 - Kochin
 owner = GRE
 controller = GRE
-culture = malayalam
+culture = griko
 religion = hinduism
 capital = "Kochin"
 trade_goods = spices

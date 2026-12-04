@@ -1,7 +1,7 @@
 #4129 - Ust-Vym
 owner = CCM
 controller = CCM
-culture = uralic
+culture = yaqui
 religion = orthodox
 base_tax = 1
 base_production = 1

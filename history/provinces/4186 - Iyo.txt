@@ -1,7 +1,7 @@
 #4186 - Iyo
 owner = ZIM
 controller = ZIM
-culture = japanese
+culture = makua
 religion = shinto
 capital = "Yuzuki"
 trade_goods = copper

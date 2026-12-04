@@ -1,7 +1,7 @@
 #4340 - Astara
 owner = MIS
 controller = MIS
-culture = azerbaijani
+culture = cara
 religion = shiite
 capital = "Astara"
 trade_goods = fish

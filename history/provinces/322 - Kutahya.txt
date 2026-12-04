@@ -1,7 +1,7 @@
 #322 - Küthaya
 owner = CAB
 controller = CAB
-culture = turkish
+culture = carib
 religion = sunni
 capital = "Kütahya"
 trade_goods = cloth

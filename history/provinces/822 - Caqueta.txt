@@ -1,5 +1,5 @@
 #822 - Caqueta
-culture = jivaro
+culture = samoyed
 discovered_by = south_american
 discovered_by = andean
 discovered_by = MCA

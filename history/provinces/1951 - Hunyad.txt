@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = MSA
 controller = MSA
-culture = transylvanian
+culture = malayan
 religion = orthodox
 capital = "Alba Iulia"
 trade_goods = iron

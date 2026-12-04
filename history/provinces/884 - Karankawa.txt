@@ -1,5 +1,5 @@
 #884 - Karankawa
-culture = caddo
+culture = venetian
 religion = totemism
 capital = "Karankawa"
 trade_goods = unknown

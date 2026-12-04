@@ -1,7 +1,7 @@
 #4449 - Jammu
 owner = IRE
 controller = IRE
-culture = kashmiri
+culture = highland_scottish
 religion = hinduism
 capital = "Jammu"
 trade_goods = silk

@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = PER
 controller = PER
-culture = manchu
+culture = afghani
 religion = tengri_pagan_reformed
 capital = "Jixi"
 trade_goods = naval_supplies

@@ -2,7 +2,7 @@
 owner = HUN
 controller = HUN
 is_city = yes
-culture = miskito
+culture = hungarian
 religion = animism
 capital = "Mosquito"
 trade_goods = coffee

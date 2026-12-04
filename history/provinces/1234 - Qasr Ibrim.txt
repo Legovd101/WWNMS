@@ -1,7 +1,7 @@
 #1234 - Qasr Ibrim
 owner = GER
 controller = GER
-culture = nubian
+culture = pommeranian
 religion = sunni#To represent tenous hold over the province.
 capital = "Qasr Ibrim"
 is_city = yes

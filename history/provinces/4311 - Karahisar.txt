@@ -1,7 +1,7 @@
 #4311 - Karahisar
 owner = CAB
 controller = CAB
-culture = turkish
+culture = guajiro
 religion = sunni
 capital = "Karahisar"
 trade_goods = livestock

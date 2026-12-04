@@ -1,7 +1,7 @@
 #964 - Mohawk
 owner = BEN
 controller = BEN
-culture = iroquois
+culture = mossi
 religion = totemism
 capital = "Mohawk"
 trade_goods = fur

@@ -1,7 +1,7 @@
 # - El Kef
 owner = CHU
 controller = CHU
-culture = tunisian
+culture = ainu
 religion = sunni
 capital = "El Kef"
 trade_goods = wool

@@ -1,5 +1,5 @@
 # No previous file for Okouara
-culture = anishinabe
+culture = vietnamese
 religion = totemism
 capital = "Okouara"
 trade_goods = unknown

@@ -1,5 +1,5 @@
 #949 - Monacan
-culture = yuchi
+culture = dagomba
 religion = totemism
 capital = "Monacan"
 trade_goods = unknown

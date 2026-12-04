@@ -1,7 +1,7 @@
 #76 - Salzburg
 owner = TIB
 controller = TIB
-culture = bavarian
+culture = tibetan
 religion = catholic
 capital = "Salzburg"
 trade_goods = salt

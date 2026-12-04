@@ -1,7 +1,7 @@
 #4419 - Adanki
 owner = CAD#In custody of Rajamahendri Reddys after the Reddys of Kondavidu were overthrown by Vijayanagar in 1428.
 controller = CAD
-culture = telegu
+culture = pawnee
 religion = hinduism
 capital = "Adanki"
 trade_goods = cotton

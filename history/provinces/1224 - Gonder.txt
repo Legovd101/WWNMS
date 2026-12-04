@@ -1,7 +1,7 @@
 #1224 - Gonder
 owner = GER
 controller = GER
-culture = amhara
+culture = austrian
 religion = coptic
 capital = "Gondar"
 is_city = yes

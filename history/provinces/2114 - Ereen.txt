@@ -1,7 +1,7 @@
 # 2114 - Ereen
 owner = ARB
 controller = ARB
-culture = mongol
+culture = omani_culture
 religion = vajrayana
 capital = "Ereen"
 trade_goods = livestock

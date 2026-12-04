@@ -1,7 +1,7 @@
 #1022 - Indrapura
 owner = MAL
 controller = MAL
-culture = cham
+culture = mali
 religion = hinduism
 capital = "Indrapura"
 trade_goods = incense

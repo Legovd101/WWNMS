@@ -1,7 +1,7 @@
 #679 - Sichuan Pendi
 owner = HAW
 controller = HAW
-culture = sichuanese
+culture = maori
 religion = confucianism
 capital = "Chengdu"
 trade_goods = silk

@@ -1,7 +1,7 @@
 #4141 - Ditmarschen
 owner = ZNI
 controller = ZNI
-culture = lower_saxon
+culture = piman
 religion = catholic
 hre = yes
 base_tax = 2

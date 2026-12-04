@@ -1,5 +1,5 @@
 #2435 - Nukhtui
-culture = yakut
+culture = navajo
 religion = tengri_pagan_reformed
 capital = "Olyokminsk"
 trade_goods = unknown

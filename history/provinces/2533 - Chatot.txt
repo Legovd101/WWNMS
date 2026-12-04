@@ -1,5 +1,5 @@
 # No previous file for Chatot
-culture = creek
+culture = gamilaraay
 religion = totemism
 capital = "Chatot"
 trade_goods = unknown

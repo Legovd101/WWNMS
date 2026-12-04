@@ -1,7 +1,7 @@
 #590 - Moulmein
 owner = BLA
 controller = BLA
-culture = mon
+culture = blackfoot
 religion = buddhism
 capital = "Martaban"
 trade_goods = sugar

@@ -1,7 +1,7 @@
 #2405 - Bender
 owner = CHD
 controller = CHD
-culture = romanian
+culture = garjati
 religion = orthodox
 capital = "Bender"
 trade_goods = wine

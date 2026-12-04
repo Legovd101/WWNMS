@@ -1,5 +1,5 @@
 #1062 - Kachinsk
-culture = buryat
+culture = apache
 religion = tengri_pagan_reformed
 capital = "Angara"
 trade_goods = unknown

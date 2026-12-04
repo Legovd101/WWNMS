@@ -1,7 +1,7 @@
 #151 - Constantinople
 owner = CAB
 controller = CAB
-culture = greek
+culture = carib
 religion = orthodox
 capital = "Constantinople"
 trade_goods = glass

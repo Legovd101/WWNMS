@@ -1,7 +1,7 @@
 # 2117 - Zasagt
 owner = ARB
 controller = ARB
-culture = khalkha
+culture = bedouin_arabic
 religion = tengri_pagan_reformed
 capital = "Zasagt"
 trade_goods = livestock

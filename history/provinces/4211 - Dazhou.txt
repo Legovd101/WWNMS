@@ -1,7 +1,7 @@
 # 4211 - Dazhou
 owner = HAW
 controller = HAW
-culture = sichuanese
+culture = maori
 religion = confucianism
 capital = "Dazhou"
 trade_goods = grain

@@ -1,7 +1,7 @@
 # 4734 - Avellino
 owner = SIC
 controller = SIC
-culture = neapolitan
+culture = phoenician
 religion = catholic
 base_tax = 4
 base_production = 4

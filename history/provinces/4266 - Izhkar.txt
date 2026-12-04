@@ -2,7 +2,7 @@
 owner = GBR
 controller = GBR
 capital = "Izhkar"
-culture = uralic
+culture = scottish
 religion = tengri_pagan_reformed#Sami Shamanism
 trade_goods = iron
 base_tax = 2

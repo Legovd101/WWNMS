@@ -1,7 +1,7 @@
 #1819 - Tosa
 owner = ZIM
 controller = ZIM
-culture = japanese
+culture = makua
 religion = shinto
 capital = "Nakamura"
 trade_goods = naval_supplies

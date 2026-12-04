@@ -1,7 +1,7 @@
 #1231 - Ibrim
 owner = MNQ
 controller = MNQ
-culture = al_misr_arabic
+culture = inuit
 religion = sunni
 capital = "Aswan"
 is_city = yes

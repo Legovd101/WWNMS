@@ -1,5 +1,5 @@
 # No previous file for Kennebec
-culture = abenaki
+culture = nupe
 religion = totemism
 capital = "Kennebec"
 trade_goods = unknown

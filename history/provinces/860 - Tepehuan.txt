@@ -1,5 +1,5 @@
 #860 - Tepehuan
-culture = chichimecan
+culture = vindhyan
 religion = animism
 capital = "Tepehuan"
 trade_goods = unknown

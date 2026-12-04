@@ -1,5 +1,5 @@
 # - Chepes
-culture = huarpe
+culture = dagestani
 discovered_by = south_american
 religion = animism
 capital = "Chepes"

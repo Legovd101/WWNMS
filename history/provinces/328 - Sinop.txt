@@ -1,7 +1,7 @@
 #328 - Sinope
 owner = ZAN
 controller = ZAN
-culture = turkish
+culture = bantu
 religion = sunni
 capital = "Sinop"
 trade_goods = naval_supplies

@@ -1,7 +1,7 @@
 #740 - Chanderi
 owner = NTZ
 controller = NTZ
-culture = malvi
+culture = yoron
 religion = hinduism
 capital = "Chanderi"
 trade_goods = cloth#Chintz

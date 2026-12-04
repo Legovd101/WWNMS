@@ -1,7 +1,7 @@
 #Rwanda
 owner = MAY
 controller = MAY
-culture = rwandan
+culture = wastek
 religion = shamanism#Fetishism
 capital = "Nduga"
 trade_goods = iron

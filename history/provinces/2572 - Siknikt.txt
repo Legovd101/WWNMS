@@ -1,5 +1,5 @@
 # No previous file for Siknikt
-culture = mikmaq
+culture = saurashtri
 religion = totemism
 capital = "Siknikt"
 trade_goods = unknown

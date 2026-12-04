@@ -1,7 +1,7 @@
 #1873 - Chur
 owner = TIB
 controller = TIB
-culture = swiss
+culture = bai
 religion = catholic
 capital = "Chur"
 trade_goods = livestock

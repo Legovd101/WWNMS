@@ -2,7 +2,7 @@
 owner = POL
 controller = POL
 is_city = yes
-culture = senegambian
+culture = schlesian
 religion = shamanism#Fetishism
 capital = "Mbissel"
 trade_goods = slaves

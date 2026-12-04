@@ -1,5 +1,5 @@
 #4853 - Bidjara
-culture = gamilaraay
+culture = kazani
 religion = dreamtime
 capital = "Bidjara"
 trade_goods = unknown

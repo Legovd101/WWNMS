@@ -1,5 +1,5 @@
 #889 - Arapaho
-culture = wichita
+culture = piedmontese
 religion = totemism
 capital = "Arapaho"
 trade_goods = unknown

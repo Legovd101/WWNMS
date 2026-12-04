@@ -1,6 +1,6 @@
 owner = ARB# The Oirads united much of Mongolia
 controller = ARB
-culture = mongol
+culture = omani_culture
 religion = vajrayana
 capital = "Ujimqin"
 trade_goods = livestock

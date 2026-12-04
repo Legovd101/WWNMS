@@ -1,7 +1,7 @@
 #1191 - Tete
 owner = AYU
 controller = AYU
-culture = shona
+culture = lao
 religion = shamanism
 capital = "Tete"
 is_city = yes

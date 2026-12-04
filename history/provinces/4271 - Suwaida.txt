@@ -1,7 +1,7 @@
 #4271 - Suwaida
 owner = MNQ
 controller = MNQ
-culture = bedouin_arabic
+culture = aleutian
 religion = shiite
 capital = "As-Suwayda"
 trade_goods = livestock

@@ -1,5 +1,5 @@
 # No previous file for Uluas
-culture = miskito
+culture = hungarian
 religion = animism
 capital = "Uluas"
 trade_goods = unknown

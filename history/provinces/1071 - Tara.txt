@@ -1,7 +1,7 @@
 #1071 - Tara
 owner = MIK
 controller = MIK
-culture = siberian
+culture = maliseet
 religion = sunni
 capital = "Tara"
 trade_goods = fur

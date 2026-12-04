@@ -2,7 +2,7 @@
 owner = CAO
 controller = CAO
 is_city = yes
-culture = bozo
+culture = algonquin
 religion = shamanism#Fetishism
 capital = "Douentza"
 trade_goods = ivory

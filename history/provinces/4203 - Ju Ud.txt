@@ -1,7 +1,7 @@
 #4203 - Ju Ud
 owner = ZIM
 controller = ZIM
-culture = mongol
+culture = shona
 religion = vajrayana
 capital = "Ulanhad"
 trade_goods = livestock

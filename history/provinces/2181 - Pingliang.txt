@@ -1,7 +1,7 @@
 # 2181 - Pingliang
 owner = HAW
 controller = HAW
-culture = xibei
+culture = melanesian
 religion = confucianism
 capital = "Pingliang"
 trade_goods = livestock

@@ -1,7 +1,7 @@
 #4171 - Abarquh
 owner = SPA
 controller = SPA
-culture = persian
+culture = castillian
 religion = sunni
 capital = "Abarquh"
 trade_goods = livestock#known for its pastures for Timurid armies

@@ -1,7 +1,7 @@
 #627 - Blambangan
 owner = INC
 controller = INC
-culture = javanese
+culture = inca
 religion = hinduism
 capital = "Blambangan"
 trade_goods = cotton

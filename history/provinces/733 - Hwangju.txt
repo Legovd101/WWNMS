@@ -1,7 +1,7 @@
 #733 - Hwangju
 owner = ZIM
 controller = ZIM
-culture = korean
+culture = nguni
 religion = confucianism
 capital = "Hwangju"
 trade_goods = fish

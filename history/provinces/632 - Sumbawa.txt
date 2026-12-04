@@ -1,5 +1,5 @@
 #632 - Sumbawa
-culture = nusa_tenggara
+culture = aimara
 religion = animism
 capital = "Sumbawa"
 trade_goods = unknown

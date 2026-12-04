@@ -1,7 +1,7 @@
 #718 - Govi Altay
 owner = ARB# The Oirads united much of Mongolia
 controller = ARB
-culture = oirats
+culture = bedouin_arabic
 religion = tengri_pagan_reformed
 capital = "Kobdo"
 trade_goods = cloth

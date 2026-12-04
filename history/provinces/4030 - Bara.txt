@@ -1,7 +1,7 @@
 #4030 - Bara
 owner = AYU#Really divided by various minor entities, eventually rendering vassalage to the Betsileo.
 controller = AYU
-culture = madagasque
+culture = central_thai
 religion = shamanism#Fetishism
 capital = "Bara"
 trade_goods = grain

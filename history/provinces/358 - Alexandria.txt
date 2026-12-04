@@ -1,7 +1,7 @@
 #358 - Alexandria
 owner = MNQ
 controller = MNQ
-culture = al_misr_arabic
+culture = inuit
 religion = sunni
 capital = "Al Iskandirya"
 trade_goods = spices

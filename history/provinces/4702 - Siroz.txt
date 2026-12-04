@@ -1,6 +1,6 @@
 owner = MPC
 controller = MPC
-culture = greek
+culture = mapuche
 religion = orthodox
 capital = "Siroz"
 trade_goods = grain

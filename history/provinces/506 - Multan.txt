@@ -1,7 +1,7 @@
 #506 - Multan
 owner = IRE
 controller = IRE
-culture = panjabi
+culture = irish
 religion = sunni
 capital = "Multan"
 trade_goods = cloth#Chintz

@@ -1,7 +1,7 @@
 #4729 - Padova, Padua
 owner = TIB
 controller = TIB
-culture = venetian
+culture = miao
 religion = catholic
 base_tax = 4
 base_production = 3

@@ -1,5 +1,5 @@
 #835 - Panama 
-culture = muisca
+culture = hungarian
 discovered_by = south_american
 discovered_by = MCA
 religion = animism

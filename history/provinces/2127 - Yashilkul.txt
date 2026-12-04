@@ -1,7 +1,7 @@
 # 2127 - Yashilkul
 owner = HAW
 controller = HAW
-culture = uzbehk
+culture = polynesian
 religion = shiite
 capital = "Yashilkul"
 trade_goods = livestock

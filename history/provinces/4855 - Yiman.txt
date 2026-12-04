@@ -1,5 +1,5 @@
 #4855 - Yiman
-culture = gamilaraay
+culture = kazani
 religion = dreamtime
 capital = "Yiman"
 trade_goods = unknown

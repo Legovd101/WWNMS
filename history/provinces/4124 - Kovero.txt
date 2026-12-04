@@ -2,7 +2,7 @@
 owner = CCM
 controller = CCM
 add_core = KRL
-culture = karelian
+culture = otomi
 religion = orthodox
 base_tax = 1
 base_production = 1

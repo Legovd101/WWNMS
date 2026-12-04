@@ -1,7 +1,7 @@
 #663 - Wenshan
 owner = KHA
 controller = KHA
-culture = bai
+culture = khalkha
 religion = buddhism
 capital = "Guangnan"
 trade_goods = copper

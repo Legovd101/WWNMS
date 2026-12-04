@@ -1,7 +1,7 @@
 #228 - Beira
 owner = KON
 controller = KON
-culture = portugese
+culture = chokwe
 religion = catholic
 capital = "Viseu"
 trade_goods = wine

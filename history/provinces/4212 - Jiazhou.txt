@@ -1,7 +1,7 @@
 #4212 - Jiazhou
 owner = HAW
 controller = HAW
-culture = sichuanese
+culture = maori
 religion = confucianism
 capital = "Jiazhou"
 trade_goods = tea

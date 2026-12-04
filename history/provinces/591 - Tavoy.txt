@@ -1,7 +1,7 @@
 #591 - Tavoy
 owner = KBO
 controller = KBO
-culture = mon
+culture = bilala
 religion = buddhism
 capital = "Tavoy"
 trade_goods = naval_supplies

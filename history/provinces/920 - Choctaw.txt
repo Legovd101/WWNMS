@@ -1,7 +1,7 @@
 #920 - Choctaw
 owner = GMI
 controller = GMI
-culture = choctaw
+culture = gunwinyguan
 religion = totemism
 capital = "Choctaw"
 trade_goods = cotton

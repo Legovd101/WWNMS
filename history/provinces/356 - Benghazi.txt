@@ -1,7 +1,7 @@
 #356 - Cyrenaica
 owner = CHU
 controller = CHU
-culture = al_misr_arabic
+culture = kamchatkan
 religion = sunni
 capital = "Benghazi"
 trade_goods = livestock

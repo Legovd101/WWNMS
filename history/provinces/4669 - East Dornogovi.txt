@@ -1,6 +1,6 @@
 owner = ARB
 controller = ARB
-culture = khalkha
+culture = mahri_culture
 religion = tengri_pagan_reformed
 capital = "Sainshand"
 trade_goods = livestock

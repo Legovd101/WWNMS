@@ -1,7 +1,7 @@
 #642 - Kendari
 owner = INC
 controller = INC
-culture = sulawesi
+culture = chimuan
 religion = animism
 capital = "Kolaka"
 trade_goods = spices

@@ -1,5 +1,5 @@
 # No previous file for Mayaimi
-culture = arawak
+culture = breton
 religion = totemism
 capital = "Mayaimi"
 trade_goods = unknown

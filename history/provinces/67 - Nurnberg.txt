@@ -1,7 +1,7 @@
 # 67 - Franken
 owner = TIB
 controller = TIB
-culture = franconian
+culture = bai
 religion = catholic
 base_tax = 8
 base_production = 8

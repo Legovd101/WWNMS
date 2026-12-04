@@ -1,7 +1,7 @@
 #685 - Huai'an (can't change file name)
 owner = KHA
 controller = KHA
-culture = jianghuai
+culture = uyghur
 religion = confucianism
 capital = "Yangzhou"
 trade_goods = salt

@@ -1,7 +1,7 @@
 #2306 - Mush
 owner = ZAN
 controller = ZAN
-culture = armenian
+culture = takama
 religion = coptic
 capital = "Mus"
 trade_goods = wool

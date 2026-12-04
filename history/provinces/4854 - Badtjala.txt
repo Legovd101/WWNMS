@@ -1,5 +1,5 @@
 #4854 - Badtjala
-culture = aboriginal
+culture = kazani
 religion = dreamtime
 capital = "Badtajala"
 trade_goods = unknown

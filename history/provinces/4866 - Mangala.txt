@@ -1,5 +1,5 @@
 #4866 - Mangala
-culture = nyoongah
+culture = mishary
 religion = dreamtime
 capital = "Mangala"
 trade_goods = unknown

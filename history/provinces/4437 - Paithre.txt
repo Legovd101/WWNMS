@@ -1,7 +1,7 @@
 #4437 - Paithre
 owner = RWA
 controller = RWA
-culture = marathi
+culture = rwandan
 religion = hinduism
 capital = "Paithre"
 trade_goods = cloth

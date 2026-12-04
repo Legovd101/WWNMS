@@ -1,7 +1,7 @@
 #607 - Vijaya
 owner = MAL
 controller = MAL
-culture = cham
+culture = mali
 religion = hinduism
 capital = "Vijaya"
 trade_goods = tropical_wood

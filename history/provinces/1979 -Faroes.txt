@@ -1,7 +1,7 @@
 #1979 - Färöarna
 owner = HDA
 controller = HDA
-culture = icelandic
+culture = haida
 religion = catholic
 base_tax = 1
 base_production = 1

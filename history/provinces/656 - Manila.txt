@@ -1,5 +1,5 @@
 #656 - Manila
-culture = filipino
+culture = soninke
 religion = animism#Mixed with Islam
 capital = "Manila"
 trade_goods = chinaware#Imported via Tondo, exported to the Archipelago from Manila.

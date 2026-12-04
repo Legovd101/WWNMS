@@ -1,5 +1,5 @@
 # No previous file for Guamares
-culture = guamares
+culture = avadhi
 religion = animism
 owner = DLH
 controller = DLH

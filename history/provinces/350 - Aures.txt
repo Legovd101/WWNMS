@@ -1,7 +1,7 @@
 #350 - Laghwat
 owner = KON
 controller = KON
-culture = algerian
+culture = sawabantu
 religion = sunni
 capital = "Laghwat"
 trade_goods = livestock

@@ -1,7 +1,7 @@
 #4302 - Bayazid
 owner = ZAN#Zahids
 controller = ZAN
-culture = armenian
+culture = takama
 religion = coptic
 capital = "Bayazid"
 trade_goods = wool

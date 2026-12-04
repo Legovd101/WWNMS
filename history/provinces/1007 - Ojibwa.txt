@@ -1,5 +1,5 @@
 #1007 - Ojibwa
-culture = anishinabe
+culture = berber
 religion = totemism
 capital = "Ojibwa"
 trade_goods = unknown

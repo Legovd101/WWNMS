@@ -2,7 +2,7 @@
 is_city = yes
 owner = DAI
 controller = DAI
-culture = anishinabe
+culture = vietnamese
 religion = totemism
 capital = "Noquet"
 trade_goods = fur

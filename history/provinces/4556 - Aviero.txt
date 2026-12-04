@@ -1,7 +1,7 @@
 #Aviero
 owner = KON
 controller = KON
-culture = portugese
+culture = chokwe
 religion = catholic
 capital = "Aveiro"
 trade_goods = salt

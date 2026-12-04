@@ -1,7 +1,7 @@
 #2322 - Wadi Halfa
 owner = GER
 controller = GER
-culture = nubian
+culture = pommeranian
 religion = coptic
 capital = "Wadi Halfa"
 is_city = yes

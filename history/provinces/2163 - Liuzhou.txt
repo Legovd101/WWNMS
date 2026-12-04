@@ -1,7 +1,7 @@
 # 2163 - Liuzhou
 owner = KHA
 controller = KHA
-culture = zhuang
+culture = oirats
 religion = confucianism
 capital = "Liuzhou"
 trade_goods = salt

@@ -1,7 +1,7 @@
 #Upper Oka Basin
 owner = SOM#Controlled by various small Principalities shifting allegience between Muscovy and Lithuania
 controller = SOM
-culture = ryazanian
+culture = sidamo
 religion = orthodox
 base_tax = 3
 base_production = 3

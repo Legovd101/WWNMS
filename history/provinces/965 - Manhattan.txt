@@ -1,5 +1,5 @@
 #965 - Manhattan
-culture = delaware
+culture = yorumba
 religion = totemism
 capital = "Manhattan"
 trade_goods = unknown

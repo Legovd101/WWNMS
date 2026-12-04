@@ -1,7 +1,7 @@
 #2078 - Bannu
 owner = IRE
 controller = IRE
-culture = panjabi
+culture = highland_scottish
 religion = sunni
 capital = "Bannu"
 trade_goods = livestock

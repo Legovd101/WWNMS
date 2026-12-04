@@ -1,5 +1,5 @@
 #1800 - Limpopo
-culture = nguni
+culture = shan
 religion = shamanism#Fetishism
 capital = "Gaza"
 trade_goods = unknown

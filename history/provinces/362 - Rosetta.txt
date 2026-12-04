@@ -1,7 +1,7 @@
 #362 - Delta
 owner = MNQ
 controller = MNQ
-culture = al_misr_arabic
+culture = inuit
 religion = sunni
 capital = "Rashid"
 trade_goods = grain

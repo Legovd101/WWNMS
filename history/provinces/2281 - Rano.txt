@@ -1,7 +1,7 @@
 # No previous file for Rano
 owner = SEN
 controller = SEN
-culture = hausa
+culture = huron
 religion = sunni
 capital = "Rano"
 trade_goods = dyes

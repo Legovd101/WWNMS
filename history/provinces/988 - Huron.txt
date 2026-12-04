@@ -1,7 +1,7 @@
 #988 - Huron
 owner = GUJ
 controller = GUJ
-culture = huron
+culture = malvi
 religion = totemism
 capital = "Attignawantan"
 trade_goods = fur

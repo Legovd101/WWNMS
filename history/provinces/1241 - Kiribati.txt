@@ -1,5 +1,5 @@
 #1241 - Kiribati
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Kiribati"
 trade_goods = unknown

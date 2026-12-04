@@ -1,5 +1,5 @@
 # No previous file for Ais
-culture = caddo
+culture = venetian
 religion = totemism
 capital = "Ais"
 trade_goods = unknown

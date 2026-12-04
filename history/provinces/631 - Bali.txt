@@ -1,7 +1,7 @@
 #631 - Bali
 owner = INC
 controller = INC
-culture = nusa_tenggara
+culture = inca
 religion = hinduism
 capital = "Gianyar"
 trade_goods = cloth

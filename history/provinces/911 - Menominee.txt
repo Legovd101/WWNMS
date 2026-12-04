@@ -1,5 +1,5 @@
 #911 - Menominee
-culture = anishinabe
+culture = vietnamese
 religion = totemism
 capital = "Menominee"
 trade_goods = unknown

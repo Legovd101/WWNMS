@@ -1,5 +1,5 @@
 # No previous file for Adirondack
-culture = iroquois
+culture = mossi
 religion = totemism
 capital = "Adirondack"
 trade_goods = unknown

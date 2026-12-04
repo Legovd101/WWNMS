@@ -1,7 +1,7 @@
 #155 - Békés
 owner = MSA
 controller = MSA
-culture = hungarian
+culture = madagascan
 religion = catholic
 capital = "Gyula"
 trade_goods = wine

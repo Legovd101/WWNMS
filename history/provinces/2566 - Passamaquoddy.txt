@@ -1,5 +1,5 @@
 # No previous file for Passamaquoddy
-culture = maliseet
+culture = gujarati
 religion = totemism
 capital = "Passamaquoddy"
 trade_goods = unknown

@@ -1,5 +1,5 @@
 #1161 - Bauchi
-culture = jukun
+culture = huron
 religion = shamanism#Fetishism
 capital = "Bauchi"
 trade_goods = unknown

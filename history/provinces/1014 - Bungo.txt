@@ -1,7 +1,7 @@
 #1014 - Bungo
 owner = ZIM
 controller = ZIM
-culture = kyushuan
+culture = makua
 religion = shinto
 capital = "Funai"
 trade_goods = tropical_wood

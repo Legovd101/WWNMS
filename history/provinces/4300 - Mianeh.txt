@@ -1,7 +1,7 @@
 #2212 - Mianeh
 owner = MIS
 controller = MIS
-culture = azerbaijani
+culture = cara
 religion = sunni
 capital = "Mianeh"
 trade_goods = paper

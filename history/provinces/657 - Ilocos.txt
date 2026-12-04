@@ -1,5 +1,5 @@
 #2697 - Ilocos
-culture = filipino
+culture = soninke
 religion = animism
 capital = "Ilocos"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #845 - Campeche
 owner = FRA
 controller = FRA
-culture = yucatec
+culture = normand
 religion = mesoamerican_religion
 capital = "Campeche"
 trade_goods = sugar

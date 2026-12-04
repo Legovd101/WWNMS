@@ -1,7 +1,7 @@
 # - Thubaqt
 owner = CHU
 controller = CHU
-culture = tunisian
+culture = kamchatkan
 religion = sunni
 capital = "Thubaqt"
 trade_goods = cloth

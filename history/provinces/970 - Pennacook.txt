@@ -1,5 +1,5 @@
 #970 - Pennacook
-culture = massachusset
+culture = nupe
 religion = totemism
 capital = "Merrimack"
 trade_goods = unknown

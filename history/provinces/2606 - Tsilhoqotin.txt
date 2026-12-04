@@ -1,5 +1,5 @@
 # No previous file for Tsilhoqotin
-culture = athabascan
+culture = novgorodian
 religion = totemism
 capital = "Tsilhqotin"
 trade_goods = unknown

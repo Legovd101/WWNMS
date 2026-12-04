@@ -1,7 +1,7 @@
 #55 - Oldenburg
 owner = ZNI
 controller = ZNI
-culture = hannoverian
+culture = kiowa
 religion = catholic
 capital = "Oldenburg"
 trade_goods = salt

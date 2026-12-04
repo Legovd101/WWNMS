@@ -2,7 +2,7 @@
 owner = CAO
 controller = CAO
 is_city = yes
-culture = dagomba
+culture = shawnee
 religion = shamanism#Fetishism
 capital = "Sansanné Mango"
 trade_goods = tropical_wood

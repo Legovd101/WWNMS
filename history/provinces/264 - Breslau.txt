@@ -1,7 +1,7 @@
 #264 - Breslau (Breslau+Brieg+Öls+Wartenberg+Wohlau/Steinau)
 owner = ZNI
 controller = ZNI
-culture = schlesian
+culture = pueblo
 religion = catholic
 capital = "Breslau"
 trade_goods = cloth

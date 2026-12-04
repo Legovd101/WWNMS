@@ -2,7 +2,7 @@
 owner = DAI
 controller = DAI
 is_city = yes
-culture = tionontate
+culture = mon
 religion = totemism
 capital = "Allegheny"
 trade_goods = fur

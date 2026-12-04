@@ -1,5 +1,5 @@
 #1167 - Luanda
-culture = mbundu
+culture = burmese
 religion = shamanism#Fetishism
 capital = "Luanda"
 trade_goods = unknown

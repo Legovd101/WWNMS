@@ -1,7 +1,7 @@
 #814 - Huanuco
 owner = LIT
 controller = LIT
-culture = inca
+culture = latvian
 religion = inti
 capital = "Huanuco"
 trade_goods = grain

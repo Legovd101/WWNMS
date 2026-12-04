@@ -1,5 +1,5 @@
 # No previous file for Bohogue
-culture = shoshone
+culture = ryazanian
 religion = totemism
 capital = "Bohogue"
 trade_goods = unknown

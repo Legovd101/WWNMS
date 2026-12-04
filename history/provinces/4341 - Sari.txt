@@ -1,7 +1,7 @@
 #4341 - Sari
 owner = SPA
 controller = SPA
-culture = mazandarani
+culture = catalan
 religion = shiite
 capital = "Sari"
 trade_goods = silk

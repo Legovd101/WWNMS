@@ -1,7 +1,7 @@
 #1948 - Bidar
 owner = CYA
 controller = CYA
-culture = kannada
+culture = chachapoyan
 religion = hinduism
 capital = "Bidar"
 trade_goods = silk

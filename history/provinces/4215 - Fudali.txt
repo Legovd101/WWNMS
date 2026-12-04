@@ -1,7 +1,7 @@
 # 4215 - Fudali
 owner = PER
 controller = PER
-culture = manchu
+culture = azerbaijani
 religion = tengri_pagan_reformed
 capital = "Fudali"
 trade_goods = naval_supplies

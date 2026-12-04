@@ -1,5 +1,5 @@
 #902 - Missouri
-culture = pawnee
+culture = moroccan
 religion = totemism
 capital = "Missouri"
 trade_goods = unknown

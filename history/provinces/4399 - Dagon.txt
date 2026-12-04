@@ -1,7 +1,7 @@
 #4399 - Dagon
 owner = BLA
 controller = BLA
-culture = mon
+culture = blackfoot
 religion = buddhism
 capital = "Dagon"
 trade_goods = grain

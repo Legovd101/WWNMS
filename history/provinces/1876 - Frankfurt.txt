@@ -1,6 +1,6 @@
 # 1876 - Frankfurt
 capital = "Frankfurt"
-culture = hessian
+culture = chihan
 religion = catholic
 trade_goods = paper
 owner = MIN

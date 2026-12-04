@@ -1,7 +1,7 @@
 #1156 - Damagaram
 owner = TPA
 controller = TPA
-culture = tuareg
+culture = tupinamba
 religion = sunni
 capital = "Mashina"
 is_city = yes

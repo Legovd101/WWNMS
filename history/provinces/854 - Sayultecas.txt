@@ -1,5 +1,5 @@
 #854 - Sayultecas
-culture = tepic
+culture = avadhi
 owner = DLH
 controller = DLH
 is_city = yes

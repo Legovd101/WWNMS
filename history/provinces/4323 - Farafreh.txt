@@ -1,7 +1,7 @@
 #4323 - Farafreh
 owner = MNQ
 controller = MNQ#Local Badawin in control
-culture = al_misr_arabic
+culture = inuit
 religion = sunni
 capital = "Farafreh"
 is_city = yes

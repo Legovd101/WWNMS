@@ -1,7 +1,7 @@
 #2799 - Sennar
 owner = GER
 controller = GER
-culture = nubian
+culture = flemish
 religion = coptic
 capital = "Sennar"
 is_city = yes

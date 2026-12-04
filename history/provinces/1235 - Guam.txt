@@ -1,5 +1,5 @@
 #1235 - Guam
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Guam"
 trade_goods = unknown

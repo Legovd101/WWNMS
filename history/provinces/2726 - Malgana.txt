@@ -1,7 +1,7 @@
 #2726 - Malgana
 owner = CRI
 controller = CRI
-culture = nyoongah
+culture = mishary
 religion = dreamtime
 capital = "Malgana"
 is_city = yes

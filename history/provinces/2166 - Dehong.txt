@@ -1,7 +1,7 @@
 # 2166 - Dehong
 owner = KHA
 controller = KHA
-culture = shan
+culture = khalkha
 religion = buddhism
 capital = "Dehong"
 trade_goods = tropical_wood

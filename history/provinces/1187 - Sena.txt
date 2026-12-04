@@ -1,7 +1,7 @@
 #1187 - Sena
 owner = AYU
 controller = AYU
-culture = shona
+culture = shan
 religion = shamanism
 capital = "Sena"
 is_city = yes

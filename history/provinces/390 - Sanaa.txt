@@ -1,7 +1,7 @@
 #390 - Sana'a
 owner = GER
 controller = GER
-culture = yemeni_culture
+culture = lower_saxon
 religion = shiite
 capital = "Sana'a"
 trade_goods = wool

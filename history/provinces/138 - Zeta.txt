@@ -1,7 +1,7 @@
 #138 - Zeta
 owner = MPC
 controller = MPC
-culture = serbian
+culture = patagonian
 religion = orthodox
 capital = "Zabljak"
 trade_goods = livestock

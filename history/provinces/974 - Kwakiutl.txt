@@ -1,5 +1,5 @@
 #974 - Kwakiutl
-culture = aleutian
+culture = ruthenian
 religion = totemism
 capital = "Kwakiutl"
 trade_goods = unknown

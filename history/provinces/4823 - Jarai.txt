@@ -1,7 +1,7 @@
 #2375 - Tay Nguyen
 owner = MAL
 controller = MAL
-culture = cham
+culture = mali
 religion = animism
 capital = "Jarai"
 trade_goods = tea

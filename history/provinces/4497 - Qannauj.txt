@@ -1,7 +1,7 @@
 #4497 - Qannauj
 owner = CUA
 controller = CUA
-culture = avadhi
+culture = ge
 religion = hinduism
 capital = "Qannauj"
 trade_goods = grain

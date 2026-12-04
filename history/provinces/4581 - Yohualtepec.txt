@@ -1,5 +1,5 @@
 # No previous file for Yohualtepec
-culture = mixtec
+culture = kanauji
 owner = DLH
 controller = DLH
 is_city = yes

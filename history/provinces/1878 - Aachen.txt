@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = MIN
 controller = MIN
-culture = hessian
+culture = zhongyuan
 religion = catholic
 trade_goods = grain
 capital = "Aachen"

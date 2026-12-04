@@ -1,7 +1,7 @@
 #1190 - Zumbo
 owner = AYU
 controller = AYU
-culture = shona
+culture = lao
 religion = shamanism
 is_city = yes
 capital = "Chikova"

@@ -1,5 +1,5 @@
 # No previous file for Ottagotouemin
-culture = algonquin
+culture = malvi
 religion = totemism
 capital = "Ottagotouemin"
 trade_goods = unknown

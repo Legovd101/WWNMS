@@ -1,5 +1,5 @@
 # No previous file for Tziccoac
-culture = wastek
+culture = panjabi
 owner = DLH
 controller = DLH
 is_city = yes

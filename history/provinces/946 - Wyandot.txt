@@ -1,5 +1,5 @@
 #946 - Wyandot
-culture = miami
+culture = mon
 religion = totemism
 capital = "Wyandot"
 trade_goods = unknown

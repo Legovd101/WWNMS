@@ -1,7 +1,7 @@
 #139 - Hum
 owner = MPC
 controller = MPC
-culture = bosnian
+culture = patagonian
 religion = catholic
 capital = "Mostar"# Unofficial capital of Herzegovina
 trade_goods = wool

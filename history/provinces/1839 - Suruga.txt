@@ -1,7 +1,7 @@
 #1839 - Suruga
 owner = AZT
 controller = AZT
-culture = togoku
+culture = aztek
 religion = shinto
 capital = "Sunpu"
 trade_goods = tea

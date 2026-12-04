@@ -1,7 +1,7 @@
 #85 - Köln
 owner = MIN
 controller = MIN
-culture = hessian
+culture = zhongyuan
 religion = catholic
 trade_goods = paper
 capital = "Köln"

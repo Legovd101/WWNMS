@@ -1,5 +1,5 @@
 #840 - Honduras
-culture = miskito
+culture = hungarian
 religion = animism
 capital = "Honduras"
 trade_goods = unknown

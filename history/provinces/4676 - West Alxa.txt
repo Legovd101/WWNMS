@@ -1,6 +1,6 @@
 owner = ARB
 controller = ARB
-culture = mongol
+culture = bedouin_arabic
 religion = vajrayana
 capital = "Badain Jaran"
 trade_goods = livestock

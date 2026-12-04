@@ -1,7 +1,7 @@
 #4182 - Hizen
 owner = ZIM
 controller = ZIM
-culture = kyushuan
+culture = bemba
 religion = shinto
 capital = "Nagasaki"
 trade_goods = naval_supplies

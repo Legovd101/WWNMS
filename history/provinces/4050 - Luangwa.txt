@@ -1,5 +1,5 @@
 #4050 - Luangwa
-culture = bemba
+culture = northern_thai
 religion = shamanism#Fetishism
 trade_goods = unknown
 base_tax = 1

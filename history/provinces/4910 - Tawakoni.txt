@@ -1,5 +1,5 @@
 # No previous file for Tawakoni
-culture = wichita
+culture = neapolitan
 religion = totemism
 capital = "Tawakoni"
 trade_goods = unknown

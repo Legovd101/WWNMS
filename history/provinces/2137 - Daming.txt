@@ -1,7 +1,7 @@
 # 2137 - Daming
 owner = ARB
 controller = ARB
-culture = chihan
+culture = al_misr_arabic
 religion = confucianism
 capital = "Daming"
 trade_goods = grain

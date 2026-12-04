@@ -2,7 +2,7 @@
 owner = MOR
 controller = MOR
 is_city = yes
-culture = nakota
+culture = berber
 religion = totemism
 capital = "Bungi"
 trade_goods = fur

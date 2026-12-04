@@ -1,7 +1,7 @@
 # - Vogtland
 owner = ZNI
 controller = ZNI
-culture = saxon
+culture = pueblo
 religion = catholic
 capital = "Plauen"
 trade_goods = wool

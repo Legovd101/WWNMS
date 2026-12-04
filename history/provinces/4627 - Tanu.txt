@@ -1,5 +1,5 @@
 # No previous file for Tanu
-culture = caddo
+culture = neapolitan
 religion = totemism
 capital = "Tanu"
 trade_goods = unknown

@@ -1,5 +1,5 @@
 # No previous file for Chinko
-culture = illini
+culture = khmer
 religion = totemism
 capital = "Chinko"
 trade_goods = unknown

@@ -1,5 +1,5 @@
 #2707 - Barito
-culture = bornean
+culture = pontic_greek
 religion = hinduism
 capital = "Barito"
 trade_goods = unknown

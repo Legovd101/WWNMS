@@ -1,7 +1,7 @@
 #404 - Liwa
 owner = ZAP
 controller = ZAP
-culture = gulf_arabic
+culture = mixtec
 religion = sunni
 capital = "Liwa"
 trade_goods = spices#Dates

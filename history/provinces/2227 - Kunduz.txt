@@ -1,7 +1,7 @@
 #2227 - Kunduz
 owner = IRE
 controller = IRE
-culture = afghani
+culture = highland_scottish
 religion = sunni
 capital = "Kunduz"
 trade_goods = cotton

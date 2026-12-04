@@ -1,7 +1,7 @@
 #364 - Gaza
 owner = MNQ
 controller = MNQ
-culture = al_suryah_arabic
+culture = aleutian
 religion = sunni
 capital = "Gazzah"
 trade_goods = salt

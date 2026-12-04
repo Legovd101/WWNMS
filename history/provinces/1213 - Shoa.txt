@@ -1,7 +1,7 @@
 #1213 - Shoa
 owner = GER
 controller = GER
-culture = amhara
+culture = bavarian
 religion = sunni
 capital = "Badeqe"
 is_city = yes

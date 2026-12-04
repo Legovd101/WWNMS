@@ -1,7 +1,7 @@
 #1027 - Hitachi
 owner = AZT
 controller = AZT
-culture = togoku
+culture = purepecha
 religion = shinto
 capital = "Ota"
 trade_goods = fish

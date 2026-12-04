@@ -1,5 +1,5 @@
 # No previous file for Kespukwitk
-culture = mikmaq
+culture = saurashtri
 religion = totemism
 capital = "Kespukwitk"
 trade_goods = unknown

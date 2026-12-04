@@ -1,7 +1,7 @@
 #4319 - Isna
 owner = MNQ
 controller = MNQ
-culture = al_misr_arabic
+culture = inuit
 religion = sunni
 capital = "Isna"
 trade_goods = livestock

@@ -1,5 +1,5 @@
 #1151 - Bonny
-culture = sawabantu
+culture = iroquois
 religion = shamanism#Fetishism
 capital = "Bonny"
 trade_goods = slaves

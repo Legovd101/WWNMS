@@ -1,5 +1,5 @@
 #4077 - Rukwa
-culture = bena
+culture = yucatec
 religion = shamanism#Fetishism
 trade_goods = unknown
 base_tax = 2

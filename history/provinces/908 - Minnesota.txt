@@ -1,6 +1,6 @@
 #908 - Minnesota
 tribal_owner = WCY
-culture = dakota
+culture = berber
 religion = totemism
 capital = "Dakota"
 trade_goods = fur

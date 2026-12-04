@@ -1,7 +1,7 @@
 #2682 - Pariaman
 owner = GRE
 controller = GRE
-culture = sumatran
+culture = cappadocian_greek
 religion = hinduism
 capital = "Pariaman"
 trade_goods = grain

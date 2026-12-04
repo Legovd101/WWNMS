@@ -1,5 +1,5 @@
 # No previous file for Mayaca
-culture = yamasee
+culture = breton
 religion = totemism
 capital = "Mayaca"
 trade_goods = unknown

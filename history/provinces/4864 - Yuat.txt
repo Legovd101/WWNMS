@@ -1,5 +1,5 @@
 #4864 - Yuat
-culture = nyoongah
+culture = mishary
 religion = dreamtime
 capital = "Yuat"
 trade_goods = unknown

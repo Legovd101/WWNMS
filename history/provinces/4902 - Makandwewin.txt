@@ -2,7 +2,7 @@
 owner = MOR
 controller = MOR
 is_city = yes
-culture = cheyenne
+culture = berber
 religion = totemism
 capital = "Makandwewinni"
 trade_goods = unknown

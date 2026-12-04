@@ -1,7 +1,7 @@
 #549 - Kalingandhra
 owner = CAD
 controller = CAD
-culture = telegu
+culture = pawnee
 religion = hinduism
 capital = "Vizianagaram"
 trade_goods = cotton

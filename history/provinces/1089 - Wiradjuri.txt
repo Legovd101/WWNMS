@@ -1,5 +1,5 @@
 #1089 - Wiradjuri
-culture = gamilaraay
+culture = astrakhani
 religion = dreamtime
 capital = "Wiradjuri"
 trade_goods = unknown

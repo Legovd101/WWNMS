@@ -1,7 +1,7 @@
 #352 - Gafsa
 owner = CHU
 controller = CHU
-culture = tunisian
+culture = nivkh
 religion = sunni
 capital = "Gafsa"
 trade_goods = salt

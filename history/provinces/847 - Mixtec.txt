@@ -1,7 +1,7 @@
 #847 - Mixtec
 owner = DLH
 controller = DLH
-culture = mixtec
+culture = kanauji
 religion = nahuatl
 capital = "Totopec"
 trade_goods = grain

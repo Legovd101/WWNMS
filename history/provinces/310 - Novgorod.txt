@@ -1,7 +1,7 @@
 # 310 - Novgorod
 owner = SOM
 controller = SOM
-culture = novgorodian
+culture = tigray
 religion = orthodox
 base_tax = 7
 base_production = 7

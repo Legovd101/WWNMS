@@ -1,6 +1,6 @@
 owner = BPR
 controller = BPR
-culture = luba
+culture = karen
 religion = shamanism#Fetishism
 capital = "Kanongesha"
 trade_goods = copper

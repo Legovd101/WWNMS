@@ -1,5 +1,5 @@
 # No previous file for Maliseet
-culture = maliseet
+culture = gujarati
 religion = totemism
 capital = "Maliseet"
 trade_goods = unknown

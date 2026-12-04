@@ -1,7 +1,7 @@
 #137 - Ragusa
 owner = MPC
 controller = MPC
-culture = dalmatian
+culture = patagonian
 religion = catholic
 capital = "Ragusa"
 trade_goods = salt

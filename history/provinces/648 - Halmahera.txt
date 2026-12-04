@@ -1,5 +1,5 @@
 #648 - Halmahera
-culture = moluccan
+culture = bambara
 religion = animism
 capital = "Halmahera"
 trade_goods = unknown

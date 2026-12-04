@@ -1,7 +1,7 @@
 #219 - Toledo
 owner = KON#Juan II of Castille
 controller = KON
-culture = castillian
+culture = lunda
 religion = catholic
 base_tax = 5
 base_production = 5

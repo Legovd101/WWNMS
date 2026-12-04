@@ -1,5 +1,5 @@
 #785 - Pehuenmapu
-culture = mapuche
+culture = armenian
 discovered_by = south_american
 religion = animism
 capital = "Pehuenmapu"

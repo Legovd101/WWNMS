@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 add_core = CMI
-culture = miao
+culture = kirgiz
 religion = animism
 capital = "Yuanling"
 trade_goods = tea

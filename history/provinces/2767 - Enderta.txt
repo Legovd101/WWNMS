@@ -1,7 +1,7 @@
 #2767 - Enderta
 owner = GER
 controller = GER
-culture = tigray
+culture = franconian
 religion = coptic
 capital = "Antalo"
 is_city = yes

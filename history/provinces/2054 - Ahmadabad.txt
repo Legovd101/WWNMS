@@ -1,7 +1,7 @@
 #2054 - Ahmadabad
 owner = NTZ
 controller = NTZ
-culture = gujarati
+culture = chickasaw
 religion = hinduism
 capital = "Ahmadabad"
 trade_goods = paper

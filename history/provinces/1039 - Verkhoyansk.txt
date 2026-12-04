@@ -2,7 +2,7 @@
 latent_trade_goods = { 
 	coal 
 }
-culture = yukagyr
+culture = persian
 religion = tengri_pagan_reformed
 capital = "Verkhoyansk"
 trade_goods = unknown

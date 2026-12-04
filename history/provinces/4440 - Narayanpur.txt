@@ -1,7 +1,7 @@
 #4440 - Narayanpur
 owner = SER
 controller = SER
-culture = assamese
+culture = albanian
 religion = hinduism
 capital = "Narayanpur"
 trade_goods = tea

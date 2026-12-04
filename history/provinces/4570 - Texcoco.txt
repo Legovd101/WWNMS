@@ -1,7 +1,7 @@
 # No previous file for Texcoco
 owner = DLH
 controller = DLH
-culture = aztek
+culture = kashmiri
 religion = nahuatl
 capital = "Texcoco"
 trade_goods = gold

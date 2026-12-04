@@ -1,5 +1,5 @@
 # No previous file for Kalapuya
-culture = chinook
+culture = ruthenian
 religion = totemism
 capital = "Kalapuya"
 trade_goods = unknown

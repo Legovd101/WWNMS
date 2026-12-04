@@ -1,5 +1,5 @@
 #861 - Coahuila
-culture = chichimecan
+culture = sicilian
 religion = animism
 capital = "Coahuila"
 trade_goods = unknown

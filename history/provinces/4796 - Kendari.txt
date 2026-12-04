@@ -1,4 +1,4 @@
-culture = sulawesi
+culture = chimuan
 religion = animism
 capital = "Kendari"
 trade_goods = unknown

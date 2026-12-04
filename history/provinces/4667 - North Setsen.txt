@@ -1,6 +1,6 @@
 owner = ARB
 controller = ARB
-culture = khalkha
+culture = omani_culture
 religion = tengri_pagan_reformed
 capital = "Bayan-Uul"
 trade_goods = livestock

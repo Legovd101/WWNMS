@@ -1,7 +1,7 @@
 #810 - Huancavelica
 owner = LIT
 controller = LIT
-culture = inca
+culture = lithuanian
 religion = inti
 capital = "Huancavelica"
 trade_goods = gold

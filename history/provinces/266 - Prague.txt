@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 capital = "Praha"
-culture = czech
+culture = pueblo
 religion = hussite
 trade_goods = cloth
 hre = yes

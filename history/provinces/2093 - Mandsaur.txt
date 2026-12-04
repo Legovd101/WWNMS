@@ -1,7 +1,7 @@
 #2093 - Mandsaur
 owner = NTZ
 controller = NTZ
-culture = malvi
+culture = yamasee
 religion = hinduism
 capital = "Mandsaur"
 trade_goods = spices#Opium

@@ -1,7 +1,7 @@
 #398 - Qawasim
 owner = ZAP
 controller = ZAP
-culture = gulf_arabic
+culture = mixtec
 religion = ibadi
 capital = "Sharjah"
 trade_goods = livestock

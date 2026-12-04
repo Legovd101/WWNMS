@@ -1,5 +1,5 @@
 # No previous file for Umatilla
-culture = chinook
+culture = ryazanian
 religion = totemism
 capital = "Umatilla"
 trade_goods = unknown

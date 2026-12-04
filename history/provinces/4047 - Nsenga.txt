@@ -1,7 +1,7 @@
 #Nsenga
 owner = AYU
 controller = AYU
-culture = nyasa
+culture = northern_thai
 religion = shamanism#Fetishism
 capital = "Nsenga"
 is_city = yes

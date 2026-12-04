@@ -1,5 +1,5 @@
 # No previous file for Hunkpapha
-culture = kiowa
+culture = algerian
 religion = totemism
 capital = "Hunkpapha"
 trade_goods = unknown

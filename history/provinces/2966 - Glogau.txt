@@ -1,7 +1,7 @@
 #2966 - Glogau 
 owner = ZNI
 controller = ZNI
-culture = schlesian
+culture = pueblo
 religion = catholic
 capital = "Glogau"
 trade_goods = iron

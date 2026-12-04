@@ -1,7 +1,7 @@
 #2402 - Sandoway
 owner = SER
 controller = SER
-culture = arakanese
+culture = slovene
 religion = buddhism
 capital = "Sandoway"
 trade_goods = iron

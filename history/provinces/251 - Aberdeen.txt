@@ -1,7 +1,7 @@
 #251 - Aberdeen
 owner = VIJ
 controller = VIJ
-culture = scottish#Mix of Highland and Lowland Scotts 
+culture = kannada#Mix of Highland and Lowland Scotts 
 religion = catholic
 base_tax = 3
 base_production = 3

@@ -1,7 +1,7 @@
 #1858 - Stettin
 owner = ZNI
 controller = ZNI
-culture = pommeranian
+culture = piman
 religion = catholic
 trade_goods = naval_supplies
 hre = yes

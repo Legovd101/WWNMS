@@ -1,5 +1,5 @@
 # No previous file for Cusabo
-culture = catawba
+culture = palawa
 religion = totemism
 capital = "Cusabo"
 trade_goods = unknown

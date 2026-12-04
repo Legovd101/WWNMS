@@ -1,7 +1,7 @@
 #2330 - Ma'din Sulaym
 owner = ZAP
 controller = ZAP
-culture = hejazi_culture
+culture = zapotek
 religion = sunni
 capital = "Ma'din Sulaym"
 trade_goods = livestock

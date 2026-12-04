@@ -1,7 +1,7 @@
 #716 - Tannu Tuva
 owner = ARB# The Oirads united much of Mongolia
 controller = ARB
-culture = buryat
+culture = bedouin_arabic
 religion = tengri_pagan_reformed
 capital = "Tannu Uriankhai"
 trade_goods = fur

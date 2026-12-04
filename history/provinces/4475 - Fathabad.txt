@@ -1,7 +1,7 @@
 #4475 - Fathabad
 owner = SER
 controller = SER
-culture = bengali
+culture = croatian
 religion = hinduism
 capital = "Fathabad"
 trade_goods = grain#Rice

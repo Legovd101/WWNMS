@@ -1,6 +1,6 @@
 owner = KBO
 controller = KBO
-culture = khmer
+culture = senegambian
 religion = hinduism
 capital = "Kampom Pous Thom"
 trade_goods = grain

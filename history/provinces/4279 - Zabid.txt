@@ -1,7 +1,7 @@
 #4279 - Zabid & Hudaydah
 owner = GER
 controller = GER
-culture = yemeni_culture
+culture = frisian
 religion = sunni
 capital = "Zabid"
 trade_goods = coffee

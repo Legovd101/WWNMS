@@ -1,7 +1,7 @@
 # - Wankapampa
 owner = PRM
 controller = PRM
-culture = inca
+culture = ostyaki
 religion = inti
 capital = "Wankapampa"
 trade_goods = wool

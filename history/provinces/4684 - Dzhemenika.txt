@@ -1,7 +1,7 @@
 # 4684 - Dzhemenika
 owner = MIK
 controller = MIK
-culture = oirats
+culture = mikmaq
 religion = sunni
 capital = "Dzhemenika"
 trade_goods = fish

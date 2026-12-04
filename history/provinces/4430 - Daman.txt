@@ -1,7 +1,7 @@
 #4430 - Daman
 owner = NTZ
 controller = NTZ
-culture = marathi
+culture = natchez
 religion = zoroastrian
 capital = "Daman"
 trade_goods = cloth

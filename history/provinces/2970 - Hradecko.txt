@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 capital = "Hradec Králové"
-culture = czech
+culture = pueblo
 religion = hussite
 trade_goods = grain
 hre = yes

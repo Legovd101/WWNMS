@@ -1,7 +1,7 @@
 #530 - South Konkan (Dabhol, Rajapur, up to and including Bankot)
 owner = RWA
 controller = RWA
-culture = marathi
+culture = masaba
 religion = hinduism
 capital = "Dabhol"
 trade_goods = spices

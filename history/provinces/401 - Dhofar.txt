@@ -1,7 +1,7 @@
 #401 - Dhofar
 owner = ZAP
 controller = ZAP
-culture = mahri_culture
+culture = mixtec
 religion = sunni
 capital = "Salalah"
 trade_goods = incense

@@ -1,6 +1,6 @@
 # 4767 - Zweibrücken
 capital = "Zweibrücken"
-culture = hessian
+culture = chihan
 religion = catholic
 trade_goods = cloth
 owner = MIN

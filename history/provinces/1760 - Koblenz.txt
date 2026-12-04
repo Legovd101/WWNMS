@@ -1,6 +1,6 @@
 owner = MIN
 controller = MIN
-culture = hessian
+culture = chihan
 religion = catholic
 trade_goods = grain
 capital = "Koblenz"

@@ -1,7 +1,7 @@
 #507 - Lahore
 owner = IRE
 controller = IRE
-culture = panjabi
+culture = highland_scottish
 religion = hinduism
 capital = "Lahore"
 trade_goods = silk

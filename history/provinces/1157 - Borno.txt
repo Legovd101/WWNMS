@@ -1,7 +1,7 @@
 #1157 - Borno
 owner = SEN
 controller = SEN
-culture = kanuri
+culture = cherokee
 religion = sunni
 capital = "Gatiga"
 is_city = yes

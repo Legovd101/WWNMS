@@ -1,7 +1,7 @@
 #4316 - Mansura
 owner = MNQ
 controller = MNQ
-culture = al_misr_arabic
+culture = inuit
 religion = sunni
 capital = "Mansura"
 trade_goods = grain

@@ -1,4 +1,4 @@
-culture = bornean
+culture = pontic_greek
 religion = hinduism
 capital = "Paser"
 trade_goods = unknown

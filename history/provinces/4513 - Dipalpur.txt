@@ -1,7 +1,7 @@
 #4513 - Dipalpur
 owner = IRE
 controller = IRE
-culture = panjabi
+culture = highland_scottish
 religion = hinduism
 capital = "Dipalpur"
 trade_goods = silk

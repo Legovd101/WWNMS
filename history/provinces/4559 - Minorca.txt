@@ -2,7 +2,7 @@
 owner = KON# Alfons V of Aragon
 controller = KON
 add_core = MJO
-culture = catalan
+culture = yaka
 religion = catholic
 base_tax = 1
 base_production = 1

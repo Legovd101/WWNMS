@@ -1,5 +1,5 @@
 #2009 - Teton
-culture = pawnee#Not yet Dakota
+culture = moroccan#Not yet Dakota
 religion = totemism
 capital = "Teton"
 trade_goods = unknown

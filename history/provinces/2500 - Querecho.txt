@@ -1,5 +1,5 @@
 # No previous file for Querecho
-culture = lipan
+culture = neapolitan
 religion = totemism
 capital = "Querecho"
 trade_goods = unknown

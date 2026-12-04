@@ -1,7 +1,7 @@
 #2398 - Thaungdut
 owner = BLA
 controller = BLA
-culture = chin
+culture = bungi
 religion = animism
 capital = "Thaungdut"
 trade_goods = grain

@@ -1,7 +1,7 @@
 # No previous file for Mitla
 owner = DLH
 controller = DLH
-culture = zapotek
+culture = panjabi
 religion = nahuatl
 capital = "Mitla"
 trade_goods = sugar

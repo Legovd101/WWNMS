@@ -1,5 +1,5 @@
 # No previous file for Yadkin
-culture = catawba
+culture = nyoongah
 religion = totemism
 capital = "Yadkin"
 trade_goods = unknown

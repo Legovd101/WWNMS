@@ -1,5 +1,5 @@
 #967 - Narraganset
-culture = pequot
+culture = yorumba
 religion = totemism
 capital = "Narraganset"
 trade_goods = unknown

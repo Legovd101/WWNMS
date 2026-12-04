@@ -1,7 +1,7 @@
 #4479 - Goraghat
 owner = SER
 controller = SER
-culture = bengali
+culture = serbian
 religion = hinduism
 capital = "Goraghat"
 trade_goods = silk

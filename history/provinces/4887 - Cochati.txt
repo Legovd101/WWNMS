@@ -1,5 +1,5 @@
 # No previous file for Cochati
-culture = chickasaw
+culture = tunisian
 religion = totemism
 capital = "Cochati"
 trade_goods = unknown

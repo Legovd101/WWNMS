@@ -1,7 +1,7 @@
 #2424 - Przemysl
 owner = CHD
 controller = CHD
-culture = ruthenian
+culture = garjati
 religion = orthodox
 base_tax = 3
 base_production = 3

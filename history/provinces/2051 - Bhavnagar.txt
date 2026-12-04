@@ -1,7 +1,7 @@
 #2051 - Bhavnagar
 owner = NTZ
 controller = NTZ
-culture = saurashtri
+culture = catawba
 religion = hinduism
 capital = "Bhavnagar"
 trade_goods = salt

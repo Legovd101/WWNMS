@@ -1,7 +1,7 @@
 # 2186 - Iman
 owner = PER
 controller = PER
-culture = manchu
+culture = afghani
 religion = tengri_pagan_reformed
 capital = "Iman"
 trade_goods = naval_supplies

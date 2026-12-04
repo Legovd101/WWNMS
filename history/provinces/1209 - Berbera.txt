@@ -1,7 +1,7 @@
 #1209 - Berbera
 owner = GER
 controller = GER
-culture = somali
+culture = hannoverian
 religion = sunni
 capital = "Berbera"
 is_city = yes

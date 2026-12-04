@@ -2,7 +2,7 @@
 owner = LIT
 controller = LIT
 is_city = yes
-culture = aimara
+culture = estonian
 religion = inti
 capital = "Chuquiabo"
 trade_goods = cloth

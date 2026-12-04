@@ -1,7 +1,7 @@
 #1086 - Kaurna
 owner = CRI
 controller = CRI
-culture = yura
+culture = astrakhani
 religion = dreamtime
 capital = "Kaurna"
 trade_goods = fish

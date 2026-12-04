@@ -1,7 +1,7 @@
 #2096 - Damin
 owner = SER
 controller = SER
-culture = jharkhandi
+culture = bosnian
 religion = hinduism
 capital = "Deogarh"
 trade_goods = ivory

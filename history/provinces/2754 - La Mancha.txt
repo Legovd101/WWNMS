@@ -1,7 +1,7 @@
 #2754 - La Mancha
 owner = KON#Juan II of Castille
 controller = KON
-culture = castillian
+culture = lunda
 religion = catholic
 base_tax = 3
 base_production = 3

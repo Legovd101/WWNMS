@@ -1,7 +1,7 @@
 #4284 - Al Gaydah
 owner = GER
 controller = GER
-culture = mahri_culture
+culture = lower_saxon
 religion = sunni
 capital = "Al Ghaydah"
 trade_goods = fish

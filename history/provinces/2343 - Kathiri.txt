@@ -1,7 +1,7 @@
 #2343 - Kathiri
 owner = GER
 controller = GER
-culture = yemeni_culture
+culture = lower_saxon
 religion = sunni
 capital = "Say'un"
 trade_goods = livestock

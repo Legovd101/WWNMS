@@ -1,5 +1,5 @@
 #1177 - Cape
-culture = khoisan
+culture = zhuang
 religion = shamanism#Fetishism
 capital = "Cape"
 trade_goods = unknown

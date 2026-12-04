@@ -1,5 +1,5 @@
 #2944 - Ucayali
-culture = maipurean
+culture = latvian
 discovered_by = south_american
 discovered_by = andean
 religion = inti

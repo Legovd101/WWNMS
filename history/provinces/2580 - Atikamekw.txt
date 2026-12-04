@@ -1,5 +1,5 @@
 # No previous file for Atikamekw
-culture = algonquin
+culture = malvi
 religion = totemism
 capital = "Atikamekw"
 trade_goods = unknown

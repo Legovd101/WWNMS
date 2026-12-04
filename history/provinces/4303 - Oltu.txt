@@ -1,7 +1,7 @@
 #4303 - Oltu
 owner = ZAN
 controller = ZAN
-culture = georgian
+culture = takama
 religion = orthodox
 capital = "Oltu"
 trade_goods = livestock

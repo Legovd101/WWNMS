@@ -1,7 +1,7 @@
 #4021 - Antankara
 owner = SCA
 controller = SCA
-culture = madagasque#Malagasy
+culture = finnish#Malagasy
 religion = shamanism#Fetishism
 capital = "Ambilobe"
 trade_goods = slaves

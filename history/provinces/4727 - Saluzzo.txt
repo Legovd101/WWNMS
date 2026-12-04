@@ -1,7 +1,7 @@
 #4727 - Saluzzo
 owner = MAK
 controller = MAK
-culture = piedmontese
+culture = beja
 religion = catholic
 hre = yes
 base_tax = 3

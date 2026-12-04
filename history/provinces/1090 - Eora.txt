@@ -1,7 +1,7 @@
 #1090 - Eora
 owner = CRI
 controller = CRI
-culture = aboriginal
+culture = bashkir
 religion = dreamtime
 capital = "Eora"
 trade_goods = fish

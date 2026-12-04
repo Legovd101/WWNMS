@@ -1,7 +1,7 @@
 #4028 - Mahafaly
 owner = AYU
 controller = AYU
-culture = madagasque
+culture = central_thai
 religion = shamanism#Fetishism
 capital = "Mahafaly"
 trade_goods = slaves

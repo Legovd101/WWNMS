@@ -1,7 +1,7 @@
 #2225 - Bamyan
 owner = SPA
 controller = SPA
-culture = afghani
+culture = galician
 religion = shiite
 capital = "Bamyan"
 trade_goods = dyes

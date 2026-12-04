@@ -2,7 +2,7 @@
 owner = MOR
 controller = MOR
 is_city = yes
-culture = shoshone
+culture = moroccan
 religion = totemism
 capital = "Cheyenne"
 trade_goods = unknown

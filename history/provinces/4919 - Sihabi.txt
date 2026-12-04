@@ -1,5 +1,5 @@
 # No previous file for Sihabi
-culture = nakota
+culture = russian
 religion = totemism
 capital = "Sihabi"
 trade_goods = unknown

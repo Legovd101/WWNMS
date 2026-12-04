@@ -1,7 +1,7 @@
 #4282 - Sahda
 owner = ZAP
 controller = ZAP
-culture = yemeni_culture
+culture = zapotek
 religion = shiite
 capital = "Sahda"
 trade_goods = coffee

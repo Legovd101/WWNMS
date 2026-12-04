@@ -1,7 +1,7 @@
 #1053 - Hinggan
 owner = NAH
 controller = NAH
-culture = evenk
+culture = navajo
 religion = tengri_pagan_reformed
 capital = "Hinggan"
 trade_goods = fur

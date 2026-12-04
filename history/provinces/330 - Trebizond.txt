@@ -1,7 +1,7 @@
 #330 - Trebizond
 owner = ZAN
 controller = ZAN
-culture = pontic_greek
+culture = bantu
 religion = orthodox
 capital = "Trapezous"
 trade_goods = naval_supplies

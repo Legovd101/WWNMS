@@ -1,7 +1,7 @@
 #510 - Sirhind
 owner = IRE
 controller = IRE
-culture = panjabi
+culture = highland_scottish
 religion = hinduism
 capital = "Sirhind"
 trade_goods = cotton

@@ -1,5 +1,5 @@
 #4041 - Kinga
-culture = bena
+culture = danish
 religion = shamanism#Fetishism
 trade_goods = unknown
 base_tax = 1

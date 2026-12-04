@@ -1,7 +1,7 @@
 # 2144 - Fuyang
 owner = ARB
 controller = ARB
-culture = zhongyuan
+culture = aramaic
 religion = confucianism
 capital = "Fuyang"
 trade_goods = grain

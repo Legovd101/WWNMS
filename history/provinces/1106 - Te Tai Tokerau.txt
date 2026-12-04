@@ -1,7 +1,7 @@
 #1106 - Te Tai Tokerau
 owner = CRI
 controller = CRI
-culture = maori
+culture = crimean
 religion = animism
 capital = "Whangarei"
 is_city = yes

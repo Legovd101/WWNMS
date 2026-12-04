@@ -1,7 +1,7 @@
 #2756 - Welayta
 owner = GER
 controller = GER
-culture = sidamo
+culture = bavarian
 religion = shamanism
 capital = "Bonga"
 is_city = yes

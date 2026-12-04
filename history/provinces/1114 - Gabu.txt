@@ -1,7 +1,7 @@
 #1114 - Gabu
 owner = POL
 controller = POL
-culture = senegambian
+culture = schlesian
 is_city = yes
 base_manpower = 2
 religion = shamanism#Fetishism

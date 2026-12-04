@@ -1,7 +1,7 @@
 # - Tiahuanoco
 owner = LIT
 controller = LIT
-culture = aimara
+culture = livonian
 religion = inti
 capital = "Tiahuanoco"
 is_city = yes

@@ -1,7 +1,7 @@
 #420 - Qarabagh
 owner = ZAN
 controller = ZAN
-culture = azerbaijani
+culture = takama
 religion = shiite
 capital = "Ganja"
 trade_goods = cotton

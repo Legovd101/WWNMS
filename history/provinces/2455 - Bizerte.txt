@@ -1,7 +1,7 @@
 # - Bizerte
 owner = CHU
 controller = CHU
-culture = tunisian
+culture = ainu
 religion = sunni
 capital = "Bizerte"
 trade_goods = grain

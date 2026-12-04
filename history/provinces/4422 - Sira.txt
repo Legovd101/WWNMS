@@ -1,7 +1,7 @@
 #4422 - Sira
 owner = CAD
 controller = CAD
-culture = kannada
+culture = wichita
 religion = hinduism
 capital = "Sira"
 trade_goods = grain

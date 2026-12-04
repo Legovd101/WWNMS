@@ -1,7 +1,7 @@
 #553 - Sambalpur
 owner = SER
 controller = SER
-culture = garjati
+culture = bosnian
 religion = hinduism
 capital = "Sambalpur"
 trade_goods = cloth

@@ -1,7 +1,7 @@
 #816 - Tumbes
 owner = PRM
 controller = PRM
-culture = chimuan
+culture = ostyaki
 religion = inti
 capital = "Tumbes"
 trade_goods = grain

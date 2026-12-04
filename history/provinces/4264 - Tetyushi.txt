@@ -1,7 +1,7 @@
 #4264 - Tetyushi
 owner = GBR
 controller = GBR
-culture = kazani
+culture = scottish
 religion = sunni
 capital = "Tetyushi"
 trade_goods = grain

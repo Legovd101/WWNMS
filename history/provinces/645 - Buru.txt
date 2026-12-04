@@ -1,5 +1,5 @@
 #645 - Buru
-culture = moluccan
+culture = chimuan
 religion = animism
 capital = "Buru"
 trade_goods = unknown

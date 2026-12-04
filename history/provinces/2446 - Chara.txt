@@ -1,5 +1,5 @@
 #2446 - Chara
-culture = buryat
+culture = navajo
 religion = tengri_pagan_reformed
 capital = "Chara"
 trade_goods = unknown

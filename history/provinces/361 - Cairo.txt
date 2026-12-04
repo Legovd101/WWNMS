@@ -1,7 +1,7 @@
 #361 - Cairo
 owner = MNQ
 controller = MNQ
-culture = al_misr_arabic
+culture = inuit
 religion = sunni
 capital = "Al Qahira"
 trade_goods = cloth

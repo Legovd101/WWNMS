@@ -1,7 +1,7 @@
 # No previous file for Yao
 owner = SEN
 controller = SEN
-culture = bilala
+culture = tionontate
 religion = sunni
 capital = "Yao"
 trade_goods = grain

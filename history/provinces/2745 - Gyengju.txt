@@ -1,7 +1,7 @@
 #2744 - Gyeongsang
 owner = ZIM
 controller = ZIM
-culture = korean
+culture = bemba
 religion = confucianism
 capital = "Gyeongju"
 trade_goods = tea

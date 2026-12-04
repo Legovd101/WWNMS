@@ -1,7 +1,7 @@
 #2223 - Larestan
 owner = MIS
 controller = MIS
-culture = persian
+culture = muisca
 religion = sunni
 capital = "Lar"
 trade_goods = iron

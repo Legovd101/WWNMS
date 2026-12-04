@@ -1,7 +1,7 @@
 #4454 - Porbandar
 owner = NTZ
 controller = NTZ
-culture = saurashtri
+culture = catawba
 religion = hinduism
 capital = "Porbandar"
 trade_goods = cotton

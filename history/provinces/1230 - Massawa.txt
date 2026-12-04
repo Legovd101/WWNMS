@@ -1,7 +1,7 @@
 #1230 - Massawa
 owner = GER
 controller = GER
-culture = tigray
+culture = dutch
 religion = coptic
 capital = "Mitsiwa"
 is_city = yes

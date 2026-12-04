@@ -1,7 +1,7 @@
 #2728 - Tiwi
 owner = CRI
 controller = CRI
-culture = gunwinyguan
+culture = nogaybak
 religion = dreamtime
 capital = "Tiwi"
 is_city = yes

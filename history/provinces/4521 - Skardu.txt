@@ -1,7 +1,7 @@
 #4521 - Skardu
 owner = HAW
 controller = HAW
-culture = kashmiri
+culture = polynesian
 religion = vajrayana
 capital = "Skardu"
 trade_goods = wool

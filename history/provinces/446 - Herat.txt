@@ -1,7 +1,7 @@
 #446 - Herat
 owner = SPA
 controller = SPA
-culture = khorasani
+culture = galician
 religion = sunni
 capital = "Herat"
 trade_goods = paper

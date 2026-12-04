@@ -2,7 +2,7 @@
 owner = CAO
 controller = CAO
 is_city = yes
-culture = songhai
+culture = innu
 religion = sunni
 capital = "Kukiya"
 trade_goods = grain

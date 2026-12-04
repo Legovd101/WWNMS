@@ -1,7 +1,7 @@
 #382 - Damascus
 owner = MNQ
 controller = MNQ
-culture = al_suryah_arabic
+culture = aleutian
 religion = sunni
 capital = "Dimashq"
 trade_goods = iron

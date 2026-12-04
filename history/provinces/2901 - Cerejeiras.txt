@@ -1,5 +1,5 @@
 # - Cerejeiras
-culture = maipurean
+culture = evenk
 discovered_by = south_american
 religion = animism
 capital = "Cerejeiras"

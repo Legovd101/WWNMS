@@ -1,7 +1,7 @@
 #116 - Firenze
 owner = MAK
 controller = MAK
-culture = tuscan
+culture = acholi
 religion = catholic
 hre = yes
 base_tax = 10

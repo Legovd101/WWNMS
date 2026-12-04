@@ -1,5 +1,5 @@
 # No previous file for Doeg
-culture = powhatan
+culture = aka
 religion = totemism
 capital = "Doeg"
 trade_goods = unknown

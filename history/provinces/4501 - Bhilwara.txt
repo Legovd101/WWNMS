@@ -1,7 +1,7 @@
 #4501 - Bhilwara
 owner = NTZ
 controller = NTZ
-culture = rajput
+culture = creek
 religion = hinduism
 capital = "Bhilwara"
 trade_goods = grain

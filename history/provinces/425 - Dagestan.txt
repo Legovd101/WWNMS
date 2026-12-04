@@ -1,7 +1,7 @@
 #425 - Dagestan
 owner = ZAN
 controller = ZAN
-culture = dagestani
+culture = madagasque
 religion = sunni
 capital = "Derbent"
 trade_goods = fish

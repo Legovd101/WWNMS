@@ -1,5 +1,5 @@
 # No previous file for Tel Kondaha
-culture = lipan
+culture = neapolitan
 religion = totemism
 capital = "Tel Kondaha"
 trade_goods = unknown

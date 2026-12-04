@@ -1,7 +1,7 @@
 #637 - Api-Api
 owner = MAL
 controller = MAL
-culture = bornean
+culture = bozo
 religion = sunni
 capital = "Api-Api"
 trade_goods = spices

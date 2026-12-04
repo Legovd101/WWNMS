@@ -1,7 +1,7 @@
 #Katsekera
 owner = AYU
 controller = AYU
-culture = nyasa
+culture = northern_thai
 religion = shamanism#Fetishism
 capital = "Katsekera"
 is_city = yes

@@ -1,7 +1,7 @@
 #668 - Macau
 owner = KHA
 controller = KHA
-culture = cantonese
+culture = mongol
 religion = confucianism
 capital = "Macau"
 trade_goods = fish

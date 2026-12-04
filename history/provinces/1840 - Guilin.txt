@@ -1,7 +1,7 @@
 #1840 - Guilin
 owner = KHA
 controller = KHA
-culture = zhuang
+culture = oirats
 religion = confucianism
 capital = "Guilin"
 trade_goods = silk

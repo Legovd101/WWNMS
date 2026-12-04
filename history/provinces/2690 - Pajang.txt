@@ -1,7 +1,7 @@
 #2690 - Pajang
 owner = GRE
 controller = GRE
-culture = javanese
+culture = cappadocian_greek
 religion = hinduism
 capital = "Kotagede"
 trade_goods = grain

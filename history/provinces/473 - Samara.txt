@@ -1,7 +1,7 @@
 #473 - Samara
 owner = MIK
 controller = MIK
-culture = kazani
+culture = abenaki
 religion = sunni
 capital = "Samara"
 trade_goods = livestock

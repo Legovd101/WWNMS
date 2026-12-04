@@ -1,7 +1,7 @@
 #4846 - Woolna
 owner = CRI
 controller = CRI
-culture = gunwinyguan
+culture = mishary
 religion = dreamtime
 capital = "Woolna"
 is_city = yes

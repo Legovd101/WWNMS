@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = NAH
 controller = NAH
-culture = evenk
+culture = navajo
 religion = tengri_pagan_reformed
 #capital = "Urkantun"
 trade_goods = fur

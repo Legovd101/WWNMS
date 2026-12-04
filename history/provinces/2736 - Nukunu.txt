@@ -1,5 +1,5 @@
 #2736 - Nukunu
-culture = yura
+culture = astrakhani
 religion = dreamtime
 capital = "Nukunu"
 trade_goods = unknown

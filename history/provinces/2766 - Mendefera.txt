@@ -1,7 +1,7 @@
 #2766 - Mendefera
 owner = GER
 controller = GER
-culture = tigray
+culture = franconian
 religion = coptic
 capital = "Mendefera"
 is_city = yes

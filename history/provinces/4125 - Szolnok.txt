@@ -1,7 +1,7 @@
 #1953 - Szabolcs
 owner = MSA
 controller = MSA
-culture = hungarian
+culture = madagascan
 religion = catholic
 capital = "Szolnok"
 trade_goods = livestock

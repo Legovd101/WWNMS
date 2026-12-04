@@ -1,7 +1,7 @@
 #1942 - Zhytomyr
 owner = CHD
 controller = CHD
-culture = ruthenian
+culture = gondi
 religion = orthodox
 base_tax = 1
 base_production = 2

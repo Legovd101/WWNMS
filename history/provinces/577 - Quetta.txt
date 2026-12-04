@@ -1,7 +1,7 @@
 #577 - Quetta
 owner = SPA
 controller = SPA
-culture = baluchi
+culture = galician
 religion = sunni
 capital = "Quetta"
 trade_goods = grain

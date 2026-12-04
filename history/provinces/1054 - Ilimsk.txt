@@ -1,5 +1,5 @@
 #1054 - Ilimsk
-culture = tungus
+culture = navajo
 religion = tengri_pagan_reformed
 capital = "Mukhtuya"
 trade_goods = unknown

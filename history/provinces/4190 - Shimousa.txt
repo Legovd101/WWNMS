@@ -1,7 +1,7 @@
 #4190 - Shimousa
 owner = AZT
 controller = AZT
-culture = togoku
+culture = purepecha
 religion = shinto
 capital = "Sakura"
 trade_goods = fish

@@ -1,7 +1,7 @@
 #4416 - Tranqebar 
 owner = GRE
 controller = GRE
-culture = tamil
+culture = griko
 religion = hinduism
 capital = "Tranqebar"
 trade_goods = cloth

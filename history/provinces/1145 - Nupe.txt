@@ -2,7 +2,7 @@
 owner = CAO
 controller = CAO
 is_city = yes
-culture = nupe
+culture = shawnee
 religion = shamanism#Fetishism
 capital = "Nupe"
 trade_goods = coffee#Kola nuts

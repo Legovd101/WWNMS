@@ -1,7 +1,7 @@
 #512 - Jangladesh
 owner = IRE
 controller = IRE
-culture = rajput
+culture = highland_scottish
 religion = hinduism
 capital = "Churu"
 trade_goods = livestock

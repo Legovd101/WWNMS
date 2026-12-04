@@ -1,5 +1,5 @@
 # No previous file for Borrado
-culture = wastek
+culture = sicilian
 religion = totemism
 capital = "Borrado"
 trade_goods = unknown

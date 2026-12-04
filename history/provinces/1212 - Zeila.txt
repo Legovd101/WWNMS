@@ -1,7 +1,7 @@
 #1212 - Zeila
 owner = GER
 controller = GER
-culture = somali# issa
+culture = dutch# issa
 religion = sunni
 capital = "Zayla"
 is_city = yes

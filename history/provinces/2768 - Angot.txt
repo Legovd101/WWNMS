@@ -1,7 +1,7 @@
 #2768 - Ashenge
 owner = GER
 controller = GER
-culture = afar
+culture = franconian
 religion = sunni
 capital = "Manadeley"
 is_city = yes

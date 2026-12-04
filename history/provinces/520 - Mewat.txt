@@ -1,7 +1,7 @@
 #520 - Mewat
 owner = CUA
 controller = CUA
-culture = rajput
+culture = charruan
 religion = hinduism
 capital = "Alwar"
 trade_goods = glass

@@ -1,7 +1,7 @@
 #4847 - Yunawa
 owner = CRI
 controller = CRI
-culture = paman
+culture = mishary
 religion = dreamtime
 capital = "Yunawa"
 is_city = yes

@@ -2,7 +2,7 @@
 owner = KON#Martí I of Aragon
 controller = KON
 add_core = VAL
-culture = catalan
+culture = yaka
 religion = catholic
 base_tax = 4
 base_production = 4

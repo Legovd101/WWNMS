@@ -1,7 +1,7 @@
 #649 - Ternate
 owner = MAL
 controller = MAL
-culture = moluccan
+culture = bambara
 religion = animism
 capital = "Ternate"
 trade_goods = cloves

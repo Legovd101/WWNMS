@@ -1,7 +1,7 @@
 #2336 - Aflaj
 owner = ZAP
 controller = ZAP
-culture = bedouin_arabic
+culture = tlapanec
 religion = sunni
 capital = "Aflaj"
 trade_goods = livestock

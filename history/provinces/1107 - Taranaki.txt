@@ -1,7 +1,7 @@
 #1107 - Taranaki
 owner = CRI
 controller = CRI
-culture = maori
+culture = crimean
 religion = animism
 capital = "Ngamotu"
 is_city = yes

@@ -1,5 +1,5 @@
 # No previous file for Aniyutsi
-culture = yuchi
+culture = kulin
 religion = totemism
 capital = "Aniyutsi"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #2035 - Gulbarga
 owner = RWA
 controller = RWA
-culture = kannada
+culture = ganda
 religion = hinduism
 capital = "Gulbarga"
 trade_goods = grain

@@ -1,7 +1,7 @@
 #2198 - Khundzia
 owner = ZAN
 controller = ZAN
-culture = dagestani
+culture = madagasque
 religion = sunni
 capital = "Khunzah"
 trade_goods = livestock

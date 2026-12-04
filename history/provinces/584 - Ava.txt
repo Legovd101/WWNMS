@@ -1,7 +1,7 @@
 #584 - Ava
 owner = BLA
 controller = BLA
-culture = burmese
+culture = arapaho
 religion = buddhism
 capital = "Ava"
 trade_goods = gems#Burmese Emerald/Myanmar Jade

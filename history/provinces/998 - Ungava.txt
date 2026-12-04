@@ -1,5 +1,5 @@
 #998 - Ungava
-culture = inuit
+culture = rajput
 religion = totemism
 capital = "Ungava"
 trade_goods = unknown

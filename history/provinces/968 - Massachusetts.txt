@@ -1,5 +1,5 @@
 #968 - Massachusetts
-culture = massachusset
+culture = yorumba
 religion = totemism
 capital = "Massachusetts"
 trade_goods = unknown

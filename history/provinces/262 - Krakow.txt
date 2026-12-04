@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = MSA
 controller = MSA
-culture = polish
+culture = sulawesi
 religion = catholic
 capital = "Kraków"
 base_tax = 7

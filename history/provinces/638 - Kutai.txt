@@ -1,7 +1,7 @@
 #638 - Kutai
 owner = GRE
 controller = GRE
-culture = bornean
+culture = pontic_greek
 religion = hinduism
 capital = "Kutai"
 trade_goods = fish

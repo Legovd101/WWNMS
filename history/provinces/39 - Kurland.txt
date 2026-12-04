@@ -1,7 +1,7 @@
 #Kurland, center at Goldingen
 owner = SOM
 controller = SOM
-culture = latvian
+culture = somali
 religion = catholic
 base_tax = 3
 base_production = 3

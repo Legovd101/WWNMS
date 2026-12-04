@@ -1,7 +1,7 @@
 #1134 - Jenne
 owner = CAO#In effect independant in the wake of Mali's weakening
 controller = CAO
-culture = bozo
+culture = cree
 is_city = yes
 base_manpower = 3
 religion = shamanism#Fetishism

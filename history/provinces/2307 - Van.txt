@@ -1,7 +1,7 @@
 #2307 - Van
 owner = ZAN#Zahids
 controller = ZAN
-culture = armenian
+culture = takama
 religion = coptic
 capital = "Van"
 trade_goods = wool

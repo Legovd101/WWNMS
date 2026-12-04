@@ -1,7 +1,7 @@
 #363 - Diamientia
 owner = MNQ
 controller = MNQ
-culture = al_misr_arabic
+culture = inuit
 religion = sunni
 capital = "Dumyat"
 trade_goods = grain#Rice

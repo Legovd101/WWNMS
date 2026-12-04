@@ -1,7 +1,7 @@
 #1848 - Hamid
 owner = CAB
 controller = CAB
-culture = turkish
+culture = guajiro
 religion = sunni
 capital = "Burdur"
 trade_goods = grain

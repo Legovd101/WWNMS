@@ -1,7 +1,7 @@
 #343 - Fez
 owner = KON
 controller = KON
-culture = moroccan
+culture = jukun
 religion = sunni
 capital = "Fez"
 trade_goods = cloth

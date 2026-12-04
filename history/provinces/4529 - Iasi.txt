@@ -1,7 +1,7 @@
 #4529 - Iasi
 owner = CHD
 controller = CHD
-culture = romanian
+culture = garjati
 religion = orthodox
 capital = "Iasi"
 trade_goods = wine

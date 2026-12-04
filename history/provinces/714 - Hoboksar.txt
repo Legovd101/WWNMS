@@ -1,7 +1,7 @@
 #714 - Dzungaria
 owner = ARB
 controller = ARB
-culture = oirats
+culture = bedouin_arabic
 religion = tengri_pagan_reformed
 capital = "Hoboksar"
 trade_goods = livestock

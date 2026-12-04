@@ -1,7 +1,7 @@
 #809 - Lima
 owner = LIT
 controller = LIT
-culture = inca
+culture = lithuanian
 religion = inti
 capital = "Lima"
 trade_goods = cloth

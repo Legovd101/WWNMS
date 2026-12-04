@@ -2,7 +2,7 @@
 latent_trade_goods = { 
 	coal 
 }
-culture = nguni
+culture = zhuang
 religion = shamanism#Fetishism
 capital = "Bloemfontein"
 trade_goods = unknown

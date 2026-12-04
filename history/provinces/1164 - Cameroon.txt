@@ -1,5 +1,5 @@
 #1164 - Cameroon
-culture = sawabantu
+culture = arakanese
 religion = shamanism#Fetishism
 capital = "Cameroon"
 trade_goods = unknown

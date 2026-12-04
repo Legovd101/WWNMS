@@ -1,7 +1,7 @@
 #399 - Suhar
 owner = ZAP
 controller = ZAP
-culture = omani_culture
+culture = mixtec
 religion = ibadi
 capital = "Suhar"
 trade_goods = grain#And pearls

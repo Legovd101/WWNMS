@@ -1,5 +1,5 @@
 #1006 - Chipewyan
-culture = inuit
+culture = rajput
 religion = totemism
 capital = "Ahiarmiut"
 trade_goods = unknown

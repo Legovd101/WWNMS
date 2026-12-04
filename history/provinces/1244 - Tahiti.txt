@@ -1,5 +1,5 @@
 #1244 - Tahiti
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Tahiti"
 trade_goods = unknown

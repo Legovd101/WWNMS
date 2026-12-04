@@ -1,7 +1,7 @@
 #4229 - Chungju
 owner = ZIM
 controller = ZIM
-culture = korean
+culture = nguni
 religion = confucianism
 capital = "Chungju"
 trade_goods = cotton

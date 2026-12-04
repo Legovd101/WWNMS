@@ -1,7 +1,7 @@
 #429 - Isfahan
 owner = SPA
 controller = SPA
-culture = persian
+culture = aragonese
 religion = sunni
 capital = "Esfahan"
 trade_goods = paper

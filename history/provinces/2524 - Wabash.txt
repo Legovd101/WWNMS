@@ -2,7 +2,7 @@
 owner = DAI
 controller = DAI
 is_city = yes
-culture = osage
+culture = mon
 religion = totemism
 capital = "Wabash"
 trade_goods = grain

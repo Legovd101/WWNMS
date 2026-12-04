@@ -2,7 +2,7 @@
 owner = GBR
 controller = GBR
 capital = "Kazan"
-culture = kazani
+culture = scottish
 religion = sunni
 trade_goods = grain
 base_tax = 6

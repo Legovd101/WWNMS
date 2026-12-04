@@ -1,7 +1,7 @@
 #4290 - Hoveyzeh
 owner = MIS
 controller = MIS
-culture = al_iraqiya_arabic
+culture = miskito
 religion = shiite
 capital = "Hoveyzeh"
 trade_goods = grain

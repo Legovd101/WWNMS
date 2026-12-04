@@ -1,5 +1,5 @@
 #881 - Piro
-culture = mescalero
+culture = umbrian
 religion = totemism
 capital = "Teypana"
 trade_goods = grain

@@ -1,4 +1,4 @@
-culture = bemba
+culture = putun
 religion = shamanism#Fetishism
 trade_goods = unknown
 capital = "Lamba"

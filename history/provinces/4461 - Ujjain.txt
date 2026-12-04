@@ -1,7 +1,7 @@
 #4461 - Ujjain
 owner = NTZ
 controller = NTZ
-culture = malvi
+culture = yamasee
 religion = hinduism
 capital = "Ujjain"
 trade_goods = spices

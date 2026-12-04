@@ -1,7 +1,7 @@
 # No previous file for Tzul
 owner = HUN
 controller = HUN
-culture = putun
+culture = romanian
 religion = mesoamerican_religion
 capital = "Tute"
 trade_goods = cocoa

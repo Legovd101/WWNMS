@@ -1,7 +1,7 @@
 #Lolo
 owner = AYU
 controller = AYU
-culture = nyasa
+culture = shan
 religion = shamanism#Fetishism
 capital = "Lolo"
 is_city = yes

@@ -1,7 +1,7 @@
 # 2367 - Lower Yik
 owner = GBR
 controller = GBR
-culture = nogaybak
+culture = english
 religion = sunni
 capital = "Kalmyk"
 trade_goods = livestock

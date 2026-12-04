@@ -2,7 +2,7 @@
 owner = SOM
 controller = SOM
 capital = "Wizna"
-culture = polish
+culture = harari
 religion = catholic
 trade_goods = naval_supplies
 base_tax = 2

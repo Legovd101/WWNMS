@@ -2,7 +2,7 @@
 owner = GUJ
 controller = GUJ
 is_city = yes
-culture = algonquin
+culture = malvi
 religion = totemism
 capital = "Algonquin"
 trade_goods = fur

@@ -1,5 +1,5 @@
 # No previous file for Acaxee
-culture = chichimecan
+culture = vindhyan
 religion = animism
 capital = "Acaxee"
 trade_goods = unknown

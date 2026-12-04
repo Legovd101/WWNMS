@@ -1,6 +1,6 @@
 owner = MIN
 controller = MIN
-culture = occitain
+culture = cantonese
 religion = catholic
 hre = yes
 base_tax = 3

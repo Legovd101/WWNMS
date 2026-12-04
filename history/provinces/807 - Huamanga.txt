@@ -1,7 +1,7 @@
 #807 - Abancay
 owner = LIT
 controller = LIT
-culture = inca
+culture = lithuanian
 religion = inti
 capital = "Abancay"
 trade_goods = grain

@@ -1,7 +1,7 @@
 #Haicheng
 owner = ZIM
 controller = ZIM
-culture = shandong_culture# check
+culture = shona# check
 religion = confucianism
 capital = "Haicheng"
 trade_goods = fish

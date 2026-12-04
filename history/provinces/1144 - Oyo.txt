@@ -1,7 +1,7 @@
 #1144 - Oyo
 owner = CAO
 controller = CAO
-culture = yorumba
+culture = miami
 religion = shamanism#Fetishism
 capital = "Oyo"
 is_city = yes

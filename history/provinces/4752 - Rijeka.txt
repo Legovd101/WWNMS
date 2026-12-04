@@ -1,7 +1,7 @@
 #4752 - Rijeka
 owner = MSA
 controller = MSA
-culture = croatian
+culture = acehnese
 religion = catholic
 capital = "Rijeka"
 trade_goods = cloth

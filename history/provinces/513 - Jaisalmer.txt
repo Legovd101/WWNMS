@@ -1,7 +1,7 @@
 #513 - Jaisalmer
 owner = IRE
 controller = IRE
-culture = rajput
+culture = irish
 religion = hinduism
 capital = "Jaisalmer"
 trade_goods = wool

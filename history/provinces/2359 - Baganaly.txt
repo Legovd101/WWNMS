@@ -1,7 +1,7 @@
 # 2359 - Baganaly
 owner = MIK
 controller = MIK
-culture = khazak
+culture = pequot
 religion = sunni
 capital = "Baganaly"
 trade_goods = grain

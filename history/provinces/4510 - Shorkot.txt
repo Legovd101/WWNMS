@@ -1,7 +1,7 @@
 #4510 - Shorkot
 owner = IRE
 controller = IRE
-culture = panjabi
+culture = highland_scottish
 religion = hinduism
 capital = "Shorkot"
 trade_goods = cloth

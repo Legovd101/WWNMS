@@ -1,7 +1,7 @@
 #812 - Chanchan
 owner = LIT
 controller = LIT
-culture = chimuan
+culture = latvian
 religion = inti
 capital = "Chanchan"
 trade_goods = cocoa

@@ -1,7 +1,7 @@
 #1058 - Nerchinsky
 owner = NAH
 controller = NAH
-culture = buryat
+culture = navajo
 religion = tengri_pagan_reformed
 capital = "Onan Gol"
 trade_goods = fur

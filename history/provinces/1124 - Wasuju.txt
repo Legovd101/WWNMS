@@ -1,7 +1,7 @@
 #1124 - Wasuju
 owner = POL
 controller = POL
-culture = mali
+culture = polish
 is_city = yes
 base_manpower = 8
 religion = sunni#Representing the Malian Aristocracy, rural population likely still adhering to traditional beliefs.

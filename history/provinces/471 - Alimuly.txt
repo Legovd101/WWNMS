@@ -1,7 +1,7 @@
 #471 - Alimuly
 owner = MIK
 controller = MIK
-culture = nogaybak
+culture = mikmaq
 religion = sunni
 capital = "Alimuly"
 trade_goods = livestock

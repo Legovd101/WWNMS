@@ -1,7 +1,7 @@
 #664 - Lingyun
 owner = KHA
 controller = KHA
-culture = zhuang
+culture = khazak
 religion = confucianism
 capital = "Lingyun"
 trade_goods = tea

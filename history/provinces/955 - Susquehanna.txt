@@ -1,5 +1,5 @@
 #955 - Susquehanna
-culture = susquehannock
+culture = fon
 religion = totemism
 capital = "Susquehanna"
 trade_goods = unknown

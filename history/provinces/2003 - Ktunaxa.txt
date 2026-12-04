@@ -1,5 +1,5 @@
 #2003 - Ktunaxa
-culture = shoshone
+culture = russian
 religion = totemism
 capital = "Ktunaxa"
 trade_goods = unknown

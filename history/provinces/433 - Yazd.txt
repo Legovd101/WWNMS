@@ -1,7 +1,7 @@
 #433 - Yadz
 owner = SPA
 controller = SPA
-culture = persian
+culture = castillian
 religion = zoroastrian
 capital = "Yazd"
 trade_goods = paper

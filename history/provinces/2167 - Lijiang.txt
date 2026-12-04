@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 add_core = CDL
-culture = bai
+culture = khalkha
 religion = buddhism
 capital = "Lijiang"
 trade_goods = tea

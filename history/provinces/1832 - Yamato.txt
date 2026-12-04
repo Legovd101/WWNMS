@@ -1,7 +1,7 @@
 #1832 - Yamato
 owner = AZT
 controller = AZT
-culture = japanese
+culture = matlatzinca
 religion = shinto
 capital = "Nara"
 trade_goods = tea

@@ -1,7 +1,7 @@
 #2376 - Prek Russey
 owner = KBO
 controller = KBO
-culture = khmer
+culture = senegambian
 religion = hinduism
 capital = "Prek Russey"
 trade_goods = grain

@@ -1,5 +1,5 @@
 # - Marajo
-culture = tupinamba
+culture = sinhala
 discovered_by = south_american
 religion = animism
 capital = "Marajo"

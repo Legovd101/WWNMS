@@ -1,7 +1,7 @@
 #Pubungo
 owner = MAY
 controller = MAY
-culture = acholi
+culture = highland_mayan
 religion = shamanism#Fetishism
 capital = "Pubungo"
 trade_goods = livestock

@@ -1,5 +1,5 @@
 #4351 - Buglas
-culture = filipino
+culture = dyola
 religion = animism
 capital = "Silay"
 trade_goods = sugar

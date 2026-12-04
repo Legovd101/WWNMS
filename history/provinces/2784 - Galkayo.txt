@@ -2,7 +2,7 @@
 owner = GUA
 controller = GUA
 add_core = MJE
-culture = somali
+culture = chacoan
 religion = sunni
 capital = "Galkayo"
 trade_goods = livestock

@@ -1,7 +1,7 @@
 #2716 - Buton
 owner = INC
 controller = INC
-culture = sulawesi
+culture = chimuan
 religion = animism
 capital = "Buton"
 trade_goods = spices

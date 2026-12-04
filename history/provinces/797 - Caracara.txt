@@ -1,7 +1,7 @@
 #797 - Oruro
 owner = LIT
 controller = LIT
-culture = aimara
+culture = livonian
 discovered_by = south_american
 discovered_by = andean
 religion = inti

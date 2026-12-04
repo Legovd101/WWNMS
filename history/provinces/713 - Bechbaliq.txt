@@ -1,7 +1,7 @@
 #713 - Kuruk Tag
 owner = ARB
 controller = ARB
-culture = uyghur
+culture = bedouin_arabic
 religion = tengri_pagan_reformed
 capital = "Bechbaliq"
 trade_goods = salt

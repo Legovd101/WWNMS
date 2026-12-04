@@ -1,7 +1,7 @@
 #400 - Muscat
 owner = ZAP
 controller = ZAP
-culture = omani_culture
+culture = mixtec
 religion = ibadi
 capital = "Masqat"
 trade_goods = gems#Mother of Pearl and dates

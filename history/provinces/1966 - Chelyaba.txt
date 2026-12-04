@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 capital = "Chelyaba"
-culture = bashkir
+culture = mahican
 religion = sunni
 trade_goods = fur
 base_tax = 3

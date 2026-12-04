@@ -1,7 +1,7 @@
 #857 - Guachichil
 owner = DLH
 controller = DLH
-culture = chichimecan
+culture = vindhyan
 religion = animism
 capital = "Guachichil"
 trade_goods = gold

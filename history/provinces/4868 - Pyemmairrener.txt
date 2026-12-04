@@ -3,7 +3,7 @@
 #owner = PLW
 #controller = PLW
 tribal_owner = PLW
-culture = palawa
+culture = bashkir
 religion = dreamtime
 capital = "Pyemmairrener"
 trade_goods = fur

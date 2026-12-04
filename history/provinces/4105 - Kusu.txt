@@ -1,6 +1,6 @@
 owner = MAY
 controller = MAY
-culture = luba
+culture = mayan
 religion = shamanism#Fetishism
 capital = "Kusu"
 trade_goods = livestock

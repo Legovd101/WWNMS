@@ -1,4 +1,4 @@
-culture = luba
+culture = mayan
 religion = shamanism#Fetishism
 trade_goods = unknown
 capital = "Lega"

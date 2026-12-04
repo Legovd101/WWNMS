@@ -1,7 +1,7 @@
 #2381 - Luang Namtha
 owner = BLA
 controller = BLA
-culture = lao
+culture = plains_cree
 religion = animism
 capital = "Luang Namtha"
 trade_goods = tea

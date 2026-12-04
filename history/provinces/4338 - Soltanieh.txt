@@ -1,7 +1,7 @@
 #4338 - Soltanieh & Abhar
 owner = SPA
 controller = SPA
-culture = azerbaijani
+culture = catalan
 religion = sunni
 capital = "Soltanieh"
 trade_goods = wine#Grapes and Fruits

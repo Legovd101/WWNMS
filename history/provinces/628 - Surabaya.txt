@@ -1,7 +1,7 @@
 #628 - Surabaya
 owner = GRE
 controller = GRE
-culture = javanese
+culture = cappadocian_greek
 religion = hinduism
 capital = "Surabaya"
 trade_goods = cotton

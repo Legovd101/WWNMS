@@ -1,5 +1,5 @@
 #996 - Innu
-culture = innu
+culture = marathi
 religion = totemism
 capital = "Innu"
 trade_goods = unknown

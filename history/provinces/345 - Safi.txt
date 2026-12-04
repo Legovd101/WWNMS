@@ -1,7 +1,7 @@
 #345 - Safi
 owner = KON
 controller = KON
-culture = moroccan
+culture = jukun
 religion = sunni
 capital = "Safi"
 trade_goods = sugar

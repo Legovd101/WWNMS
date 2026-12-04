@@ -1,7 +1,7 @@
 #599 - Kelantan
 owner = GRE
 controller = GRE
-culture = malayan
+culture = greek
 religion = sunni
 capital = "Kelantan"
 trade_goods = naval_supplies

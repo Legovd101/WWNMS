@@ -1,5 +1,5 @@
 # No previous file for Chicora
-culture = catawba
+culture = nyoongah
 religion = totemism
 capital = "Chicora"
 trade_goods = unknown

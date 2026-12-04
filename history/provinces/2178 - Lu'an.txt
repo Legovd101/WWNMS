@@ -1,7 +1,7 @@
 # 2178 - Lu'an
 owner = ARB
 controller = ARB
-culture = jin
+culture = al_suryah_arabic
 religion = confucianism
 capital = "Lu'an"
 trade_goods = iron

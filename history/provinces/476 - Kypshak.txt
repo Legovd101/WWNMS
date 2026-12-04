@@ -1,7 +1,7 @@
 #476 - Kypshak
 owner = MIK
 controller = MIK
-culture = khazak
+culture = pequot
 religion = sunni
 capital = "Orda-Bazar"
 trade_goods = grain

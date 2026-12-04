@@ -1,7 +1,7 @@
 #4324 - Ghuriyan
 owner = SPA
 controller = SPA
-culture = khorasani
+culture = castillian
 religion = sunni
 capital = "Ghuriyan"
 trade_goods = livestock

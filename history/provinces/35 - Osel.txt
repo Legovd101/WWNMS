@@ -2,7 +2,7 @@
 owner = SOM
 controller = SOM
 add_core = EST
-culture = estonian
+culture = somali
 religion = catholic
 base_tax = 1
 base_production = 1

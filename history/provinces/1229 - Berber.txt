@@ -1,7 +1,7 @@
 #1229 - Berber
 owner = GER
 controller = GER
-culture = beja
+culture = pommeranian
 religion = sunni
 capital = "Berber"
 native_size = 50

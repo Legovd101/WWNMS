@@ -1,7 +1,7 @@
 # 4690 - Ishim
 owner = MIK
 controller = MIK
-culture = siberian
+culture = maliseet
 religion = sunni
 capital = "Ishim"
 trade_goods = fur

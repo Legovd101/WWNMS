@@ -1,7 +1,7 @@
 #Basoga
 owner = MAY
 controller = MAY
-culture = masaba
+culture = highland_mayan
 religion = shamanism#Fetishism
 capital = "Bukaleeba"
 trade_goods = fish

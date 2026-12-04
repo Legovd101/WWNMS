@@ -3,7 +3,7 @@
 owner = CAO
 controller = CAO
 is_city = yes
-culture = mossi#mossi
+culture = mesquakie#mossi
 religion = shamanism#Fetishism
 capital = "Wagadugu"
 trade_goods = grain

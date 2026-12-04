@@ -1,5 +1,5 @@
 #2007 - Arikara
-culture = pawnee
+culture = algerian
 religion = totemism
 capital = "Arikara"
 trade_goods = unknown

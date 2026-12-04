@@ -1,6 +1,6 @@
 owner = GRE
 controller = GRE
-culture = sumatran
+culture = cappadocian_greek
 religion = sunni
 capital = "Rengat"
 trade_goods = fish

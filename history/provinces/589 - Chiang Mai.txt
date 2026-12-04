@@ -1,7 +1,7 @@
 #589 - Chiang Mai
 owner = BLA
 controller = BLA
-culture = northern_thai
+culture = plains_cree
 religion = buddhism
 capital = "Chiang Mai"
 trade_goods = ivory

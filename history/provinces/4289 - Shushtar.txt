@@ -1,7 +1,7 @@
 #4289 - Shushtar
 owner = MIS
 controller = MIS
-culture = persian
+culture = miskito
 religion = shiite
 capital = "Shushtar"
 trade_goods = silk

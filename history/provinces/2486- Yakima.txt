@@ -1,4 +1,4 @@
-culture = salish
+culture = ruthenian
 religion = totemism
 capital = "Yakima"
 trade_goods = unknown

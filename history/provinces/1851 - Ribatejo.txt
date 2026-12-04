@@ -1,7 +1,7 @@
 #1851 - Coimbra
 owner = KON
 controller = KON
-culture = portugese
+culture = chokwe
 religion = catholic
 capital = "Coimbra"
 trade_goods = grain

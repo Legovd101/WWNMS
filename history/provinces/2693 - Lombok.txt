@@ -1,5 +1,5 @@
 #2693 - Lombok
-culture = nusa_tenggara
+culture = inca
 religion = animism
 capital = "Lombok"
 trade_goods = unknown

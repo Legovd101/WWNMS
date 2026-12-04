@@ -1,7 +1,7 @@
 #2323 - Sahra an Nübyah
 owner = GER
 controller = GER
-culture = nubian
+culture = pommeranian
 religion = coptic
 capital = "Sahra an Nübyah"
 is_city = yes

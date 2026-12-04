@@ -2,7 +2,7 @@
 owner = POL
 controller = POL
 is_city = yes
-culture = songhai
+culture = czech
 religion = sunni
 capital = "Karabara"
 trade_goods = fish

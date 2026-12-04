@@ -1,7 +1,7 @@
 #4493 - Sirmur
 owner = IRE
 controller = IRE
-culture = pahari
+culture = highland_scottish
 religion = hinduism
 capital = "Malaun"
 trade_goods = cotton

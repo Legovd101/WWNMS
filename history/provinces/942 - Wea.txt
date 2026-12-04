@@ -1,5 +1,5 @@
 #942 - Wea
-culture = miami
+culture = khmer
 religion = totemism
 capital = "Wea"
 trade_goods = unknown

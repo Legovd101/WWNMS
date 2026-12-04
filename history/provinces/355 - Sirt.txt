@@ -1,7 +1,7 @@
 #355 - Sirt
 owner = CHU
 controller = CHU
-culture = tunisian
+culture = kamchatkan
 religion = sunni
 capital = "Ben Jawad"
 trade_goods = fish

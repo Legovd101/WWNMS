@@ -1,5 +1,5 @@
 # No previous file for Tsitsistas
-culture = pawnee
+culture = algerian
 religion = totemism
 capital = "Outoulibi"
 trade_goods = unknown

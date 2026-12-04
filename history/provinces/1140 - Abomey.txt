@@ -2,7 +2,7 @@
 owner = CAO#Early kingdom of Allada/Ardra
 controller = CAO
 is_city = yes
-culture = fon
+culture = miami
 religion = shamanism#Fetishism
 capital = "Allada"
 trade_goods = slaves

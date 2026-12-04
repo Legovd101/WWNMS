@@ -1,7 +1,7 @@
 #1166 - Loango
 owner = BPR
 controller = BPR
-culture = kongolese
+culture = arakanese
 religion = shamanism#Fetishism
 capital = "Loango"
 trade_goods = gems

@@ -1,7 +1,7 @@
 # 4201 - Jianzhou
 owner = ZIM
 controller = ZIM
-culture = manchu
+culture = shona
 religion = confucianism
 capital = "Jianzhou"
 trade_goods = fur

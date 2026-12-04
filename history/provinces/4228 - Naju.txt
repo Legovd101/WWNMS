@@ -1,7 +1,7 @@
 #4228 - Naju
 owner = ZIM
 controller = ZIM
-culture = korean
+culture = bemba
 religion = confucianism
 capital = "Naju"
 trade_goods = paper#And Silk

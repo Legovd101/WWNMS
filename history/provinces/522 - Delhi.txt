@@ -1,7 +1,7 @@
 #522 - Delhi
 owner = CUA
 controller = CUA
-culture = kanauji
+culture = charruan
 religion = hinduism
 capital = "Delhi"
 trade_goods = silk

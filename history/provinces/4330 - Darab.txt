@@ -1,7 +1,7 @@
 #4330 - Darab and Neyriz
 owner = MIS
 controller = MIS
-culture = persian
+culture = muisca
 religion = shiite
 capital = "Darab"
 trade_goods = spices#Saffron - Could also produce salt due to the salt lakes

@@ -1,5 +1,5 @@
 #2439 - Zasjiversk
-culture = yukagyr
+culture = persian
 religion = tengri_pagan_reformed
 capital = "Zasjiversk"
 trade_goods = unknown

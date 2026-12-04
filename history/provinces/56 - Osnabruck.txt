@@ -1,7 +1,7 @@
 #56 - Osnabrück
 owner = ZNI
 controller = ZNI
-culture = hannoverian
+culture = kiowa
 religion = catholic
 capital = "Osnabrück"
 trade_goods = salt

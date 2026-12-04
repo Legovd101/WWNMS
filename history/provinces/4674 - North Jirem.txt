@@ -1,6 +1,6 @@
 owner = ARB
 controller = ARB
-culture = chahar
+culture = yemeni_culture
 religion = vajrayana
 capital = "Korchin"
 trade_goods = livestock

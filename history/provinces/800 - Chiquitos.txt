@@ -1,5 +1,5 @@
 #800 - Chiquitos
-culture = maipurean
+culture = evenk
 discovered_by = south_american
 discovered_by = andean
 religion = animism

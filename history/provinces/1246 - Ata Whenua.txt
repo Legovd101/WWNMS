@@ -1,5 +1,5 @@
 #1246 - Ata Whenua
-culture = maori
+culture = crimean
 religion = animism
 capital = "Hokitika"
 trade_goods = gems

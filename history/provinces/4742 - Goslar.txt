@@ -1,7 +1,7 @@
 # 4742 - Goslar
 owner = ZNI
 controller = ZNI
-culture = saxon
+culture = kiowa
 religion = catholic
 hre = yes
 base_tax = 5

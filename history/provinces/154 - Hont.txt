@@ -1,7 +1,7 @@
 #154 - Hont (Hont + Bars + Ersekujvar)
 owner = MSA
 controller = MSA
-culture = slovak
+culture = nusa_tenggara
 religion = catholic
 capital = "Hont"
 trade_goods = gold#Schemnitz / Banská Štiavnica

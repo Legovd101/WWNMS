@@ -1,7 +1,7 @@
 #385 - Mecca
 owner = ZAP
 controller = ZAP
-culture = hejazi_culture
+culture = zapotek
 religion = sunni
 capital = "Makkah"
 trade_goods = incense

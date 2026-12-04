@@ -1,7 +1,7 @@
 #4516 - Purang
 owner = HAW
 controller = HAW
-culture = tibetan
+culture = polynesian
 religion = vajrayana
 capital = "Purang"
 trade_goods = wool

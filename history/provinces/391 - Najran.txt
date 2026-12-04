@@ -1,7 +1,7 @@
 #391 - Najran
 owner = ZAP
 controller = ZAP
-culture = yemeni_culture
+culture = zapotek
 religion = shiite
 capital = "Najran"
 trade_goods = cloth

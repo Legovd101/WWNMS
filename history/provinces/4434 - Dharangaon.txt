@@ -1,7 +1,7 @@
 #4434 - Dharangaon
 owner = NTZ
 controller = NTZ
-culture = marathi
+culture = yamasee
 religion = hinduism
 capital = "Dharangaon"
 trade_goods = cotton

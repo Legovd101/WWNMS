@@ -1,7 +1,7 @@
 #440 - Qaraqalpak
 owner = SPA
 controller = SPA
-culture = uzbehk
+culture = andalucian
 religion = sunni
 capital = "Chimbay"
 trade_goods = wool

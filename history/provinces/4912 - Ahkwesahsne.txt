@@ -1,5 +1,5 @@
 # No previous file for Ahkwesahsne
-culture = laurentian
+culture = sindhi
 religion = totemism
 capital = "Kaniatarowanen"
 trade_goods = unknown

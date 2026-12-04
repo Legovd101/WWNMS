@@ -1,5 +1,5 @@
 # No previous file for Avoyel
-culture = natchez
+culture = gunwinyguan
 religion = totemism
 capital = "Avoyel"
 trade_goods = unknown

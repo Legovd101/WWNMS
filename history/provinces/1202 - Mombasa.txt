@@ -1,7 +1,7 @@
 #1202 - Mombasa
 owner = SCA
 controller = SCA
-culture = swahili
+culture = icelandic
 religion = sunni
 capital = "Mombasa"
 is_city = yes

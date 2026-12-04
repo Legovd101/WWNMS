@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 add_core = BEJ
-culture = beja
+culture = pommeranian
 religion = sunni
 capital = "Suakin"
 is_city = yes

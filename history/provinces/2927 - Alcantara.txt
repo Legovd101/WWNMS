@@ -1,5 +1,5 @@
 # - Alcantara
-culture = ge
+culture = pahari
 discovered_by = south_american
 religion = animism
 capital = "Alcantara"

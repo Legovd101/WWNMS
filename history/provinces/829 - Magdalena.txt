@@ -1,5 +1,5 @@
 #829 - Magdalena
-culture = muisca
+culture = ingrian
 owner = PRM
 controller = PRM
 is_city = yes

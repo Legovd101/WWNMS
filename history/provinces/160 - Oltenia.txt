@@ -1,7 +1,7 @@
 #160 - Oltenia
 owner = MSA
 controller = MSA
-culture = romanian
+culture = cham
 religion = orthodox
 capital = "Craiova"
 trade_goods = copper

@@ -1,7 +1,7 @@
 #2769 - Lasta
 owner = GER
 controller = GER
-culture = amhara
+culture = hessian
 religion = coptic
 capital = "Lalibela"
 is_city = yes

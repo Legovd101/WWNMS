@@ -1,7 +1,7 @@
 #1205 - Mogadishu
 owner = GER
 controller = GER
-culture = somali
+culture = baltic_german
 religion = sunni
 capital = "Maqdishu"
 is_city = yes

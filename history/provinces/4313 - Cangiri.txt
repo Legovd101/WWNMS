@@ -1,7 +1,7 @@
 #4313 - Kangiri
 owner = ZAN
 controller = ZAN
-culture = turkish
+culture = bantu
 religion = sunni
 capital = "Kangiri"
 trade_goods = wool

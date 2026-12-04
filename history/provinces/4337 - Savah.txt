@@ -1,7 +1,7 @@
 #4337 - Savah
 owner = SPA
 controller = SPA
-culture = persian
+culture = aragonese
 religion = sunni
 capital = "Savah"
 trade_goods = grain

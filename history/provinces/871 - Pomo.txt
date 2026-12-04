@@ -1,5 +1,5 @@
 #871 - Pomo
-culture = chinook
+culture = sardinian
 religion = totemism
 capital = "Pomo"
 trade_goods = unknown

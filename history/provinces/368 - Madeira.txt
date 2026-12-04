@@ -1,5 +1,5 @@
 #368 - Madeira
-culture = berber
+culture = jukun
 religion = animism
 capital = "Funchal"
 trade_goods = unknown

@@ -1,5 +1,5 @@
 # No previous file for Xoconochco
-culture = zapotek
+culture = romanian
 owner = HUN
 controller = HUN
 is_city = yes

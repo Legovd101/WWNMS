@@ -2,7 +2,7 @@
 owner = SEN
 controller = SEN
 add_core = KBO
-culture = kanuri
+culture = cherokee
 religion = shamanism#Fetishism
 capital = "Logone"
 trade_goods = ivory

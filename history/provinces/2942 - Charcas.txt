@@ -1,7 +1,7 @@
 # - Charcas
 owner = LIT
 controller = LIT
-culture = aimara
+culture = estonian
 discovered_by = south_american
 discovered_by = andean
 religion = inti

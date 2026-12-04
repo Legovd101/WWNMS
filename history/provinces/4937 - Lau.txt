@@ -1,7 +1,7 @@
 #4937 - Lau
 owner = CRI
 controller = CRI
-culture = melanesian
+culture = siberian
 religion = animism
 capital = "Bau"
 is_city = yes

@@ -1,7 +1,7 @@
 #4413 - Cannanore
 owner = GRE
 controller = GRE
-culture = malayalam
+culture = griko
 religion = hinduism
 capital = "Cannanore"
 trade_goods = spices

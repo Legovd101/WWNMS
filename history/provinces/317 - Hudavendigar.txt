@@ -1,7 +1,7 @@
 #317 - Bursa
 owner = CAB
 controller = CAB
-culture = turkish
+culture = carib
 religion = sunni
 capital = "Bursa"
 trade_goods = silk

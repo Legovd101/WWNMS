@@ -1,7 +1,7 @@
 owner = BPR
 controller = BPR
 add_core = SYO
-culture = kongolese
+culture = arakanese
 religion = shamanism#Fetishism
 capital = "Ngoyo"
 trade_goods = ivory

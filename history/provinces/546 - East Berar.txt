@@ -1,7 +1,7 @@
 #546 - East Berar / Nagpur
 owner = CYA
 controller = CYA
-culture = gondi
+culture = chachapoyan
 religion = hinduism
 capital = "Wairagarh"
 trade_goods = cotton

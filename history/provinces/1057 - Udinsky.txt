@@ -1,5 +1,5 @@
 #1057 - Udinsky
-culture = buryat
+culture = turkish
 religion = tengri_pagan_reformed
 capital = "Udinskoye"
 trade_goods = unknown

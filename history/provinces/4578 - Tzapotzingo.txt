@@ -1,5 +1,5 @@
 # No previous file for Tzapotzingo
-culture = tepic
+culture = vindhyan
 religion = nahuatl
 owner = DLH
 controller = DLH

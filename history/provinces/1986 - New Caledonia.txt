@@ -1,5 +1,5 @@
 #1986 - New Caledonia
-culture = melanesian
+culture = siberian
 religion = animism
 capital = "Nouméa"
 trade_goods = unknown

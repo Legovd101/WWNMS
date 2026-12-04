@@ -1,7 +1,7 @@
 #611 - Sikhottabong
 owner = KBO
 controller = KBO
-culture = lao
+culture = kanuri
 religion = animism
 capital = "Sikhottabong"
 trade_goods = grain

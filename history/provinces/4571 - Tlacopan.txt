@@ -1,7 +1,7 @@
 # No previous file for Tlacopan
 owner = DLH
 controller = DLH
-culture = aztek
+culture = kashmiri
 religion = nahuatl
 capital = "Tlacopan"
 trade_goods = gold

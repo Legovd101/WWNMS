@@ -1,7 +1,7 @@
 #1150 - Zamfara
 owner = SEN
 controller = SEN
-culture = hausa
+culture = laurentian
 is_city = yes
 base_manpower = 1
 religion = shamanism#Fetishism

@@ -2,7 +2,7 @@
 owner = GUJ
 controller = GUJ
 is_city = yes
-culture = laurentian
+culture = sindhi
 religion = totemism
 capital = "Hochelega"
 trade_goods = fur

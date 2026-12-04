@@ -1,5 +1,5 @@
 #975 - Tsimshian
-culture = chinook
+culture = ruthenian
 religion = totemism
 capital = "Tsimshian"
 trade_goods = unknown

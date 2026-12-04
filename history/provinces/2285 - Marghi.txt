@@ -2,7 +2,7 @@
 owner = SEN
 controller = SEN
 is_city = yes
-culture = kanuri
+culture = susquehannock
 religion = shamanism#Fetishism
 capital = "Marghi"
 trade_goods = grain

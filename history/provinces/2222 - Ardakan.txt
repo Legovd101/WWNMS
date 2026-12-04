@@ -1,7 +1,7 @@
 #2222 - Ardakan
 owner = SPA
 controller = SPA
-culture = persian
+culture = castillian
 religion = sunni
 capital = "Ardakan"
 trade_goods = incense

@@ -1,7 +1,7 @@
 #477 - Nadym
 owner = MIK
 controller = MIK
-culture = khazak
+culture = powhatan
 religion = sunni
 capital = "Nadym"
 trade_goods = wool

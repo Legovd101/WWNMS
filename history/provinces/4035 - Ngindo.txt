@@ -1,5 +1,5 @@
 #4035 - Ngindo
-culture = makua
+culture = danish
 religion = shamanism#Fetishism
 trade_goods = unknown
 base_tax = 1

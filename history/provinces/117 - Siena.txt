@@ -1,7 +1,7 @@
 #117 - Siena
 owner = MAK
 controller = MAK
-culture = tuscan
+culture = nubian
 religion = catholic
 hre = yes
 base_tax = 8

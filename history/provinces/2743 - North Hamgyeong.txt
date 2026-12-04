@@ -1,7 +1,7 @@
 #2742 - Gyeongseong
 owner = ZIM
 controller = ZIM
-culture = manchu
+culture = nyasa
 religion = confucianism
 capital = "Gyeongseong"
 trade_goods = fur

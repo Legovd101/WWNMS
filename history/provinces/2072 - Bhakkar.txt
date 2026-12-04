@@ -1,7 +1,7 @@
 #2072 - Bhakkar
 owner = IRE
 controller = IRE
-culture = sindhi
+culture = irish
 religion = sunni
 capital = "Bhakkar"
 trade_goods = cotton

@@ -1,7 +1,7 @@
 #340 - Constantine
 owner = KON
 controller = KON
-culture = berber
+culture = sawabantu
 religion = sunni
 capital = "Annaba"
 trade_goods = naval_supplies

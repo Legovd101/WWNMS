@@ -1,7 +1,7 @@
 #4287 - Ibra
 owner = ZAP
 controller = ZAP
-culture = omani_culture
+culture = mixtec
 religion = ibadi
 capital = "Ibra"
 trade_goods = grain

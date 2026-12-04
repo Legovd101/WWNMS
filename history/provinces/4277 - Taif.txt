@@ -1,7 +1,7 @@
 #4277 - Taif
 owner = ZAP
 controller = ZAP
-culture = hejazi_culture
+culture = zapotek
 religion = sunni
 capital = "Taif"
 trade_goods = wool

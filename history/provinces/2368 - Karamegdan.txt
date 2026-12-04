@@ -1,7 +1,7 @@
 # 2368 - Karamegdan
 owner = MIK
 controller = MIK
-culture = khazak
+culture = powhatan
 religion = sunni
 capital = "Karamegdan"
 trade_goods = wool

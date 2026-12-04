@@ -2,7 +2,7 @@
 owner = BEN
 controller = BEN
 is_city = yes
-culture = delaware
+culture = fon
 religion = totemism
 capital = "Lenape"
 trade_goods = fur

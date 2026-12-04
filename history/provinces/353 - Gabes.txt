@@ -1,7 +1,7 @@
 #353 - Tataouine
 owner = CHU
 controller = CHU
-culture = tunisian
+culture = kamchatkan
 religion = sunni
 capital = "Tataouine"
 trade_goods = grain

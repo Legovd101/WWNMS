@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 capital = "Chimgi-Tura"
-culture = siberian
+culture = maliseet
 religion = sunni
 trade_goods = fur
 base_tax = 4

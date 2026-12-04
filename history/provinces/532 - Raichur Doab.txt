@@ -1,7 +1,7 @@
 #532 - Raichur Doab
 owner = CAD
 controller = CAD
-culture = kannada
+culture = caddo
 religion = hinduism
 capital = "Raichur"
 trade_goods = cloth

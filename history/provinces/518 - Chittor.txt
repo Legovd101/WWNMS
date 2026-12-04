@@ -1,7 +1,7 @@
 #518 - Chittor
 owner = NTZ
 controller = NTZ
-culture = rajput
+culture = creek
 religion = hinduism
 capital = "Chittor"
 trade_goods = grain

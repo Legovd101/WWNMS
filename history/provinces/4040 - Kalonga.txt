@@ -1,7 +1,7 @@
 #Kalonga
 owner = AYU
 controller = AYU
-culture = nyasa
+culture = northern_thai
 religion = shamanism#Fetishism
 capital = "Manthimba"
 is_city = yes

@@ -1,7 +1,7 @@
 #1214 - Wollo
 owner = GER
 controller = GER
-culture = amhara
+culture = hessian
 religion = coptic
 capital = "Hayq"
 is_city = yes

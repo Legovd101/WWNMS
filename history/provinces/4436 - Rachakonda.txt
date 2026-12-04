@@ -1,7 +1,7 @@
 #4436 - Devarakonda
 owner = CAD
 controller = CAD
-culture = telegu
+culture = pawnee
 religion = hinduism
 capital = "Devarakonda"
 trade_goods = iron

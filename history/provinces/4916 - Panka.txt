@@ -1,5 +1,5 @@
 # No previous file for Panka
-culture = pawnee
+culture = algerian
 religion = totemism
 capital = "Panka"
 trade_goods = unknown

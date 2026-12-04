@@ -1,7 +1,7 @@
 #681 - Yichuan
 owner = KHA
 controller = KHA
-culture = sichuanese
+culture = kirgiz
 religion = confucianism
 capital = "Yichang"
 trade_goods = tea

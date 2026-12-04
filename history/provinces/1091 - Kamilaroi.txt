@@ -1,5 +1,5 @@
 #1091 - Kamilaroi
-culture = gamilaraay
+culture = kazani
 religion = dreamtime
 capital = "Kamilaroi"
 trade_goods = unknown

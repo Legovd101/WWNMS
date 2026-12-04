@@ -1,7 +1,7 @@
 # 4744 - Zwickau
 owner = ZNI
 controller = ZNI
-culture = saxon
+culture = pueblo
 religion = catholic
 hre = yes
 base_tax = 2

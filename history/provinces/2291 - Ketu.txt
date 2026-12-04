@@ -2,7 +2,7 @@
 owner = CAO
 controller = CAO
 is_city = yes
-culture = yorumba
+culture = miami
 religion = shamanism#Fetishism
 capital = "Ketu"
 trade_goods = slaves

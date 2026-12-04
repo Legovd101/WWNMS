@@ -1,7 +1,7 @@
 #4286 - Sur, Qalhat, etc
 owner = ZAP
 controller = ZAP
-culture = omani_culture
+culture = mixtec
 religion = ibadi
 capital = "Qalhat"
 trade_goods = spices

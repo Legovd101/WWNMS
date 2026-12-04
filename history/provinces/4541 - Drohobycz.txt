@@ -1,7 +1,7 @@
 #4541 - Drohobycz
 owner = CHD
 controller = CHD
-culture = ruthenian
+culture = garjati
 religion = orthodox
 base_tax = 2
 base_production = 2

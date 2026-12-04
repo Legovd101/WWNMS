@@ -1,5 +1,5 @@
 # No previous file for Michigamea
-culture = illini
+culture = tunisian
 religion = totemism
 capital = "Michigamea"
 trade_goods = unknown

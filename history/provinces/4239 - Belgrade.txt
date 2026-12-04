@@ -1,7 +1,7 @@
 #4239 - Belgrade
 owner = MSA
 controller = MSA
-culture = serbian
+culture = filipino
 religion = orthodox
 capital = "Belgrade"
 trade_goods = cloth

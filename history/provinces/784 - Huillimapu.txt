@@ -1,7 +1,7 @@
 #784 - Huillimapu
 owner = ARM
 controller = ARM
-culture = mapuche
+culture = armenian
 discovered_by = south_american
 religion = animism
 capital = "Huillimapu"

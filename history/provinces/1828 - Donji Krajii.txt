@@ -1,7 +1,7 @@
 #1828 - Donji Kraji
 owner = MPC# Part of the Bosnian kingdom
 controller = MPC
-culture = bosnian
+culture = het
 religion = catholic
 capital = "Jajce"
 trade_goods = livestock

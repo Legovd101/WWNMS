@@ -1,7 +1,7 @@
 #Lomwe
 owner = AYU
 controller = AYU
-culture = makua
+culture = northern_thai
 religion = shamanism#Fetishism
 capital = "Lomwe"
 is_city = yes

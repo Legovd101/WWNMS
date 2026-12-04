@@ -1,7 +1,7 @@
 #697 - Datong
 owner = ARB
 controller = ARB
-culture = jin
+culture = gulf_arabic
 religion = confucianism
 capital = "Datong"
 trade_goods = iron

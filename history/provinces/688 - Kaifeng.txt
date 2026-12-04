@@ -1,7 +1,7 @@
 #688 - Kaifeng (can't change file name)
 owner = ARB
 controller = ARB
-culture = zhongyuan
+culture = aramaic
 religion = confucianism
 capital = "Kaifeng"
 trade_goods = chinaware

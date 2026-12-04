@@ -1,7 +1,7 @@
 # 2119 - Chuguchak
 owner = ARB
 controller = ARB
-culture = oirats
+culture = bedouin_arabic
 religion = sunni
 capital = "Chugachak"
 trade_goods = fur

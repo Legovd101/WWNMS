@@ -1,7 +1,7 @@
 #1242 - Fiji
 owner = CRI
 controller = CRI
-culture = melanesian
+culture = siberian
 religion = animism
 capital = "Viseisei"
 is_city = yes

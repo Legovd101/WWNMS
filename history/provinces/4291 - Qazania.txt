@@ -1,7 +1,7 @@
 #4391 - Qazaniya
 owner = MIS
 controller = MIS
-culture = al_iraqiya_arabic
+culture = miskito
 religion = sunni
 capital = "Qazaniya"
 trade_goods = cotton

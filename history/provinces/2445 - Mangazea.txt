@@ -1,5 +1,5 @@
 #2445 - Mangazea
-culture = samoyed
+culture = lipan
 religion = tengri_pagan_reformed#Sami Shamanism
 capital = "Mangazea"
 trade_goods = fur

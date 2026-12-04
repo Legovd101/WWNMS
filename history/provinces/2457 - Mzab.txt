@@ -1,7 +1,7 @@
 # - Mzab
 owner = CHU
 controller = CHU
-culture = berber
+culture = nivkh
 religion = ibadi
 capital = "Ghardaia"
 trade_goods = livestock

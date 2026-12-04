@@ -1,7 +1,7 @@
 #2218 - Shiraz
 owner = MIS
 controller = MIS
-culture = persian
+culture = muisca
 religion = shiite
 capital = "Shiraz"
 trade_goods = wine#and Glass

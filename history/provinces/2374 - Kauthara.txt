@@ -1,7 +1,7 @@
 #2374 - Kauthara
 owner = MAL
 controller = MAL
-culture = cham
+culture = mali
 religion = hinduism
 capital = "Kauthara"
 trade_goods = incense

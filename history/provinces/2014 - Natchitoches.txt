@@ -2,7 +2,7 @@
 owner = FRA
 controller = FRA
 is_city = yes
-culture = caddo
+culture = cosmopolitan_french
 religion = totemism
 capital = "Natchitoches"
 trade_goods = unknown

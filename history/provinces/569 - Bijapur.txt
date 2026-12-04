@@ -1,7 +1,7 @@
 #569 - Bijapur
 owner = RWA
 controller = RWA
-culture = kannada
+culture = masaba
 religion = hinduism
 capital = "Bijapur"
 trade_goods = cotton

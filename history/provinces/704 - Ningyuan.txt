@@ -1,7 +1,7 @@
 #704 - Liaoxi
 owner = ZIM
 controller = ZIM
-culture = chihan
+culture = shona
 religion = confucianism
 capital = "Ningyuan"
 trade_goods = grain

@@ -1,5 +1,5 @@
 #2430 - Baykha
-culture = samoyed
+culture = apache
 religion = tengri_pagan_reformed#Sami Shamanism
 capital = "Troitskiy"
 trade_goods = unknown

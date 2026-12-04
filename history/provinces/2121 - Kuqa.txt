@@ -1,7 +1,7 @@
 # 2121 - Kuqa
 owner = HAW
 controller = HAW
-culture = uyghur
+culture = polynesian
 religion = sunni
 capital = "Kuqa"
 trade_goods = gold

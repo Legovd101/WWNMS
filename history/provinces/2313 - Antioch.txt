@@ -1,7 +1,7 @@
 #2313 - Antioch
 owner = MNQ
 controller = MNQ
-culture = al_suryah_arabic
+culture = aleutian
 religion = sunni
 capital = "Antakya"
 trade_goods = cloth

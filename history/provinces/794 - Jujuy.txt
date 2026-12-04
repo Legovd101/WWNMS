@@ -1,7 +1,7 @@
 #794 - Jujuy
 owner = SIO
 controller = SIO
-culture = diaguita
+culture = dakota
 discovered_by = south_american
 discovered_by = andean
 religion = inti

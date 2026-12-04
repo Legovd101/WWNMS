@@ -2,7 +2,7 @@
 owner = HUN
 controller = HUN
 is_city = yes
-culture = highland_mayan
+culture = romanian
 religion = mesoamerican_religion
 capital = "Pipil"
 trade_goods = cocoa

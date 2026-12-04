@@ -1,7 +1,7 @@
 #2380 - Phnom Penh
 owner = KBO
 controller = KBO
-culture = khmer
+culture = senegambian
 religion = buddhism
 capital = "Chaktomuk"
 trade_goods = iron

@@ -1,7 +1,7 @@
 #4327 - Jask
 owner = MIS
 controller = MIS
-culture = gulf_arabic
+culture = muisca
 religion = sunni
 capital = "Jask"
 trade_goods = fish

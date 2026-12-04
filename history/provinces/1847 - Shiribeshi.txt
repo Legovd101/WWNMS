@@ -1,5 +1,5 @@
 #1847 - Shiribeshi
-culture = ainu
+culture = kurdish
 religion = animism
 capital = "Shiribeshi"
 trade_goods = fish

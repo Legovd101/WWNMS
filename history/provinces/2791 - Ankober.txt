@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 add_core = SOA
-culture = amhara
+culture = hessian
 religion = sunni
 capital = "Ankober"
 is_city = yes

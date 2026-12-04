@@ -1,7 +1,7 @@
 #279 - Volhynia
 owner = CHD
 controller = CHD
-culture = ruthenian
+culture = jharkhandi
 religion = orthodox
 base_tax = 4
 base_production = 4

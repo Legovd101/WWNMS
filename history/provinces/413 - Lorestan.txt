@@ -1,7 +1,7 @@
 #413 - Lorestan
 owner = SPA
 controller = SPA
-culture = luri
+culture = basque
 religion = shiite
 capital = "Khorramabad"
 trade_goods = grain

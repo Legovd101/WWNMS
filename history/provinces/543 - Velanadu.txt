@@ -1,7 +1,7 @@
 #543 - Velanadu
 owner = CAD
 controller = CAD
-culture = telegu
+culture = pawnee
 religion = hinduism
 capital = "Masulipatnam"
 trade_goods = gems

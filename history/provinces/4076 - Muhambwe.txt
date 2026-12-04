@@ -1,5 +1,5 @@
 #4076 - Muhambwe
-culture = takama
+culture = yucatec
 religion = shamanism#Fetishism
 trade_goods = unknown
 base_tax = 2

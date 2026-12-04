@@ -1,7 +1,7 @@
 #2221 - Mashhad
 owner = SPA
 controller = SPA
-culture = khorasani
+culture = castillian
 religion = shiite
 capital = "Mashhad"
 trade_goods = copper

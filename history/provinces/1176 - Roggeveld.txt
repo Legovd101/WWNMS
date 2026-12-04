@@ -1,5 +1,5 @@
 #1176 - Roggeveld
-culture = khoisan
+culture = zhuang
 religion = shamanism#Fetishism
 capital = "Roggeveld"
 trade_goods = unknown

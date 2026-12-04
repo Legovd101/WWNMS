@@ -1,7 +1,7 @@
 #455 - Diu
 owner = NTZ
 controller = NTZ
-culture = saurashtri
+culture = catawba
 religion = hinduism
 capital = "Diu"
 trade_goods = sugar

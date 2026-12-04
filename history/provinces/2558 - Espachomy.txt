@@ -1,5 +1,5 @@
 # No previous file for Espachomy
-culture = delaware
+culture = mossi
 religion = totemism
 capital = "Espachomy"
 trade_goods = unknown

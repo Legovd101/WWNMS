@@ -1,7 +1,7 @@
 #4173 - Syrmia
 owner = MSA
 controller = MSA
-culture = serbian
+culture = filipino
 religion = orthodox
 capital = "Mitrovica"
 trade_goods = grain

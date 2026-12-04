@@ -1,7 +1,7 @@
 #424 - Ardabil
 owner = MIS
 controller = MIS
-culture = azerbaijani
+culture = cara
 religion = shiite
 capital = "Ardabil"
 trade_goods = dyes

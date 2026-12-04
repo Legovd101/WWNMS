@@ -1,6 +1,6 @@
 owner = CAB
 controller = CAB
-culture = greek
+culture = maipurean
 religion = orthodox
 capital = "Gumulcine"
 trade_goods = livestock

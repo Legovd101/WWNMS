@@ -1,7 +1,7 @@
 #961 - Oneida
 owner = BEN
 controller = BEN
-culture = iroquois
+culture = mossi
 religion = totemism
 capital = "Oneida"
 trade_goods = fur

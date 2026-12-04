@@ -1,5 +1,5 @@
 # No previous file for Acambaro
-culture = otomi
+culture = avadhi
 religion = nahuatl
 owner = DLH
 controller = DLH

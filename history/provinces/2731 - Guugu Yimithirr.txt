@@ -1,5 +1,5 @@
 #2731 - Guugu Yimithirr
-culture = paman
+culture = mishary
 religion = dreamtime
 capital = "Guugu Yimithirr"
 trade_goods = unknown

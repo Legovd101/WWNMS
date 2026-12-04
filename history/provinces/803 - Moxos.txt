@@ -1,5 +1,5 @@
 #803 - Moxos
-culture = guarani
+culture = buryat
 religion = animism
 capital = "Moxos"
 trade_goods = unknown

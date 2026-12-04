@@ -1,7 +1,7 @@
 #1184 - Zimbabwe
 owner = AYU
 controller = AYU
-culture = shona
+culture = lao
 religion = shamanism
 capital = "Zimbabwe"
 is_city = yes

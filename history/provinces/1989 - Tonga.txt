@@ -1,7 +1,7 @@
 #1989 - Tonga
 owner = CRI
 controller = CRI
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Mu'a"
 is_city = yes

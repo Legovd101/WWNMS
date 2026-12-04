@@ -1,5 +1,5 @@
 # No previous file for Sawokli
-culture = creek
+culture = paman
 religion = totemism
 capital = "Sawokli"
 trade_goods = unknown

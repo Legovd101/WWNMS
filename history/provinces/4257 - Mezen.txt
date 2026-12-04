@@ -1,7 +1,7 @@
 #4257 - Mezen
 owner = CCM
 controller = CCM
-culture = novgorodian
+culture = tepic
 religion = orthodox
 base_tax = 1
 base_production = 1

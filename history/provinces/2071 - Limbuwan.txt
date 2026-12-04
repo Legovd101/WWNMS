@@ -1,7 +1,7 @@
 #2071 - Limbuwan
 owner = HAW
 controller = HAW
-culture = nepali
+culture = papuan
 religion = vajrayana
 capital = "Phedap"
 trade_goods = wool

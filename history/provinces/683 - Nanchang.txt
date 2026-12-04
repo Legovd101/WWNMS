@@ -1,7 +1,7 @@
 #683 - Nanchang
 owner = KHA
 controller = KHA
-culture = gan
+culture = uzbehk
 religion = confucianism
 capital = "Nanchang"
 trade_goods = paper

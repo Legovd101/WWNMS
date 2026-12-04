@@ -1,5 +1,5 @@
 #2432 - Chulym
-culture = tungus
+culture = apache
 religion = tengri_pagan_reformed
 capital = "Igarka"
 trade_goods = unknown

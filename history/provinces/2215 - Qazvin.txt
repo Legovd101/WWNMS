@@ -1,7 +1,7 @@
 #2215 - Qazvin
 owner = SPA
 controller = SPA
-culture = azerbaijani
+culture = catalan
 religion = sunni
 capital = "Qazvin"
 trade_goods = silk

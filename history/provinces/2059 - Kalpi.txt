@@ -1,7 +1,7 @@
 #2059 - Kalpi
 owner = NTZ
 controller = NTZ
-culture = vindhyan
+culture = yuchi
 religion = hinduism
 capital = "Kalpi"
 trade_goods = cloth#Carpets

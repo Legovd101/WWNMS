@@ -1,7 +1,7 @@
 #150 - Bulgaria
 owner = CAB
 controller = CAB
-culture = bulgarian
+culture = maipurean
 religion = orthodox
 capital = "Nikopol"
 trade_goods = grain

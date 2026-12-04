@@ -1,5 +1,5 @@
 #823 - Cauca
-culture = guajiro
+culture = ostyaki
 discovered_by = south_american
 discovered_by = andean
 religion = animism

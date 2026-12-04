@@ -1,7 +1,7 @@
 #474 - Yaik
 owner = MIK
 controller = MIK
-culture = nogaybak
+culture = abenaki
 religion = sunni
 capital = "Yaik"
 trade_goods = iron

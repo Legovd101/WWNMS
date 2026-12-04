@@ -1,7 +1,7 @@
 #1931 - East Frisia
 owner = MIN
 controller = MIN
-culture = frisian
+culture = wu
 religion = catholic
 capital = "Emden"
 trade_goods = salt

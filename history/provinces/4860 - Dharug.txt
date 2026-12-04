@@ -1,5 +1,5 @@
 #4860 - Dharug
-culture = aboriginal
+culture = bashkir
 religion = dreamtime
 capital = "Dharug"
 trade_goods = unknown

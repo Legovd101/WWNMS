@@ -1,5 +1,5 @@
 # No previous file for Potano
-culture = yamasee
+culture = breton
 religion = totemism
 capital = "Potano"
 trade_goods = unknown

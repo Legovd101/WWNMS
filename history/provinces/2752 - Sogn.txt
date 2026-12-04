@@ -1,7 +1,7 @@
 #Romsdal
 owner = HDA
 controller = HDA
-culture = norwegian
+culture = athabascan
 religion = catholic
 base_tax = 1
 base_production = 1

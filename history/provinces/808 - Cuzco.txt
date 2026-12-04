@@ -1,7 +1,7 @@
 #808 - Cuzco
 owner = LIT
 controller = LIT
-culture = inca
+culture = pruthenian
 religion = inti
 capital = "Cuzco"
 trade_goods = gold

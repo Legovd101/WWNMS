@@ -1,7 +1,7 @@
 #1833 - Ji'an
 owner = KHA
 controller = KHA
-culture = gan
+culture = oirats
 religion = confucianism
 capital = "Ji'an"
 trade_goods = cloth

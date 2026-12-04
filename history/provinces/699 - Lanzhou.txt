@@ -1,7 +1,7 @@
 #699 - Lanzhou
 owner = HAW
 controller = HAW
-culture = xibei
+culture = melanesian
 religion = confucianism
 capital = "Lanzhou"
 trade_goods = grain

@@ -1,7 +1,7 @@
 #4200 - Hulan
 owner = PER
 controller = PER
-culture = manchu
+culture = khorasani
 religion = tengri_pagan_reformed
 capital = "Hulan"
 trade_goods = livestock

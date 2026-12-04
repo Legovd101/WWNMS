@@ -1,7 +1,7 @@
 #278 - Pinsk
 owner = CHD
 controller = CHD
-culture = byelorussian
+culture = jharkhandi
 religion = orthodox
 base_tax = 3
 base_production = 2

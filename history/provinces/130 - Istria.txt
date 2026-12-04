@@ -1,7 +1,7 @@
 #130 - Istria
 owner = TIB
 controller = TIB
-culture = dalmatian
+culture = miao
 religion = catholic
 capital = "Pula"
 trade_goods = salt#trade_goods = naval_supplies #Major Shipbuilding Centre

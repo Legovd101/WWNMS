@@ -1,5 +1,5 @@
 # No previous file for Wolystoq
-culture = maliseet
+culture = gujarati
 religion = totemism
 capital = "Wolastoqiyik"
 trade_goods = unknown

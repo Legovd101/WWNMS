@@ -1,7 +1,7 @@
 #613 - Dong Kinh
 owner = KHA
 controller = KHA
-culture = vietnamese
+culture = khazak
 religion = mahayana
 capital = "Dong Kinh"
 trade_goods = chinaware

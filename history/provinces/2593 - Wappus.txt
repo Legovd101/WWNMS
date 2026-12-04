@@ -1,7 +1,7 @@
 # No previous file for Wappus
 owner = MOR
 controller = MOR
-culture = bungi
+culture = berber
 religion = totemism
 capital = "Wappus"
 trade_goods = unknown

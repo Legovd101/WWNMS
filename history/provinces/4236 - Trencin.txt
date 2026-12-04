@@ -1,7 +1,7 @@
 #4236 - Trencin
 owner = MSA
 controller = MSA
-culture = slovak
+culture = sumatran
 religion = catholic
 capital = "Trencin"
 trade_goods = iron

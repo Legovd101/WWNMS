@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 add_core = BTI
-culture = amhara
+culture = austrian
 religion = jewish
 capital = "Gorgora"
 is_city = yes

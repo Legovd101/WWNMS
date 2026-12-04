@@ -1,5 +1,5 @@
 #1115 - Brakna
-culture = fulani
+culture = slovak
 capital = "Aligh"
 religion = shamanism#Fetishism
 trade_goods = unknown

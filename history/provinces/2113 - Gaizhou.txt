@@ -1,7 +1,7 @@
 # 2113 - Gaizhou
 owner = ZIM
 controller = ZIM
-culture = shandong_culture
+culture = shona
 religion = confucianism
 capital = "Gaizhou"
 trade_goods = fish

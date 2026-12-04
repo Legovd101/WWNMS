@@ -1,7 +1,7 @@
 #516 - Baroda (Baroda)
 owner = NTZ
 controller = NTZ
-culture = gujarati
+culture = natchez
 religion = hinduism
 capital = "Baroda"
 trade_goods = dyes

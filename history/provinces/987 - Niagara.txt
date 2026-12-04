@@ -1,7 +1,7 @@
 #987 - Niagara
 owner = DAI
 controller = DAI
-culture = tionontate
+culture = vietnamese
 religion = totemism
 capital = "Niagara"
 trade_goods = fur

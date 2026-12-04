@@ -1,7 +1,7 @@
 #2770 - Agew
 owner = GER
 controller = GER
-culture = amhara
+culture = austrian
 religion = coptic
 capital = "Dangila"
 is_city = yes

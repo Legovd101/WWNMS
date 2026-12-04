@@ -1,7 +1,7 @@
 #4444 - Manidurg
 owner = CYA
 controller = CYA
-culture = telegu
+culture = chachapoyan
 religion = hinduism
 capital = "Manidurg"
 trade_goods = tropical_wood

@@ -1,7 +1,7 @@
 #2385 - Nongbua Lamphu
 owner = KBO
 controller = KBO
-culture = lao
+culture = tuareg
 religion = buddhism
 capital = "Nongbua Lamphu"
 trade_goods = grain

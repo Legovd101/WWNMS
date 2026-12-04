@@ -2,7 +2,7 @@
 owner = GMI
 controller = GMI
 is_city = yes
-culture = yuchi
+culture = kulin
 religion = totemism
 capital = "Ouasioto"
 trade_goods = fur

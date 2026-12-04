@@ -1,6 +1,6 @@
 # No previous file for Wahpekute
 tribal_owner = SIO
-culture = dakota
+culture = algerian
 religion = totemism
 capital = "Wahpekute"
 trade_goods = unknown

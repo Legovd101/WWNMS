@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 add_core = CYI
-culture = yi
+culture = kirgiz
 religion = animism
 capital = "Guiyang"
 trade_goods = iron

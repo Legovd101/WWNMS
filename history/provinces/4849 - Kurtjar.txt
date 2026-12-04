@@ -1,5 +1,5 @@
 #4849 - Kurtjar
-culture = paman
+culture = mishary
 religion = dreamtime
 capital = "Kurtjar"
 trade_goods = unknown

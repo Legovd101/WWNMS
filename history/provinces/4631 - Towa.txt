@@ -1,7 +1,7 @@
 # No previous file for Towa
 owner = ITA
 controller = ITA
-culture = pueblo
+culture = umbrian
 religion = totemism
 capital = "Cochiti"
 trade_goods = salt

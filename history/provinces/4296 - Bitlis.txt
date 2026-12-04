@@ -1,7 +1,7 @@
 #4396 - Bitlis and Hakkari
 owner = ZAN
 controller = ZAN
-culture = kurdish
+culture = takama
 religion = sunni
 capital = "Bitlis"
 trade_goods = wool

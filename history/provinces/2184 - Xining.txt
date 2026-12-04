@@ -1,7 +1,7 @@
 # 2184 - Xining
 owner = HAW
 controller = HAW
-culture = xibei
+culture = melanesian
 religion = vajrayana
 capital = "Xining"
 trade_goods = salt

@@ -1,7 +1,7 @@
 #2084 - Konaseema
 owner = CAD
 controller = CAD
-culture = telegu
+culture = pawnee
 religion = hinduism
 capital = "Rajahmundry"
 trade_goods = cloth

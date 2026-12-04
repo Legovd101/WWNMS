@@ -1,5 +1,5 @@
 #1001 - Sault
-culture = anishinabe
+culture = rajput
 religion = totemism
 capital = "Sault"
 trade_goods = unknown

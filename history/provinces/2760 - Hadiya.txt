@@ -1,7 +1,7 @@
 #2760 - Hadiya
 owner = GER
 controller = GER
-culture = sidamo
+culture = bavarian
 religion = sunni
 capital = "Angacha"
 is_city = yes

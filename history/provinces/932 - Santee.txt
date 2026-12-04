@@ -1,5 +1,5 @@
 #932 - Santee
-culture = catawba
+culture = palawa
 religion = totemism
 capital = "Santee"
 trade_goods = unknown

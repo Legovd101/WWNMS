@@ -1,4 +1,4 @@
-culture = aka
+culture = anishinabe
 religion = shamanism#Fetishism
 capital = "Dunkwa"
 trade_goods = coffee#Kola nuts

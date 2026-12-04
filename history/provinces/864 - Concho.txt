@@ -1,5 +1,5 @@
 #864 - Concho
-culture = mescalero
+culture = lombard
 religion = totemism
 capital = "Concho"
 trade_goods = unknown

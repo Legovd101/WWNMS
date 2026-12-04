@@ -1,7 +1,7 @@
 #601 - Sukhothai
 owner = KBO
 controller = KBO
-culture = central_thai
+culture = hausa
 religion = buddhism
 capital = "Sukhothai"
 trade_goods = chinaware

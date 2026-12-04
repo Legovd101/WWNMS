@@ -1,7 +1,7 @@
 #232 - Bragança
 owner = KON
 controller = KON
-culture = portugese
+culture = chokwe
 religion = catholic
 capital = "Bragança"
 trade_goods = wine

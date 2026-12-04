@@ -1,5 +1,5 @@
 #865 - Cochimi
-culture = piman
+culture = dalmatian
 religion = animism
 capital = "Cochimi"
 trade_goods = unknown

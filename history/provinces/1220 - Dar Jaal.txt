@@ -1,5 +1,5 @@
 #1220 - Dar Ja'al
-culture = nubian
+culture = pommeranian
 religion = sunni
 capital = "Bayuda"
 owner = GER

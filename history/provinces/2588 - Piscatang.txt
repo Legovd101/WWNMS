@@ -1,5 +1,5 @@
 # No previous file for Piscatang
-culture = cree
+culture = rajput
 religion = totemism
 capital = "Piscatang"
 trade_goods = unknown

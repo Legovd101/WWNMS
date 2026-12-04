@@ -1,5 +1,5 @@
 #1097 - Fernando Po
-culture = yorumba
+culture = arakanese
 religion = shamanism#Fetishism
 capital = "Fernando Po"
 trade_goods = unknown

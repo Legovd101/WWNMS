@@ -1,7 +1,7 @@
 #819 - Guayaquil
 owner = PRM
 controller = PRM
-culture = cara
+culture = ostyaki
 discovered_by = south_american
 discovered_by = andean
 religion = inti

@@ -1,7 +1,7 @@
 #4252 - Kolomna
 owner = GBR
 controller = GBR
-culture = russian
+culture = welsh
 religion = orthodox
 base_tax = 2
 base_production = 2

@@ -1,5 +1,5 @@
 # No previous file for Putumayos
-culture = guajiro
+culture = samoyed
 discovered_by = south_american
 discovered_by = andean
 discovered_by = MCA

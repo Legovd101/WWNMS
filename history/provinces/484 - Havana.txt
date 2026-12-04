@@ -1,5 +1,5 @@
 #484 - Havana
-culture = arawak
+culture = burgundian
 religion = animism
 capital = "Havana"
 trade_goods = unknown

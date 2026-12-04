@@ -1,7 +1,7 @@
 #1084 - Wadjuk
 owner = CRI
 controller = CRI
-culture = nyoongah
+culture = mishary
 religion = dreamtime
 capital = "Wadjuk"
 is_city = yes

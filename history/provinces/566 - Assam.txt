@@ -1,7 +1,7 @@
 #566 - Assam
 owner = SER
 controller = SER
-culture = assamese
+culture = albanian
 religion = hinduism
 capital = "Charaideo"
 trade_goods = grain

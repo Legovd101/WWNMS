@@ -1,7 +1,7 @@
 #2030 - Goa
 owner = RWA
 controller = RWA
-culture = marathi
+culture = ganda
 religion = hinduism
 capital = "Goa"
 trade_goods = spices

@@ -1,5 +1,5 @@
 # No previous file for Tsékaadn
-culture = apache
+culture = tuscan
 religion = totemism
 capital = "Tsékaadn"
 trade_goods = unknown

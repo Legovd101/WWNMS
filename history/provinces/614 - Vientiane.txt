@@ -1,7 +1,7 @@
 #614 - Vientiane
 owner = KBO
 controller = KBO
-culture = lao
+culture = hausa
 religion = buddhism
 capital = "Vientiane"
 trade_goods = grain

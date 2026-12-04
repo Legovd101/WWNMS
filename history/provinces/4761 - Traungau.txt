@@ -2,7 +2,7 @@
 owner = TIB
 controller = TIB
 add_core = STY
-culture = austrian
+culture = yi
 religion = catholic
 base_tax = 2
 base_production = 4

@@ -1,7 +1,7 @@
 #2340 - Grane
 owner = ZAP
 controller = ZAP
-culture = gulf_arabic
+culture = tlapanec
 religion = sunni
 capital = "Grane"#old name for Kuwait
 trade_goods = fish

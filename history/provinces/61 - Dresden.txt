@@ -1,7 +1,7 @@
 #61 - Saxony
 owner = ZNI
 controller = ZNI
-culture = saxon
+culture = pueblo
 religion = catholic
 capital = "Meissen"
 trade_goods = iron

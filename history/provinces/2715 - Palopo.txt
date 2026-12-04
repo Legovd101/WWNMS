@@ -1,7 +1,7 @@
 #2715 - Palopo
 owner = INC
 controller = INC
-culture = sulawesi
+culture = chimuan
 religion = animism
 capital = "Palopo"
 trade_goods = iron

@@ -1,7 +1,7 @@
 #439 - Mangyshlak
 owner = MIK
 controller = MIK
-culture = nogaybak
+culture = mikmaq
 religion = sunni
 capital = "Mangyshlak"
 trade_goods = fish

@@ -1,7 +1,7 @@
 #15 - Western Jutland, incl. Ribe and Ringkøbing
 owner = SAL
 controller = SAL
-culture = danish
+culture = yokuts
 religion = catholic
 base_tax = 2
 base_production = 2

@@ -1,7 +1,7 @@
 #567 - Sylhet
 owner = SER
 controller = SER
-culture = bengali
+culture = slovene
 religion = hinduism
 capital = "Sylhet"
 trade_goods = cotton

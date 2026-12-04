@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 capital = "Inowroclaw"
-culture = polish
+culture = shoshone
 religion = catholic
 trade_goods = livestock
 base_tax = 2

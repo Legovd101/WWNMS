@@ -1,7 +1,7 @@
 #262 - Sadecki
 owner = MSA
 controller = MSA
-culture = polish
+culture = sulawesi
 religion = catholic
 capital = "Nowy Sacz"
 base_tax = 6

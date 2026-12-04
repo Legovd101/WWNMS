@@ -1,7 +1,7 @@
 #886 - Waco
 owner = ITA
 controller = ITA
-culture = wichita
+culture = neapolitan
 religion = totemism
 capital = "Waco"
 trade_goods = grain

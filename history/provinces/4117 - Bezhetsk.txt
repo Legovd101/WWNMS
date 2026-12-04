@@ -1,7 +1,7 @@
 # - Bezhetsk
 owner = GBR
 controller = GBR
-culture = novgorodian
+culture = scottish
 religion = orthodox
 base_tax = 2
 base_production = 2

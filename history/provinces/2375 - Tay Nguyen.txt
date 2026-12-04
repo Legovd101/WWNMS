@@ -1,7 +1,7 @@
 #2375 - Tay Nguyen
 owner = KBO
 controller = KBO
-culture = cham
+culture = senegambian
 religion = animism
 capital = "Tay Nguyen"
 trade_goods = tea

@@ -1,5 +1,5 @@
 #1217 - Fazughli
-culture = nubian#Shilluk
+culture = flemish#Shilluk
 religion = shamanism#Fetishism
 capital = "Alays"
 native_size = 80

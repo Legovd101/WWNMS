@@ -1,7 +1,7 @@
 #2080 - Srikakulam
 owner = SER
 controller = SER
-culture = oriya
+culture = croatian
 religion = hinduism
 capital = "Srikakulam"
 trade_goods = sugar

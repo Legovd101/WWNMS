@@ -1,6 +1,6 @@
 owner = CAB
 controller = CAB
-culture = bulgarian
+culture = maipurean
 religion = orthodox
 capital = "Kostendil"
 trade_goods = copper

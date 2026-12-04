@@ -1,7 +1,7 @@
 #527 - Khandesh
 owner = NTZ
 controller = NTZ
-culture = marathi
+culture = yamasee
 religion = hinduism
 capital = "Burhanpur"
 trade_goods = cloth

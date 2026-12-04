@@ -1,7 +1,7 @@
 #63 - Erfurt
 owner = ZNI
 controller = ZNI
-culture = saxon
+culture = kiowa
 religion = catholic
 capital = "Erfurt"
 trade_goods = dyes#Woad, also a center for glassmaking

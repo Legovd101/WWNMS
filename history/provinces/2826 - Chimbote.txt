@@ -1,7 +1,7 @@
 # - Chimbote
 owner = LIT
 controller = LIT
-culture = chimuan
+culture = latvian
 religion = inti
 capital = "Chimbote"
 trade_goods = cocoa

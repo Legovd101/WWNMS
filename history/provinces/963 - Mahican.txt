@@ -1,5 +1,5 @@
 #963 - Mahican
-culture = mahican
+culture = mossi
 religion = totemism
 capital = "Mahican"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #1838 - Hefei
 owner = KHA
 controller = KHA
-culture = jianghuai
+culture = uyghur
 religion = confucianism
 capital = "Hefei"
 trade_goods = grain

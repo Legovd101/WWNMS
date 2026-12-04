@@ -1,7 +1,7 @@
 #547 - Bastar
 owner = CYA
 controller = CYA
-culture = gondi
+culture = jivaro
 religion = hinduism
 capital = "Jagdalpur"
 trade_goods = tropical_wood

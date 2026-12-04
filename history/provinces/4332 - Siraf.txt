@@ -1,7 +1,7 @@
 #4332 - Siraf
 owner = MIS
 controller = MIS
-culture = persian
+culture = muisca
 religion = shiite
 capital = "Siraf"
 trade_goods = spices

@@ -1,7 +1,7 @@
 #4308 - Divrigi
 owner = ZAN
 controller = ZAN
-culture = turkish
+culture = swahili
 religion = shiite
 capital = "Divrigi"
 trade_goods = wool

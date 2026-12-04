@@ -1,7 +1,7 @@
 #4172 - Jawf
 owner = MNQ
 controller = MNQ
-culture = bedouin_arabic
+culture = aleutian
 religion = sunni
 capital = "Karah"
 trade_goods = livestock

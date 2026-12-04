@@ -1,5 +1,5 @@
 # No previous file for Higuey
-culture = arawak
+culture = gascon
 religion = animism
 capital = "Higuey"
 trade_goods = unknown

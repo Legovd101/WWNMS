@@ -1,5 +1,5 @@
 # - Darien 
-culture = muisca
+culture = ingrian
 discovered_by = south_american
 discovered_by = MCA
 religion = animism

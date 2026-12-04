@@ -1,7 +1,7 @@
 #2711 - Bulungan
 owner = MAL
 controller = MAL
-culture = bornean
+culture = bozo
 religion = hinduism
 capital = "Bulungan"
 trade_goods = tropical_wood

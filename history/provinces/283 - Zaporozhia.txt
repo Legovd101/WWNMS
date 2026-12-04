@@ -1,7 +1,7 @@
 #283 - Zaporozhia
 owner = CHD
 controller = CHD
-culture = crimean
+culture = gondi
 religion = sunni
 base_tax = 1
 base_production = 1

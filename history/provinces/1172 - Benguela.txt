@@ -1,5 +1,5 @@
 #1172 - Benguela
-culture = mbundu
+culture = burmese
 religion = shamanism#Fetishism
 capital = "Benguela"
 trade_goods = unknown

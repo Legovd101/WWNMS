@@ -1,7 +1,7 @@
 #1094 - Gubbi Gubbi
 owner = CRI
 controller = CRI
-culture = gamilaraay
+culture = kazani
 religion = dreamtime
 capital = "Turrbal"
 trade_goods = naval_supplies

@@ -1,5 +1,5 @@
 #1055 - Verkne-Angarsky
-culture = buryat
+culture = navajo
 religion = tengri_pagan_reformed
 capital = "Kirenga"
 trade_goods = unknown

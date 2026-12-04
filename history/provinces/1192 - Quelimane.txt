@@ -1,7 +1,7 @@
 #1192 - Quelimane
 owner = AYU
 controller = AYU
-culture = nyasa
+culture = shan
 religion = sunni
 capital = "Quelimane"
 is_city = yes

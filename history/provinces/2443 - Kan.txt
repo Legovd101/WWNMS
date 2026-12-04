@@ -1,5 +1,5 @@
 #2443 - Kansk
-culture = buryat
+culture = apache
 religion = tengri_pagan_reformed
 capital = "Kansk"
 trade_goods = unknown

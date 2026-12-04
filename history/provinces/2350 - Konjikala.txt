@@ -1,7 +1,7 @@
 # 2350 - Konjikala
 owner = SPA
 controller = SPA
-culture = turkmeni
+culture = andalucian
 religion = sunni
 capital = "Konjikala"
 trade_goods = copper

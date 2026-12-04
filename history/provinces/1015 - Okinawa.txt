@@ -1,7 +1,7 @@
 #1015 - Okinawa
 owner = ZIM
 controller = ZIM
-culture = kyushuan#Was really Ryukuan
+culture = khoisan#Was really Ryukuan
 religion = animism
 capital = "Shuri"
 trade_goods = chinaware

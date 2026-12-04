@@ -1,7 +1,7 @@
 #4439 - Khamammet
 owner = CAD
 controller = CAD
-culture = telegu
+culture = pawnee
 religion = hinduism
 capital = "Khamammet"
 trade_goods = dyes

@@ -1,7 +1,7 @@
 #4349 - Laguna
 owner = MAL
 controller = MAL
-culture = filipino
+culture = soninke
 religion = animism
 capital = "Laguna"
 trade_goods = grain

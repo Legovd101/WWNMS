@@ -1,5 +1,5 @@
 # No previous file for Tzotzil
-culture = lacandon
+culture = transylvanian
 owner = HUN
 controller = HUN
 is_city = yes

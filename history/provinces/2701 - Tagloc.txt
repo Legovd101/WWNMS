@@ -1,5 +1,5 @@
 #2701 - Tagloc
-culture = filipino
+culture = songhai
 religion = animism
 capital = "Tagloc"
 trade_goods = unknown

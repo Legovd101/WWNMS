@@ -1,7 +1,7 @@
 # - Tadla
 owner = KON
 controller = KON
-culture = moroccan
+culture = jukun
 religion = sunni
 capital = "Tadla"
 trade_goods = copper

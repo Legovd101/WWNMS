@@ -1,5 +1,5 @@
 #1881 - St. Martin
-culture = arawak
+culture = gascon
 religion = animism
 capital = "St. Martin"
 trade_goods = unknown

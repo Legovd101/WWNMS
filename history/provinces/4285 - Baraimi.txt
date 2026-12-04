@@ -1,7 +1,7 @@
 #4285 - Al Baraimi Oasis
 owner = ZAP
 controller = ZAP
-culture = omani_culture
+culture = mixtec
 religion = ibadi
 capital = "Ibri"
 trade_goods = livestock

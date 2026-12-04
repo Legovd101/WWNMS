@@ -1,5 +1,5 @@
 # No previous file for Utsehta
-culture = wichita
+culture = moroccan
 religion = totemism
 capital = "Utsehta"
 trade_goods = unknown

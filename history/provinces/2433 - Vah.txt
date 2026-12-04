@@ -1,7 +1,7 @@
 #2433 - Kemerovo
 owner = NAH
 controller = NAH
-culture = ostyaki
+culture = lipan
 religion = tengri_pagan_reformed
 capital = "Vah"
 trade_goods = fur

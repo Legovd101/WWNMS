@@ -1,7 +1,7 @@
 #2063 - Bela
 owner = IRE
 controller = IRE
-culture = baluchi
+culture = irish
 religion = sunni
 capital = "Bela"
 trade_goods = fish

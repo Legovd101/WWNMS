@@ -1,5 +1,5 @@
 # - Madre de Dios
-culture = maipurean
+culture = estonian
 discovered_by = south_american
 discovered_by = andean
 religion = animism

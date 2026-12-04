@@ -1,5 +1,5 @@
 # - Arrial dos Couros
-culture = ge
+culture = yukagyr
 discovered_by = south_american
 religion = animism
 capital = "Arrial dos Couros"

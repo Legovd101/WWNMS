@@ -1,6 +1,6 @@
 owner = ARB
 controller = ARB
-culture = chahar
+culture = yemeni_culture
 religion = tengri_pagan_reformed
 capital = "West Buteha"
 trade_goods = livestock

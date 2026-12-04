@@ -1,7 +1,7 @@
 #545 - Marathwada
 owner = RWA
 controller = RWA
-culture = marathi
+culture = rwandan
 religion = hinduism
 capital = "Daulatabad"
 trade_goods = paper

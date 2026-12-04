@@ -1,7 +1,7 @@
 #2040 - Sadiya
 owner = SER
 controller = SER
-culture = assamese
+culture = albanian
 religion = hinduism
 capital = "Sadiya"
 trade_goods = tea

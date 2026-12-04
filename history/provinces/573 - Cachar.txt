@@ -1,7 +1,7 @@
 #573 - Cachar
 owner = SER
 controller = SER
-culture = chin
+culture = slovene
 religion = hinduism
 capital = "Maibang"
 trade_goods = grain

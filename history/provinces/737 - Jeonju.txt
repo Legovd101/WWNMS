@@ -1,7 +1,7 @@
 #737 - Jeonju
 owner = ZIM
 controller = ZIM
-culture = korean
+culture = nguni
 religion = confucianism
 capital = "Jeonju"
 trade_goods = chinaware

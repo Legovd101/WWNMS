@@ -1,6 +1,6 @@
 owner = EGY
 controller = EGY
-culture = greek
+culture = old_egyptian
 religion = orthodox
 capital = "Agios Georgios"
 trade_goods = wine

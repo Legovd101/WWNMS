@@ -1,5 +1,5 @@
 #1141 - Whydah
-culture = fon
+culture = miami
 religion = shamanism#Fetishism
 capital = "Whydah"
 trade_goods = unknown

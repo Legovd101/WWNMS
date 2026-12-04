@@ -1,7 +1,7 @@
 #1196 - Kilwa
 owner = SCA
 controller = SCA
-culture = swahili
+culture = scanian
 religion = sunni
 capital = "Kilwa Kisiwani"
 is_city = yes

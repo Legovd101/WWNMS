@@ -1,7 +1,7 @@
 #4320 - Girga
 owner = MNQ
 controller = MNQ
-culture = al_misr_arabic
+culture = inuit
 religion = sunni
 capital = "Girga"
 trade_goods = grain

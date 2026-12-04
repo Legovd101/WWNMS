@@ -1,7 +1,7 @@
 # - Piwra
 owner = PRM
 controller = PRM
-culture = chimuan
+culture = ostyaki
 religion = inti
 capital = "Piwra"
 trade_goods = fish

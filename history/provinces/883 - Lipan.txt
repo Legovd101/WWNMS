@@ -2,7 +2,7 @@
 owner = ITA
 controller = ITA
 is_city = yes
-culture = lipan
+culture = neapolitan
 religion = totemism
 capital = "Lipan"
 trade_goods = grain

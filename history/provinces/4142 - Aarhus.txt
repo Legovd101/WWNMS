@@ -1,7 +1,7 @@
 #Eastern Jutland, incl. Aarhus, Djursland and Randers.
 owner = SAL
 controller = SAL
-culture = danish
+culture = yokuts
 religion = catholic
 base_tax = 4
 base_production = 4

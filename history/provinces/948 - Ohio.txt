@@ -1,5 +1,5 @@
 #948 - Ohio
-culture = shawnee
+culture = mon
 religion = totemism
 capital = "Ohio"
 trade_goods = unknown

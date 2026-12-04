@@ -1,7 +1,7 @@
 #2338 - Hafar
 owner = ZAP
 controller = ZAP
-culture = bedouin_arabic
+culture = tlapanec
 religion = sunni
 capital = "Hafar"
 trade_goods = livestock

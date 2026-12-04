@@ -2,7 +2,7 @@
 owner = GBR
 controller = GBR
 capital = "Bolgar"
-culture = kazani
+culture = english
 religion = sunni
 trade_goods = iron
 base_tax = 1

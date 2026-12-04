@@ -1,7 +1,7 @@
 #4181 - Higo
 owner = ZIM
 controller = ZIM
-culture = kyushuan
+culture = makua
 religion = shinto
 capital = "Kumamoto"
 trade_goods = fish

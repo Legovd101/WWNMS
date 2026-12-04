@@ -1,5 +1,5 @@
 # No previous file for Welhikhane
-culture = iroquois
+culture = mon
 religion = totemism
 capital = "Welhikane"
 trade_goods = unknown

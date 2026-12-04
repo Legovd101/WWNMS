@@ -1,6 +1,6 @@
 owner = ARB
 controller = ARB
-culture = khalkha
+culture = bedouin_arabic
 religion = tengri_pagan_reformed
 capital = "Zakhchin"
 trade_goods = livestock

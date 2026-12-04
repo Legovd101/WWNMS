@@ -1,5 +1,5 @@
 # No previous file for Nasoni
-culture = caddo
+culture = tunisian
 religion = totemism
 capital = "Nasoni"
 trade_goods = unknown

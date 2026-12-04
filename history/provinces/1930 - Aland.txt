@@ -1,7 +1,7 @@
 #Åland
 owner = SAL
 controller = SAL
-culture = swedish
+culture = salish
 religion = catholic
 capital = "Mariehamn"
 is_city = yes

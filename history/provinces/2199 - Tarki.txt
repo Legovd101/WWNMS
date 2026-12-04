@@ -1,7 +1,7 @@
 #2031 - Tarki
 owner = ZAN
 controller = ZAN
-culture = dagestani
+culture = madagasque
 religion = sunni
 capital = "Tarku"
 trade_goods = fish

@@ -1,7 +1,7 @@
 # - Choquechaca
 owner = SIO
 controller = SIO
-culture = aimara
+culture = dakota
 discovered_by = south_american
 discovered_by = andean
 religion = inti

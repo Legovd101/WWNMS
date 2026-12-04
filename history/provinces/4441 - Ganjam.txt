@@ -1,7 +1,7 @@
 #4441 - Ganjam
 owner = SER
 controller = SER
-culture = oriya
+culture = croatian
 religion = hinduism
 capital = "Ganjam"
 trade_goods = salt

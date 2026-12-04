@@ -1,7 +1,7 @@
 # No previous file for Chickamauga
 owner = GMI
 controller = GMI
-culture = creek
+culture = aboriginal
 religion = totemism
 capital = "Atali"
 trade_goods = fur

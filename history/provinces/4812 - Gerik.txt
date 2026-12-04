@@ -1,6 +1,6 @@
 owner = GRE
 controller = GRE
-culture = malayan
+culture = greek
 religion = sunni
 capital = "Gerik"
 trade_goods = tropical_wood

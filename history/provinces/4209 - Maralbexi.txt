@@ -1,7 +1,7 @@
 #4209 - Maralbexi
 owner = HAW
 controller = HAW
-culture = uyghur
+culture = polynesian
 religion = sunni
 capital = "Maralbexi"
 trade_goods = wool

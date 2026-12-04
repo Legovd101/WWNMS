@@ -1,7 +1,7 @@
 # 2177 - Ningwu
 owner = ARB
 controller = ARB
-culture = jin
+culture = al_suryah_arabic
 religion = confucianism
 capital = "Ningwu"
 trade_goods = grain

@@ -1,7 +1,7 @@
 # - Nsoyo
 owner = BPR
 controller = BPR
-culture = mbundu
+culture = burmese
 religion = shamanism#Fetishism
 capital = "Nsoyo"
 is_city = yes

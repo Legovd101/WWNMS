@@ -1,7 +1,7 @@
 #1117 - Futa Jallon
 owner = POL
 controller = POL
-culture = fulani
+culture = schlesian
 is_city = yes
 base_manpower = 3
 religion = shamanism#Fetishism

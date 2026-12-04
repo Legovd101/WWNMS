@@ -1,7 +1,7 @@
 # Maolian
 owner = PER
 controller = PER
-culture = manchu
+culture = baluchi
 religion = confucianism
 capital = "Maolian"
 trade_goods = naval_supplies

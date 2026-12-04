@@ -1,7 +1,7 @@
 owner = GMI
 controller = GMI
 is_city = yes
-culture = choctaw
+culture = aboriginal
 religion = totemism
 capital = "Tohome"
 trade_goods = grain

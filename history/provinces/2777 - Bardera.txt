@@ -2,7 +2,7 @@
 owner = SCA
 controller = SCA
 add_core = GLE
-culture = somali
+culture = norwegian
 religion = sunni
 capital = "Baardheere"
 trade_goods = grain

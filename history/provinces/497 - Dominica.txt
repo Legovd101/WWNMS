@@ -1,5 +1,5 @@
 #497 - Dominica
-culture = carib
+culture = wallonian
 religion = animism
 capital = "Dominica"
 trade_goods = unknown

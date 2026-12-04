@@ -1,7 +1,7 @@
 #848 - Tohancapan
 owner = DLH
 controller = DLH
-culture = totonac
+culture = panjabi
 religion = nahuatl
 capital = "Tohancapan"
 trade_goods = spices

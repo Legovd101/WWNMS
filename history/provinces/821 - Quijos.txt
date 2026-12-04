@@ -1,5 +1,5 @@
 #821 - Quijos
-culture = jivaro
+culture = samoyed
 discovered_by = south_american
 discovered_by = andean
 religion = animism

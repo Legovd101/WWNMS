@@ -1,7 +1,7 @@
 #508 - Kashmir
 owner = IRE
 controller = IRE
-culture = kashmiri
+culture = highland_scottish
 religion = hinduism
 capital = "Srinagar"
 trade_goods = paper

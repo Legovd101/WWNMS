@@ -1,7 +1,7 @@
 #1030 - Owari
 owner = AZT
 controller = AZT
-culture = togoku
+culture = aztek
 religion = shinto
 capital = "Kiyosu"
 trade_goods = dyes

@@ -1,7 +1,7 @@
 # - Anfa
 owner = KON
 controller = KON
-culture = moroccan
+culture = jukun
 religion = sunni
 capital = "Anfa"
 trade_goods = grain

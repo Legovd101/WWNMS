@@ -2,7 +2,7 @@
 owner = RUS
 controller = RUS
 is_city = yes
-culture = chinook
+culture = ruthenian
 religion = totemism
 capital = "Chinook"
 trade_goods = fur

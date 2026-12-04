@@ -1,7 +1,7 @@
 #1831 - Travunia # now Herzegovina
 owner = MPC
 controller = MPC
-culture = bosnian
+culture = patagonian
 religion = orthodox
 capital = "Herceg Novi"
 trade_goods = wool

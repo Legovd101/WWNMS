@@ -1,6 +1,6 @@
 owner = INC
 controller = INC
-culture = sulawesi
+culture = aimara
 religion = animism
 capital = "Soppeng"
 trade_goods = spices

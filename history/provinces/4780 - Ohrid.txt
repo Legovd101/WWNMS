@@ -1,7 +1,7 @@
 # 4780 - Ohrid
 owner = MPC
 controller = MPC
-culture = bulgarian
+culture = huarpe
 religion = orthodox
 capital = "Ohrid"
 trade_goods = wool

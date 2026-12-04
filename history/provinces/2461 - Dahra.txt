@@ -1,7 +1,7 @@
 # - Dahra
 owner = KON
 controller = KON
-culture = algerian
+culture = sawabantu
 religion = sunni
 capital = "Mostaganem"
 trade_goods = grain

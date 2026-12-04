@@ -1,7 +1,7 @@
 #Tröndelag, incl. Trondheim, Frosta, Röros, Steinviksholm
 owner = HDA
 controller = HDA
-culture = norwegian
+culture = chipewyan
 religion = catholic
 base_tax = 3
 base_production = 3

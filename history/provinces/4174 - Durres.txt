@@ -1,7 +1,7 @@
 #4174 - Durres
 owner = MPC
 controller = MPC
-culture = albanian
+culture = huarpe
 religion = orthodox
 capital = "Durrës"
 trade_goods = salt

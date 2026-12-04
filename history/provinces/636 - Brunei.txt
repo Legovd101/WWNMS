@@ -1,7 +1,7 @@
 #636 - Brunei
 owner = GRE
 controller = GRE
-culture = bornean
+culture = pontic_greek
 religion = sunni
 capital = "Brunei"
 trade_goods = spices

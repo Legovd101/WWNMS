@@ -1,5 +1,5 @@
 #1996 - Palau
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Ngerulmud"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 # 4692 - Turgay
 owner = MIK
 controller = MIK
-culture = khazak
+culture = mahican
 religion = sunni
 capital = "Zhakeikin"
 trade_goods = iron

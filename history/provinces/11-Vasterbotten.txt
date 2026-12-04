@@ -1,7 +1,7 @@
 #Västerbotten-Ångermanland, from Sundsvall/Härnösand over Umeå to Torneå
 owner = CCM
 controller = CCM
-culture = swedish
+culture = tecos
 religion = catholic
 base_tax = 1
 base_production = 1

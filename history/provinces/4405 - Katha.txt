@@ -1,7 +1,7 @@
 #4405 - Katha
 owner = KHA
 controller = KHA
-culture = shan
+culture = chahar
 religion = buddhism
 capital = "Katha"
 trade_goods = tea

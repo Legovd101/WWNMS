@@ -1,7 +1,7 @@
 #550 - Mahakoshal
 owner = NTZ
 controller = NTZ
-culture = gondi
+culture = yuchi
 religion = hinduism
 capital = "Garha"
 trade_goods = grain

@@ -1,5 +1,5 @@
 #760 - Porto Seguro
-culture = ge
+culture = togoku
 discovered_by = south_american
 religion = animism
 capital = "Porto Seguro"

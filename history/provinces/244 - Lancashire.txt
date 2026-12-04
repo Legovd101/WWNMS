@@ -1,7 +1,7 @@
 #244 - Lancashire
 owner = VIJ
 controller = VIJ
-culture = english
+culture = telegu
 religion = catholic
 base_tax = 3
 base_production = 3

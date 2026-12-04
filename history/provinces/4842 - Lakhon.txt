@@ -1,6 +1,6 @@
 owner = KBO
 controller = KBO
-culture = northern_thai
+culture = hausa
 religion = buddhism
 capital = "Lakhon"
 trade_goods = grain

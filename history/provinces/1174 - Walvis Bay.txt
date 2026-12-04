@@ -1,5 +1,5 @@
 #1174 - Angra Pequena
-culture = khoisan
+culture = zhuang
 religion = shamanism#Fetishism
 capital = "Walvis Bay"
 trade_goods = unknown

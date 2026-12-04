@@ -1,6 +1,6 @@
 owner = BPR
 controller = BPR
-culture = kuba
+culture = chin
 religion = shamanism#Fetishism
 capital = "Mai Munene"
 trade_goods = spices

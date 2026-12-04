@@ -1,7 +1,7 @@
 #1829 - Xiamen
 owner = KHA
 controller = KHA
-culture = chimin
+culture = turkmeni
 religion = confucianism
 capital = "Quanzhou"
 trade_goods = tea

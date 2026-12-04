@@ -1,7 +1,7 @@
 # 2158 - Shiukwan
 owner = KHA
 controller = KHA
-culture = hakka
+culture = oirats
 religion = confucianism
 capital = "Shiukwan"
 trade_goods = iron

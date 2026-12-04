@@ -1,7 +1,7 @@
 #4026 - Antemoro
 owner = AYU
 controller = AYU
-culture = madagasque
+culture = central_thai
 religion = sunni
 capital = "Vohipeno"
 trade_goods = slaves

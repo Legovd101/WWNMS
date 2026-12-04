@@ -1,7 +1,7 @@
 #4467 - Kalinjar
 owner = NTZ
 controller = NTZ
-culture = vindhyan
+culture = yuchi
 religion = hinduism
 capital = "Kalinjar"
 trade_goods = gems#Diamonds

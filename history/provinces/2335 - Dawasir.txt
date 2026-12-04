@@ -1,7 +1,7 @@
 #2335 - Dawasir
 owner = ZAP
 controller = ZAP
-culture = bedouin_arabic
+culture = zapotek
 religion = sunni
 capital = "Al-Lidam"
 trade_goods = wool

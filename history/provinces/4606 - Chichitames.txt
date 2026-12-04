@@ -1,5 +1,5 @@
 # No previous file for Chichitames
-culture = chichimecan
+culture = sicilian
 religion = animism
 capital = "Chichitames"
 trade_goods = unknown

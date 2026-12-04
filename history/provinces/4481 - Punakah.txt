@@ -1,7 +1,7 @@
 #4481 - Punakah
 owner = HAW
 controller = HAW
-culture = tibetan
+culture = papuan
 religion = vajrayana
 capital = "Punakha"
 trade_goods = wool

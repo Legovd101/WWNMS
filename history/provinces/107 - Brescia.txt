@@ -1,7 +1,7 @@
 #107 - Brescia
 owner = MAK# From 1426
 controller = MAK
-culture = lombard
+culture = beja
 religion = catholic
 hre = yes
 base_tax = 5

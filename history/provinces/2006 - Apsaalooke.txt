@@ -1,5 +1,5 @@
 #2006 - Apsáalooke
-culture = blackfoot
+culture = russian
 religion = totemism
 capital = "Apsáalooke"
 trade_goods = fur

@@ -1,5 +1,5 @@
 #483 - Turks Islands
-culture = carib
+culture = burgundian
 religion = animism
 capital = "Grand Turk"
 trade_goods = unknown

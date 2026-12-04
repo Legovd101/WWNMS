@@ -1,7 +1,7 @@
 #4773 - Göttingen
 owner = ZNI
 controller = ZNI
-culture = lower_saxon
+culture = kiowa
 religion = catholic
 capital = "Göttingen"
 trade_goods = cloth

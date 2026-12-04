@@ -1,7 +1,7 @@
 #142 - Corfu
 owner = EGY
 controller = EGY
-culture = greek
+culture = old_egyptian
 religion = orthodox
 capital = "Corfu"
 trade_goods = fish

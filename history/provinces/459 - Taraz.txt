@@ -1,7 +1,7 @@
 #459 - Taraz
 owner = MIK
 controller = MIK
-culture = khazak
+culture = powhatan
 religion = sunni
 capital = "Taraz"
 trade_goods = cloth

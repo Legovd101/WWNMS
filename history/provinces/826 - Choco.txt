@@ -1,5 +1,5 @@
 #826 - Choco
-culture = guajiro
+culture = ingrian
 religion = animism
 capital = "Choco"
 trade_goods = unknown

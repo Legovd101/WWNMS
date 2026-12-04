@@ -1,7 +1,7 @@
 #919 - Chickasaw
 owner = GMI
 controller = GMI
-culture = chickasaw
+culture = gunwinyguan
 religion = totemism
 capital = "Chickasaw"
 trade_goods = grain

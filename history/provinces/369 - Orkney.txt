@@ -1,7 +1,7 @@
 #369 - Orkney
 owner = VIJ
 controller = VIJ
-culture = norwegian
+culture = kannada
 religion = catholic
 base_tax = 1
 base_production = 1

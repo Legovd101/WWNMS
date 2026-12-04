@@ -1,7 +1,7 @@
 #2047 - Tirhut
 owner = SER
 controller = SER
-culture = bihari
+culture = bulgarian
 religion = hinduism
 capital = "Sugauna"
 trade_goods = dyes

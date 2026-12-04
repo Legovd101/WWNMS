@@ -1,7 +1,7 @@
 #558 - Patna
 owner = SER
 controller = SER
-culture = bihari
+culture = bosnian
 religion = hinduism
 capital = "Patna"
 trade_goods = paper#And Silk and Saltpetre

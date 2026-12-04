@@ -1,7 +1,7 @@
 # 4693 - Keriya
 owner = HAW
 controller = HAW
-culture = uyghur
+culture = polynesian
 religion = sunni
 capital = "Keriya"
 trade_goods = wool

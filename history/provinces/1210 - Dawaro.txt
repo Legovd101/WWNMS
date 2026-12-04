@@ -1,7 +1,7 @@
 #1210 - Dawaro
 owner = GER
 controller = GER
-culture = harari
+culture = bavarian
 religion = sunni
 capital = "Gende Belo"
 is_city = yes

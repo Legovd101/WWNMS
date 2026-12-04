@@ -1,7 +1,7 @@
 #121 - Napoli
 owner = SIC
 controller = SIC
-culture = neapolitan
+culture = phoenician
 religion = catholic
 base_tax = 8
 base_production = 8

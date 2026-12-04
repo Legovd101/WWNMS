@@ -1,7 +1,7 @@
 #1240 - Hawaii
 owner = CRI
 controller = CRI
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Kailua-Kona"
 is_city = yes

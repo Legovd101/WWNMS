@@ -1,7 +1,7 @@
 #2043 - Balasore
 owner = SER
 controller = SER
-culture = oriya
+culture = croatian
 religion = hinduism
 capital = "Balasore"
 trade_goods = cloth

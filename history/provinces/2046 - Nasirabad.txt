@@ -1,7 +1,7 @@
 #2046 - Nasirabad
 owner = SER
 controller = SER
-culture = bengali
+culture = serbian
 religion = hinduism
 capital = "Nasirabad"
 trade_goods = cotton

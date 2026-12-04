@@ -1,5 +1,5 @@
 #4075 - Lango
-culture = acholi
+culture = highland_mayan
 religion = shamanism#Fetishism
 trade_goods = unknown
 base_tax = 1

@@ -1,7 +1,7 @@
 #943 - Miami
 owner = DAI
 controller = DAI
-culture = miami
+culture = khmer
 religion = totemism
 capital = "Miami"
 trade_goods = fur

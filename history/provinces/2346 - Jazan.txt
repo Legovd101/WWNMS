@@ -1,7 +1,7 @@
 #2346 - Jazan
 owner = ZAP
 controller = ZAP
-culture = hejazi_culture
+culture = zapotek
 religion = shiite
 capital = "Jazan"
 trade_goods = fish

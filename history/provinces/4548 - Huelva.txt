@@ -1,7 +1,7 @@
 #218 - Badajoz
 owner = KON#Juan II of Castille
 controller = KON
-culture = andalucian
+culture = kongolese
 religion = catholic
 base_tax = 3
 base_production = 3

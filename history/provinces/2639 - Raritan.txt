@@ -1,5 +1,5 @@
 # No previous file for Raritan
-culture = delaware
+culture = yorumba
 religion = totemism
 capital = "Raritan"
 trade_goods = unknown

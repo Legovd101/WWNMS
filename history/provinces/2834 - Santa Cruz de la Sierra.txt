@@ -1,5 +1,5 @@
 # - Santa Cruz de la Sierra
-culture = guarani
+culture = buryat
 religion = animism
 capital = "Santa Cruz de la Sierra"
 trade_goods = unknown

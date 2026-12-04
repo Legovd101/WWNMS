@@ -1,5 +1,5 @@
 # No previous file for Opata
-culture = piman
+culture = lombard
 religion = totemism
 capital = "Opata"
 trade_goods = unknown

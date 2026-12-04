@@ -1,5 +1,5 @@
 #990 - Kwedech
-culture = laurentian
+culture = sindhi
 religion = totemism
 capital = "Maisouna"
 trade_goods = unknown

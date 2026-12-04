@@ -1,5 +1,5 @@
 #2021 - Miwok
-culture = yokuts
+culture = romagnan
 religion = totemism
 capital = "Miwok"
 trade_goods = unknown

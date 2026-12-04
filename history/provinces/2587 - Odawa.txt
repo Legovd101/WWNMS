@@ -2,7 +2,7 @@
 owner = DAI
 controller = DAI
 is_city = yes
-culture = anishinabe
+culture = vietnamese
 religion = totemism
 capital = "Odawa"
 trade_goods = fur

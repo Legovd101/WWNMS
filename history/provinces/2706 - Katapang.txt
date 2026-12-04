@@ -1,5 +1,5 @@
 #2706 - Katapang
-culture = bornean
+culture = pontic_greek
 religion = hinduism
 capital = "Katapang"
 trade_goods = unknown

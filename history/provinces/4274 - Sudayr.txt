@@ -1,7 +1,7 @@
 #4274 - Sudayr
 owner = ZAP
 controller = ZAP
-culture = bedouin_arabic
+culture = tlapanec
 religion = sunni
 capital = "al-Hauta"
 trade_goods = grain

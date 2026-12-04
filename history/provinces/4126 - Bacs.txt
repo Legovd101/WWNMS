@@ -1,7 +1,7 @@
 #4126 - Bács (Bacs + Bodrog + parts of Csongrad and Kiskunság)
 owner = MSA
 controller = MSA
-culture = hungarian
+culture = javanese
 religion = catholic
 capital = "Bács"
 trade_goods = livestock

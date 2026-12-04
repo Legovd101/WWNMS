@@ -1,6 +1,6 @@
 owner = BLA
 controller = BLA
-culture = lao
+culture = plains_cree
 religion = animism
 capital = "Muang Ngoi"
 trade_goods = ivory

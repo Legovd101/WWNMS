@@ -1,7 +1,7 @@
 #4539 - Kremenets
 owner = CHD
 controller = CHD
-culture = ruthenian
+culture = jharkhandi
 religion = orthodox
 base_tax = 1
 base_production = 1

@@ -1,7 +1,7 @@
 # 2108 - Huncun
 owner = PER
 controller = PER
-culture = manchu
+culture = baluchi
 religion = confucianism
 capital = "Huncun"
 trade_goods = naval_supplies

@@ -1,7 +1,7 @@
 #2694 - East Gangwon
 owner = ZIM
 controller = ZIM
-culture = korean
+culture = nyasa
 religion = confucianism
 capital = "Gangneung"
 trade_goods = fish

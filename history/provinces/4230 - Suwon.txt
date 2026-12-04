@@ -1,7 +1,7 @@
 #4230 - Suwon
 owner = ZIM
 controller = ZIM
-culture = korean
+culture = nguni
 religion = confucianism
 capital = "Suwon"
 trade_goods = chinaware

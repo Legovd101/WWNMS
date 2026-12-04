@@ -1,7 +1,7 @@
 #1853 - Kastoria
 owner = MPC
 controller = MPC
-culture = greek
+culture = mapuche
 religion = orthodox
 capital = "Kastoria"
 trade_goods = wine

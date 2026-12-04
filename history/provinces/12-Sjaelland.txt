@@ -1,7 +1,7 @@
 #Sjaelland, incl. København, Roskilde, Helsingør, Ringsted
 owner = SAL
 controller = SAL
-culture = danish
+culture = yokuts
 religion = catholic
 base_tax = 8
 base_production = 8

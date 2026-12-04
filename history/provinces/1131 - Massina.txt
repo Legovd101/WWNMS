@@ -1,7 +1,7 @@
 #1131 - Massina
 owner = POL
 controller = POL
-culture = bambara
+culture = slovak
 is_city = yes
 base_manpower = 1
 religion = shamanism#Fetishism

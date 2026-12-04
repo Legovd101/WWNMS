@@ -1,5 +1,5 @@
 # No previous file for Laguneros
-culture = chichimecan
+culture = sicilian
 religion = animism
 capital = "Laguneros"
 trade_goods = unknown

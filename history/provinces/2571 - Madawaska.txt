@@ -2,7 +2,7 @@
 owner = GUJ
 controller = GUJ
 is_city = yes
-culture = maliseet
+culture = gujarati
 religion = totemism
 capital = "Madawaska"
 trade_goods = unknown

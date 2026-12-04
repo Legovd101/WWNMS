@@ -1,7 +1,7 @@
 #1028 - Musashi
 owner = AZT
 controller = AZT
-culture = togoku
+culture = aztek
 religion = shinto
 capital = "Kawagoe"
 trade_goods = fish

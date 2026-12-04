@@ -1,5 +1,5 @@
 # - Graaff-Reinet
-culture = nguni
+culture = zhuang
 religion = shamanism#Fetishism
 capital = "Graaff-Reinet"
 trade_goods = unknown

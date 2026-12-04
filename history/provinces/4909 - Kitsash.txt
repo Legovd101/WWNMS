@@ -1,5 +1,5 @@
 # No previous file for Kitsash
-culture = wichita
+culture = neapolitan
 religion = totemism
 capital = "Kitsash"
 trade_goods = unknown

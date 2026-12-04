@@ -1,7 +1,7 @@
 # No previous file for Moniquira
 owner = KOR
 controller = KOR
-culture = muisca
+culture = korean
 religion = inti
 capital = "Moniquira"
 is_city = yes

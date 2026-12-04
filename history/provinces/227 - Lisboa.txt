@@ -1,7 +1,7 @@
 #227 - Estremadura
 owner = KON
 controller = KON
-culture = portugese
+culture = chokwe
 religion = catholic
 capital = "Lisboa"
 trade_goods = fish

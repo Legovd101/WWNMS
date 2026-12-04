@@ -1,7 +1,7 @@
 #444 - Charjuy
 owner = SPA
 controller = SPA
-culture = uzbehk
+culture = andalucian
 religion = sunni
 capital = "Charjuy"
 trade_goods = livestock

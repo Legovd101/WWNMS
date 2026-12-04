@@ -1,7 +1,7 @@
 #4183 - Iwami
 owner = ZIM
 controller = ZIM
-culture = japanese
+culture = bemba
 religion = shinto
 capital = "Hamada"
 trade_goods = fish

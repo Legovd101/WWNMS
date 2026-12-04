@@ -1,7 +1,7 @@
 #103 - Piedmont
 owner = MAK
 controller = MAK
-culture = piedmontese
+culture = beja
 religion = catholic
 hre = yes
 base_tax = 7

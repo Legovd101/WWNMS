@@ -1,7 +1,7 @@
 #296 - Kaluga
 owner = SOM
 controller = SOM
-culture = russian
+culture = sidamo
 religion = orthodox
 base_tax = 3
 base_production = 3

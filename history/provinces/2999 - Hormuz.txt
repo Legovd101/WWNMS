@@ -2,7 +2,7 @@
 owner = MIS
 controller = MIS
 capital = "Hormuz"
-culture = gulf_arabic
+culture = muisca
 religion = sunni
 trade_goods = gems#Pearls
 base_tax = 3

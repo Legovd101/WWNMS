@@ -1,5 +1,5 @@
 #1031 - Kamikawa
-culture = ainu
+culture = kurdish
 religion = animism
 capital = "Kamikawa"
 trade_goods = fish

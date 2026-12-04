@@ -1,5 +1,5 @@
 #952 - Powhatan
-culture = powhatan
+culture = aka
 religion = totemism
 capital = "Powhatan"
 trade_goods = tobacco

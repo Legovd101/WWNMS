@@ -1,7 +1,7 @@
 # - Angoche
 owner = SCA
 controller = SCA
-culture = swahili
+culture = swedish
 religion = sunni
 capital = "Angoche"
 is_city = yes

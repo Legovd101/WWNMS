@@ -1,7 +1,7 @@
 # 2159 - Leichow
 owner = KHA
 controller = KHA
-culture = chimin
+culture = mongol
 religion = confucianism
 capital = "Leichow"
 trade_goods = sugar

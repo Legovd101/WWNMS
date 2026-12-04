@@ -1,5 +1,5 @@
 # No previous file for Nanticoke
-culture = powhatan
+culture = aka
 religion = totemism
 capital = "Nanticoke"
 trade_goods = unknown

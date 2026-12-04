@@ -1,7 +1,7 @@
 #959 - Cayuga
 owner = BEN
 controller = BEN
-culture = iroquois
+culture = mossi
 religion = totemism
 capital = "Cayuga"
 trade_goods = fur

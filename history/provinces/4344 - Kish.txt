@@ -1,7 +1,7 @@
 #4344 - Kish
 owner = SPA
 controller = SPA
-culture = uzbehk
+culture = leonese
 religion = sunni
 capital = "Shahrisabz"#Renamed by Timur, but both names in use for most our era.
 trade_goods = wool

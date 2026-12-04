@@ -1,6 +1,6 @@
 owner = EGY
 controller = EGY
-culture = greek
+culture = old_egyptian
 religion = orthodox
 capital = "Arta"
 trade_goods = livestock

@@ -1,5 +1,5 @@
 #4861 - Waveroo
-culture = kulin
+culture = astrakhani
 religion = dreamtime
 capital = "Waveroo"
 trade_goods = unknown

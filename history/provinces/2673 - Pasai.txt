@@ -1,7 +1,7 @@
 #2673 - Pasai
 owner = GRE
 controller = GRE
-culture = acehnese
+culture = cappadocian_greek
 religion = sunni
 capital = "Pasai"
 trade_goods = spices

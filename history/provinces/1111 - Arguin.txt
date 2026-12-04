@@ -1,5 +1,5 @@
 #1111 - Arguin
-culture = berber
+culture = sorbian
 religion = sunni
 capital = "Arguin"
 trade_goods = unknown

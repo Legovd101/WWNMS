@@ -1,5 +1,5 @@
 # No previous file for Huichol
-culture = tepic
+culture = avadhi
 religion = nahuatl
 owner = DLH
 controller = DLH

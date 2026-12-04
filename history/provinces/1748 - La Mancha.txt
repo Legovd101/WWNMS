@@ -1,7 +1,7 @@
 #1748 - La Mancha
 owner = KON#Enrique III of Castille
 controller = KON
-culture = andalucian
+culture = kongolese
 religion = catholic
 base_tax = 3
 base_production = 4

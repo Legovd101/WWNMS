@@ -1,5 +1,5 @@
 #2734 - Yuin
-culture = aboriginal
+culture = bashkir
 religion = dreamtime
 capital = "Yuin"
 trade_goods = unknown

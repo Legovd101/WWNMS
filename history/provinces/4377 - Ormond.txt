@@ -1,7 +1,7 @@
 #4377 - Ormond
 owner = VIJ
 controller = VIJ
-culture = irish
+culture = tamil
 religion = catholic
 base_tax = 3
 base_production = 3

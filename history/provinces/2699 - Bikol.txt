@@ -1,5 +1,5 @@
 #2699 - Bikol
-culture = filipino
+culture = soninke
 religion = animism
 capital = "Bikol"
 trade_goods = unknown

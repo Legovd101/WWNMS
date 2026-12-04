@@ -1,5 +1,5 @@
 #1219 - Darfur
-culture = tunjur
+culture = swabian
 religion = shamanism#Fetishism
 capital = "Al-Fashir"
 add_core = DAR

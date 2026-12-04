@@ -1,7 +1,7 @@
 #2386 - Chaiyaphum
 owner = KBO
 controller = KBO
-culture = khmer
+culture = tuareg
 religion = buddhism
 capital = "Chaiyaphum"
 trade_goods = grain

@@ -2,7 +2,7 @@
 owner = MIN
 controller = MIN
 add_core = TIR
-culture = swabian
+culture = hubei
 religion = catholic
 base_tax = 4
 base_production = 4

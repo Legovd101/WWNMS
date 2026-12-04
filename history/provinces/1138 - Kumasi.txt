@@ -1,5 +1,5 @@
 #1138 - Kumasi
-culture = aka
+culture = mesquakie
 base_manpower = 1
 religion = shamanism#Fetishism
 capital = "Akyem Kotoko"

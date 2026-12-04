@@ -1,7 +1,7 @@
 #1147 - Benin
 owner = SEN
 controller = SEN
-culture = yorumba
+culture = iroquois
 religion = shamanism#Fetishism
 capital = "Oredo"
 is_city = yes

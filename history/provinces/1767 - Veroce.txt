@@ -1,7 +1,7 @@
 #1767 - Veroce
 owner = MSA
 controller = MSA
-culture = croatian
+culture = filipino
 religion = catholic
 capital = "Osijek"
 trade_goods = livestock

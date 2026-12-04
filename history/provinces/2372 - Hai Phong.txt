@@ -1,7 +1,7 @@
 #2372 - Hai Phong
 owner = KHA
 controller = KHA
-culture = vietnamese
+culture = khazak
 religion = mahayana
 capital = "Hai Phong"
 trade_goods = naval_supplies

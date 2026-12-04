@@ -1,7 +1,7 @@
 #724 - Hulunbuir
 owner = NAH
 controller = NAH
-culture = buryat
+culture = navajo
 religion = tengri_pagan_reformed
 capital = "Hulunbuir"
 trade_goods = livestock

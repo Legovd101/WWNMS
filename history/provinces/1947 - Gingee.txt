@@ -1,7 +1,7 @@
 #1947 - Gingee
 owner = CAD
 controller = CAD
-culture = tamil
+culture = caddo
 religion = hinduism
 capital = "Gingee"
 trade_goods = cloth

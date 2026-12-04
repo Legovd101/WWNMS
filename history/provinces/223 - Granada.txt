@@ -1,7 +1,7 @@
 #223 - Granada
 owner = KON# Mustapha Sa'd King of Granada
 controller = KON
-culture = andalucian
+culture = kongolese
 religion = sunni
 base_tax = 6
 base_production = 4

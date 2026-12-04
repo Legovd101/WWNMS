@@ -1,7 +1,7 @@
 #1951 - Hunyad
 owner = MSA
 controller = MSA
-culture = transylvanian#Transylvanian Saxons
+culture = malayan#Transylvanian Saxons
 religion = catholic
 capital = "Sibiu"
 trade_goods = cloth

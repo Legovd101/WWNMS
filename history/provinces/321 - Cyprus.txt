@@ -1,7 +1,7 @@
 #321 - Cyprus
 owner = MNQ
 controller = MNQ
-culture = greek
+culture = inuit
 religion = orthodox
 capital = "Nicosia"
 trade_goods = wine

@@ -1,7 +1,7 @@
 #670 - Ganzhou
 owner = KHA
 controller = KHA
-culture = hakka
+culture = oirats
 religion = confucianism
 capital = "Ganzhou"
 trade_goods = grain

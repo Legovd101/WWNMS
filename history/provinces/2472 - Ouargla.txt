@@ -1,7 +1,7 @@
 # - Ouargla
 owner = CHU
 controller = CHU
-culture = berber
+culture = nivkh
 religion = ibadi
 capital = "Ouargla"
 trade_goods = slaves

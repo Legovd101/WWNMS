@@ -1,7 +1,7 @@
 #734 - Wonju
 owner = ZIM
 controller = ZIM
-culture = korean
+culture = nguni
 religion = confucianism
 capital = "Wonju"
 trade_goods = chinaware

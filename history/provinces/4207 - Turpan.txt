@@ -1,7 +1,7 @@
 #X2 - Turpan
 owner = ARB# ruled by a Chagataiid 
 controller = ARB
-culture = uyghur
+culture = bedouin_arabic
 religion = tengri_pagan_reformed
 capital = "Balikul"
 trade_goods = wine

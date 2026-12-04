@@ -1,7 +1,7 @@
 # No previous file for Mississage
 owner = GUJ
 controller = GUJ
-culture = anishinabe
+culture = malvi
 religion = totemism
 capital = "Missisage"
 trade_goods = unknown

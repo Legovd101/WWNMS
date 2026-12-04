@@ -1,7 +1,7 @@
 #570 - Naga
 owner = SER
 controller = SER
-culture = chin
+culture = albanian
 religion = hinduism
 capital = "Dimapur"
 trade_goods = tropical_wood

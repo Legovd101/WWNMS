@@ -1,7 +1,7 @@
 #1189 - Shangwe
 owner = AYU
 controller = AYU
-culture = shona
+culture = lao
 religion = shamanism
 capital = "Shangwe"
 is_city = yes

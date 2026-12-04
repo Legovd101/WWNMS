@@ -1,7 +1,7 @@
 # 2131 - Qamdo
 owner = HAW
 controller = HAW
-culture = tibetan
+culture = papuan
 religion = vajrayana
 capital = "Qamdo"
 trade_goods = spices

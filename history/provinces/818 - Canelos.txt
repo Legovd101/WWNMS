@@ -1,5 +1,5 @@
 #818 - Canelos
-culture = jivaro
+culture = samoyed
 religion = animism
 capital = "Canelos"
 trade_goods = unknown

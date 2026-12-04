@@ -1,7 +1,7 @@
 #226 - Gibraltar
 owner = KON# Mustapha Sa'd King of Granada
 controller = KON
-culture = andalucian
+culture = kongolese
 religion = sunni
 base_tax = 1
 base_production = 1

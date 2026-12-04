@@ -1,7 +1,7 @@
 #4262 - Totma
 owner = CCM
 controller = CCM
-culture = russian
+culture = yaqui
 religion = orthodox
 base_tax = 1
 base_production = 1

@@ -1,7 +1,7 @@
 #2410 - Theodoro
 owner = GBR
 controller = GBR
-culture = goths
+culture = cornish
 religion = orthodox
 base_tax = 3
 base_production = 3

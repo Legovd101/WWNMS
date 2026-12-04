@@ -1,5 +1,5 @@
 #2437 - Seganka
-culture = tungus
+culture = navajo
 religion = tengri_pagan_reformed
 capital = "Seganka"
 trade_goods = unknown

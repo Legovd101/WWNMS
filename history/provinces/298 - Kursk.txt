@@ -1,7 +1,7 @@
 #298 - Kursk
 owner = GBR
 controller = GBR
-culture = ryazanian
+culture = welsh
 religion = orthodox
 base_tax = 2
 base_production = 1

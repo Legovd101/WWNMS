@@ -1,5 +1,5 @@
 #777 - Corrientes
-culture = guarani
+culture = georgian
 discovered_by = south_american
 religion = animism
 capital = "Corrientes"

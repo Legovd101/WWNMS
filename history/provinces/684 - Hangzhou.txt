@@ -1,7 +1,7 @@
 #684 - Hangzhou (can't change file name)
 owner = KHA
 controller = KHA
-culture = wu
+culture = uyghur
 religion = confucianism
 capital = "Hangzhou"
 trade_goods = silk

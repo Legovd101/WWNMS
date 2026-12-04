@@ -1,7 +1,7 @@
 #Chelm
 owner = CHD
 controller = CHD
-culture = ruthenian
+culture = jharkhandi
 religion = orthodox
 base_tax = 2
 base_production = 2

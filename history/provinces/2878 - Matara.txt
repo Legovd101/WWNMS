@@ -1,5 +1,5 @@
 # - Matara
-culture = chacoan
+culture = nakota
 discovered_by = south_american
 discovered_by = CCQ
 religion = animism

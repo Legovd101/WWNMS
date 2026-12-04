@@ -1,5 +1,5 @@
 #753 - Rio Grande
-culture = tupinamba
+culture = sinhala
 discovered_by = south_american
 religion = animism
 capital = "Rio Grande"

@@ -1,7 +1,7 @@
 # 4757 - Kolubara
 owner = MPC
 controller = MPC
-culture = serbian
+culture = het
 religion = orthodox
 capital = "Valjevo"
 trade_goods = grain

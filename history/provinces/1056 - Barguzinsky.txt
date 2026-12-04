@@ -1,6 +1,6 @@
 #1056 - Barguzinsky
 discovered_by = nomad_group
-culture = buryat
+culture = navajo
 religion = tengri_pagan_reformed
 capital = "Barguzin"
 trade_goods = unknown

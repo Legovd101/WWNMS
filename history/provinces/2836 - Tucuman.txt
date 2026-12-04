@@ -1,5 +1,5 @@
 #2836 - Tucuman
-culture = diaguita
+culture = nakota
 discovered_by = south_american
 discovered_by = andean
 religion = animism

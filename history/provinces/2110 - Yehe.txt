@@ -1,7 +1,7 @@
 # 2110 - Yehe
 owner = ZIM
 controller = ZIM
-culture = manchu
+culture = shona
 religion = confucianism
 capital = "Yehe"
 trade_goods = fur

@@ -1,5 +1,5 @@
 #892 - Wichita
-culture = wichita
+culture = maltese
 religion = totemism
 capital = "Wichita"
 trade_goods = unknown

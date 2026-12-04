@@ -1,7 +1,7 @@
 #2033 - Savanaur+Hubli+Keladi+Dharwar
 owner = RWA
 controller = RWA
-culture = kannada
+culture = ganda
 religion = hinduism
 capital = "Dharwar"
 trade_goods = cotton

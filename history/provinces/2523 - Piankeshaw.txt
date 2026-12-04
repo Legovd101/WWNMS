@@ -1,5 +1,5 @@
 # No previous file for Piankeshaw
-culture = miami
+culture = khmer
 religion = totemism
 capital = "Piankeshaw"
 trade_goods = unknown

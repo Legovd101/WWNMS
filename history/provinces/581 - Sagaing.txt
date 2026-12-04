@@ -1,7 +1,7 @@
 #581 - Sagaing
 owner = BLA
 controller = BLA
-culture = burmese
+culture = arapaho
 religion = buddhism
 capital = "Sagaing"
 trade_goods = cotton

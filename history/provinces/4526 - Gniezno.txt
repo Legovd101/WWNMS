@@ -1,7 +1,7 @@
 #4526 - Gniezno
 owner = ZNI
 controller = ZNI
-culture = polish
+culture = shoshone
 religion = catholic
 capital = "Gniezno"
 trade_goods = cloth

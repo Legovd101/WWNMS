@@ -1,7 +1,7 @@
 # 2356 - Shymkent
 owner = SPA
 controller = SPA
-culture = uzbehk
+culture = leonese
 religion = sunni
 capital = "Shymkent"
 trade_goods = tea

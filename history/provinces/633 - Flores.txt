@@ -1,5 +1,5 @@
 #633 - Flores
-culture = nusa_tenggara
+culture = aimara
 religion = animism
 capital = "Flores"
 trade_goods = unknown

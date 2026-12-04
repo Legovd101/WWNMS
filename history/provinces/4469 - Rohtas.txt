@@ -1,7 +1,7 @@
 #4469 - Rohtas
 owner = SER
 controller = SER
-culture = bihari
+culture = bosnian
 religion = hinduism
 capital = "Rohtasgarh"
 trade_goods = salt

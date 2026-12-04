@@ -1,7 +1,7 @@
 #4394 - Salin
 owner = BLA
 controller = BLA
-culture = burmese
+culture = arapaho
 religion = buddhism
 capital = "Salin"
 trade_goods = grain

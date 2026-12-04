@@ -1,7 +1,7 @@
 #376 - Connaught
 owner = VIJ
 controller = VIJ
-culture = irish
+culture = tamil
 religion = catholic
 base_tax = 2
 base_production = 2

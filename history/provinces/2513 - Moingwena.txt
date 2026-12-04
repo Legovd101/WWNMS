@@ -1,5 +1,5 @@
 # No previous file for Moingwena
-culture = illini
+culture = moroccan
 religion = totemism
 capital = "Moingwena"
 trade_goods = unknown

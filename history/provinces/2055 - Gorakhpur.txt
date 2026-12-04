@@ -1,7 +1,7 @@
 #2055 - Gorakhpur
 owner = SER
 controller = SER
-culture = bihari
+culture = bulgarian
 religion = hinduism
 capital = "Gorakhpur"
 trade_goods = grain

@@ -1,7 +1,7 @@
 #969 - Pocumtuk
 owner = BEN
 controller = BEN
-culture = mahican
+culture = mossi
 religion = totemism
 capital = "Pocumtuk"
 trade_goods = naval_supplies

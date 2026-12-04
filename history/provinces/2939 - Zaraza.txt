@@ -1,5 +1,5 @@
 # - Zaraza
-culture = carib
+culture = uralic
 discovered_by = south_american
 religion = animism
 capital = "Zaraza"

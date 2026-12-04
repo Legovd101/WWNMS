@@ -2,7 +2,7 @@
 owner = DAI
 controller = DAI
 is_city = yes
-culture = dakota
+culture = vietnamese
 religion = totemism
 capital = "Mdewakanton"
 trade_goods = fur

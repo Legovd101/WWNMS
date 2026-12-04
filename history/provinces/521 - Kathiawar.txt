@@ -1,7 +1,7 @@
 #521 - Kathiawar
 owner = NTZ
 controller = NTZ
-culture = saurashtri
+culture = catawba
 religion = hinduism
 capital = "Rajkot"
 trade_goods = dyes

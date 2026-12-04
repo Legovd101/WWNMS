@@ -2,7 +2,7 @@
 owner = NAH
 controller = NAH
 capital = "Beloyarskiy"
-culture = ostyaki
+culture = mescalero
 religion = tengri_pagan_reformed
 trade_goods = fur
 base_tax = 3

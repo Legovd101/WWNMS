@@ -1,5 +1,5 @@
 # No previous file for Tachi
-culture = yokuts
+culture = romagnan
 religion = totemism
 capital = "Tachi"
 trade_goods = unknown

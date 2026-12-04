@@ -2,7 +2,7 @@
 owner = MOR
 controller = MOR
 is_city = yes
-culture = illini
+culture = tunisian
 religion = totemism
 capital = "Cahokia"
 trade_goods = grain

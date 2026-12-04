@@ -1,7 +1,7 @@
 # 2118 - Urzhar
 owner = MIK
 controller = MIK
-culture = oirats
+culture = mikmaq
 religion = sunni
 capital = "Urzhar"
 trade_goods = salt

@@ -1,5 +1,5 @@
 # No previous file for Seri
-culture = piman
+culture = lombard
 religion = totemism
 capital = "Seri"
 trade_goods = unknown

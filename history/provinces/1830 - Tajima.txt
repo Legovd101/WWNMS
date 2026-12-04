@@ -1,7 +1,7 @@
 #1830 - Tajima
 owner = AZT
 controller = AZT
-culture = japanese
+culture = matlatzinca
 religion = shinto
 capital = "Tottori"
 trade_goods = grain

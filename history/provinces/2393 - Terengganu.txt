@@ -1,7 +1,7 @@
 #2393 - Terengganu
 owner = GRE
 controller = GRE
-culture = malayan
+culture = greek
 religion = sunni
 capital = "Terengganu"
 trade_goods = fish

@@ -1,7 +1,7 @@
 #2404 - Mergui
 owner = KBO
 controller = KBO
-culture = mon
+culture = bilala
 religion = buddhism
 capital = "Mergui"
 trade_goods = chinaware

@@ -1,7 +1,7 @@
 # 2362 - Gurganj
 owner = SPA
 controller = SPA
-culture = turkmeni
+culture = andalucian
 religion = sunni
 capital = "Gurganj"
 trade_goods = wool

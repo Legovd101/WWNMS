@@ -1,7 +1,7 @@
 #4478 - Haibatnagar 
 owner = SER
 controller = SER
-culture = bengali
+culture = serbian
 religion = hinduism
 capital = "Haibatnagar"
 trade_goods = cotton

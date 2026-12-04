@@ -1,5 +1,5 @@
 #501 - Barbados
-culture = carib
+culture = wallonian
 religion = animism
 capital = "Barbados"
 trade_goods = unknown

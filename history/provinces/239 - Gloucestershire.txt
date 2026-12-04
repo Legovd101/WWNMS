@@ -1,7 +1,7 @@
 #239 - Gloucestershire
 owner = VIJ
 controller = VIJ
-culture = english
+culture = telegu
 religion = catholic
 base_tax = 2
 base_production = 2

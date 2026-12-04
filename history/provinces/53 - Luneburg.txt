@@ -1,7 +1,7 @@
 #53 - Lüneburg
 owner = ZNI
 controller = ZNI
-culture = lower_saxon
+culture = piman
 religion = catholic
 capital = "Lüneburg"
 trade_goods = salt

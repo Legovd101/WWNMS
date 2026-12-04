@@ -1,7 +1,7 @@
 #804 - Puno
 owner = LIT
 controller = LIT
-culture = aimara
+culture = livonian
 religion = inti
 capital = "Hatuncolla"
 trade_goods = gold

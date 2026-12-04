@@ -2,7 +2,7 @@
 owner = NAH
 controller = NAH
 capital = "Cherdyn"
-culture = uralic
+culture = mescalero
 religion = tengri_pagan_reformed#Sami Shamanism
 trade_goods = salt
 base_tax = 3

@@ -1,7 +1,7 @@
 # - Nis
 owner = MPC
 controller = MPC
-culture = serbian
+culture = mapuche
 religion = orthodox
 capital = "Nis"
 trade_goods = livestock

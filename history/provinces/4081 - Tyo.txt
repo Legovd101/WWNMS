@@ -1,6 +1,6 @@
 owner = BPR
 controller = BPR
-culture = kongolese
+culture = chin
 religion = shamanism#Fetishism
 capital = "Okango"
 trade_goods = spices

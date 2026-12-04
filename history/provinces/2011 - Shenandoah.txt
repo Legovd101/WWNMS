@@ -1,5 +1,5 @@
 #2011 - Shenandoah
-culture = powhatan
+culture = dagomba
 religion = totemism
 capital = "Manahoac"
 trade_goods = unknown

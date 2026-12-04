@@ -1,5 +1,5 @@
 #1009 - Atikaki
-culture = bungi
+culture = rajput
 religion = totemism
 capital = "Manitoba"
 trade_goods = unknown

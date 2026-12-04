@@ -1,7 +1,7 @@
 #1017 - Suo
 owner = ZIM
 controller = ZIM
-culture = japanese
+culture = bemba
 religion = shinto
 capital = "Yamaguchi"
 trade_goods = silk

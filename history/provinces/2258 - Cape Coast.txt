@@ -1,5 +1,5 @@
 #Represents forts in western Ghana, from Axim to Elmina, mostly Elmina
-culture = aka
+culture = anishinabe
 religion = shamanism#Fetishism
 capital = "Axim"
 trade_goods = unknown

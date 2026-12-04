@@ -1,5 +1,5 @@
 # No previous file for Scahentowanen
-culture = susquehannock
+culture = fon
 religion = totemism
 capital = "Scahentowanen"
 trade_goods = unknown

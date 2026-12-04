@@ -1,7 +1,7 @@
 # 2182 - Liangzhou
 owner = ARB
 controller = ARB
-culture = xibei
+culture = hejazi_culture
 religion = confucianism
 capital = "Liangzhou"
 trade_goods = livestock

@@ -1,7 +1,7 @@
 #1016 - Ha Tinh
 owner = MAL
 controller = MAL
-culture = vietnamese
+culture = mali
 religion = mahayana
 capital = "Ha Tinh"
 trade_goods = fish

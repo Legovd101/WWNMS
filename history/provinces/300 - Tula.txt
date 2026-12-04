@@ -1,7 +1,7 @@
 #300 - Tula
 owner = GBR
 controller = GBR
-culture = ryazanian
+culture = welsh
 religion = orthodox
 base_tax = 3
 base_production = 3

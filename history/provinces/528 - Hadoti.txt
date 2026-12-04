@@ -1,7 +1,7 @@
 #528 - Hadoti
 owner = NTZ
 controller = NTZ
-culture = rajput
+culture = yoron
 religion = hinduism
 capital = "Kota"
 trade_goods = cotton

@@ -1,7 +1,7 @@
 #4936 - Kauai
 owner = CRI
 controller = CRI
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Tapaa"
 is_city = yes

@@ -1,7 +1,7 @@
 # - Meknes
 owner = KON
 controller = KON
-culture = moroccan
+culture = jukun
 religion = sunni
 capital = "Meknes"
 trade_goods = cloth

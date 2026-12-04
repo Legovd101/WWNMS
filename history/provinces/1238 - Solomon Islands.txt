@@ -1,5 +1,5 @@
 #1238 - Solomon Islands
-culture = melanesian
+culture = siberian
 religion = animism
 capital = "Solomon"
 trade_goods = unknown

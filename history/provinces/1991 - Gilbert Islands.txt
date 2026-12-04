@@ -1,5 +1,5 @@
 #1991 - Gilbert Islands
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Tarawa"
 trade_goods = unknown

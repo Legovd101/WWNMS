@@ -1,5 +1,5 @@
 #4036 - Wayao
-culture = makua
+culture = danish
 religion = shamanism#Fetishism
 trade_goods = unknown
 base_tax = 1

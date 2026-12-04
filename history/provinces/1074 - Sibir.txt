@@ -1,7 +1,7 @@
 #1074 - Sibir
 owner = NAH
 controller = NAH
-culture = ostyaki
+culture = lipan
 religion = sunni
 capital = "Qashliq"
 trade_goods = fur

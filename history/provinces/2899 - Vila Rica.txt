@@ -1,5 +1,5 @@
 # - Vila Rica
-culture = ge
+culture = japanese
 discovered_by = south_american
 religion = animism
 capital = "Vila Rica"

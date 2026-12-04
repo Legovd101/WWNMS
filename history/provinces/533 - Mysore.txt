@@ -1,7 +1,7 @@
 #533 - Mysore
 owner = CAD
 controller = CAD
-culture = kannada
+culture = wichita
 religion = hinduism
 capital = "Ummatur"
 trade_goods = iron

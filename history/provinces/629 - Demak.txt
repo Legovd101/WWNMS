@@ -1,7 +1,7 @@
 #629 - Demak
 owner = GRE
 controller = GRE
-culture = javanese
+culture = cappadocian_greek
 religion = hinduism
 capital = "Demak"
 trade_goods = cotton

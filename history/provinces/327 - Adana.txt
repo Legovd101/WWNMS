@@ -1,7 +1,7 @@
 #327 - Adana
 owner = ZAN
 controller = ZAN
-culture = turkish
+culture = swahili
 religion = sunni
 capital = "Adana"
 trade_goods = cotton

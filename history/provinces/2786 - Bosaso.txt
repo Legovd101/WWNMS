@@ -1,7 +1,7 @@
 #2786 - Bosaso
 owner = GER
 controller = GER
-culture = somali
+culture = saxon
 religion = sunni
 capital = "Bosaso"
 trade_goods = incense

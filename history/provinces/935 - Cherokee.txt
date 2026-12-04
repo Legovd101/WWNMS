@@ -1,7 +1,7 @@
 #935 - Cherokee
 owner = GMI
 controller = GMI
-culture = yuchi
+culture = yura
 religion = totemism
 capital = "Cherokee"
 trade_goods = naval_supplies

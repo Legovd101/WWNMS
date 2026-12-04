@@ -1,7 +1,7 @@
 #Paderborn
 owner = ZNI
 controller = ZNI
-culture = hannoverian
+culture = kiowa
 religion = catholic
 trade_goods = wool
 capital = "Paderborn"

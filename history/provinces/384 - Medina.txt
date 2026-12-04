@@ -1,7 +1,7 @@
 #384 - Medina
 owner = ZAP
 controller = ZAP
-culture = hejazi_culture
+culture = zapotek
 religion = sunni
 capital = "Medina"
 trade_goods = cloth

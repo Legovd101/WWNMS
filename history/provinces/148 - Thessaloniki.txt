@@ -1,7 +1,7 @@
 #148 - Macedonia
 owner = MPC
 controller = MPC
-culture = greek
+culture = mapuche
 religion = orthodox
 capital = "Thessaloniki"
 trade_goods = cloth

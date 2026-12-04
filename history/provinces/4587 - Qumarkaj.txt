@@ -1,7 +1,7 @@
 # No previous file for Qumarkaj
 owner = HUN
 controller = HUN
-culture = highland_mayan
+culture = transylvanian
 religion = mesoamerican_religion
 capital = "Qumarkaj"
 trade_goods = cocoa

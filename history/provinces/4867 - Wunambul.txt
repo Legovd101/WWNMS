@@ -1,5 +1,5 @@
 #4847 - Wunambul
-culture = gunwinyguan
+culture = mishary
 religion = dreamtime
 capital = "Wunambul"
 trade_goods = unknown

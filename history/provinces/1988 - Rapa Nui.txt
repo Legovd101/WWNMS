@@ -1,5 +1,5 @@
 #1988 - Rapanui
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Hanga Roa"
 trade_goods = unknown

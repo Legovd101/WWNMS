@@ -1,7 +1,7 @@
 #2320 - Ras Gharib
 owner = MNQ
 controller = MNQ
-culture = al_misr_arabic
+culture = inuit
 religion = sunni
 capital = "Ras Gharib"
 trade_goods = fish

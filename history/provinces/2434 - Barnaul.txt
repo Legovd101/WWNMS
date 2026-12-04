@@ -1,5 +1,5 @@
 #2434 - Barnaul
-culture = kirgiz
+culture = mikmaq
 religion = tengri_pagan_reformed
 capital = "Barnaul"
 trade_goods = unknown

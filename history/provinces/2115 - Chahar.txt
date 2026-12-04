@@ -1,7 +1,7 @@
 # 2115 - Chahar
 owner = ARB
 controller = ARB
-culture = mongol
+culture = gulf_arabic
 religion = vajrayana
 capital = "Chahar"
 trade_goods = livestock

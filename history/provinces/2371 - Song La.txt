@@ -1,7 +1,7 @@
 #2371 - Song La
 owner = KHA
 controller = KHA
-culture = lao
+culture = khazak
 religion = animism
 capital = "Song La"
 trade_goods = tea

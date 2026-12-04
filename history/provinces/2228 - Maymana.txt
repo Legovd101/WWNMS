@@ -1,7 +1,7 @@
 #2228 - Maymana
 owner = SPA
 controller = SPA
-culture = afghani
+culture = galician
 religion = sunni
 capital = "Maymana"
 trade_goods = cotton

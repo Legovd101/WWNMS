@@ -1,7 +1,7 @@
 #4938 - Vanua Levu
 owner = CRI
 controller = CRI
-culture = melanesian
+culture = siberian
 religion = animism
 capital = "Labasa"
 is_city = yes

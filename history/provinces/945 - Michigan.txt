@@ -1,7 +1,7 @@
 #945 - Michigan
 owner = DAI
 controller = DAI
-culture = anishinabe
+culture = vietnamese
 religion = totemism
 capital = "Michigan"
 trade_goods = fur

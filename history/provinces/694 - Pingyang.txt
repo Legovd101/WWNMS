@@ -1,7 +1,7 @@
 #694 - Luzhou
 owner = ARB
 controller = ARB
-culture = jin
+culture = al_suryah_arabic
 religion = confucianism
 capital = "Pingyang"
 trade_goods = iron

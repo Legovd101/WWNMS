@@ -1,7 +1,7 @@
 #2035 - Khoy
 owner = MIS
 controller = MIS
-culture = azerbaijani
+culture = cara
 religion = sunni
 capital = "Khoy"
 trade_goods = wool

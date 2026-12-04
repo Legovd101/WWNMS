@@ -1,7 +1,7 @@
 #2067 - Gorwar
 owner = NTZ
 controller = NTZ
-culture = rajput
+culture = choctaw
 religion = hinduism
 capital = "Jalor"
 trade_goods = cotton

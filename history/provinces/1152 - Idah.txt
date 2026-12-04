@@ -2,7 +2,7 @@
 owner = SEN
 controller = SEN
 is_city = yes
-culture = nupe
+culture = iroquois
 religion = shamanism#Fetishism
 capital = "Idah"
 base_tax = 1

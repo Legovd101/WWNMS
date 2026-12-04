@@ -1,7 +1,7 @@
 #1121 - Bure
 owner = POL
 controller = POL
-culture = mali
+culture = polish
 is_city = yes
 base_manpower = 2
 religion = shamanism#Fetishism

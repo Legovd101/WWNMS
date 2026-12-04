@@ -1,5 +1,5 @@
 #4863 - Nyaki
-culture = nyoongah
+culture = mishary
 religion = dreamtime
 capital = "Nyaki"
 trade_goods = unknown

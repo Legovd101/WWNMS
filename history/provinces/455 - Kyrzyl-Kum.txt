@@ -1,7 +1,7 @@
 #455 - Kyrzyl-Kum
 owner = SPA
 controller = SPA
-culture = khazak
+culture = andalucian
 religion = sunni
 capital = "Kyzyl Kum"
 trade_goods = livestock

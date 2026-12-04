@@ -1,7 +1,7 @@
 #1857 - Lauenburg
 owner = ZNI
 controller = ZNI
-culture = lower_saxon
+culture = piman
 religion = catholic
 capital = "Lauenburg"
 trade_goods = salt

@@ -1,7 +1,7 @@
 #1034 - Kamchatka
 owner = PER
 controller = PER
-culture = kamchatkan
+culture = persian
 religion = tengri_pagan_reformed
 capital = "Kamchatka"
 trade_goods = fish

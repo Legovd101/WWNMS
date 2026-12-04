@@ -2,7 +2,7 @@
 owner = CCM
 controller = CCM
 capital = "Kem"
-culture = karelian
+culture = guamares
 religion = orthodox
 add_core = KRL
 is_city = yes

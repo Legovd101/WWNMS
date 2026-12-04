@@ -1,7 +1,7 @@
 #586 - Pegu
 owner = BLA
 controller = BLA
-culture = mon
+culture = blackfoot
 religion = buddhism
 capital = "Pegu"
 trade_goods = spices

@@ -1,7 +1,7 @@
 #2395 - Hkamti Long
 owner = KHA
 controller = KHA
-culture = kachin
+culture = chahar
 religion = animism
 capital = "Hkamti Long"
 trade_goods = grain

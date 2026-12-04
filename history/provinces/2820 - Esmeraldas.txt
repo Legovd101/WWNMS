@@ -1,7 +1,7 @@
 # - Esmeraldas
 owner = PRM
 controller = PRM
-culture = cara
+culture = ostyaki
 religion = inti
 capital = "Esmeraldas"
 is_city = yes

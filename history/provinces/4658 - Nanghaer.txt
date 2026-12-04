@@ -1,7 +1,7 @@
 #Nangha'er
 owner = PER
 controller = PER
-culture = nivkh
+culture = kurdish
 religion = tengri_pagan_reformed
 capital = "Nangha'er"
 trade_goods = fish

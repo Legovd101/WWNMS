@@ -1,7 +1,7 @@
 #161 - Tîrgoviste
 owner = MSA
 controller = MSA
-culture = romanian
+culture = bornean
 religion = orthodox
 capital = "Tîrgoviste"
 trade_goods = livestock

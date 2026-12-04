@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = SPA
 controller = SPA
-culture = kirgiz
+culture = leonese
 religion = sunni
 capital = "Uzkend"
 trade_goods = wool

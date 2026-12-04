@@ -1,7 +1,7 @@
 #877 - Pima
 owner = ITA
 controller = ITA
-culture = piman
+culture = tuscan
 religion = totemism
 capital = "Pima"
 trade_goods = salt

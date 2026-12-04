@@ -1,5 +1,5 @@
 #487 - Jamaica
-culture = arawak
+culture = occitain
 religion = animism
 capital = "Jamaica"
 trade_goods = unknown

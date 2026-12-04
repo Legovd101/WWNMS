@@ -1,7 +1,7 @@
 #2341 - Sharqiyah
 owner = ZAP
 controller = ZAP
-culture = omani_culture
+culture = mixtec
 religion = ibadi
 capital = "Masirah"
 trade_goods = copper

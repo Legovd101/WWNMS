@@ -1,5 +1,5 @@
 #1068 - Pegaya Orda
-culture = ostyaki
+culture = lipan
 religion = tengri_pagan_reformed
 capital = "Ket"
 trade_goods = unknown

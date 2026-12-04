@@ -1,5 +1,5 @@
 # No previous file for Marien
-culture = arawak
+culture = occitain
 religion = animism
 capital = "Marien"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #539 - Pulicat
 owner = CAD
 controller = CAD
-culture = tamil
+culture = caddo
 religion = hinduism
 capital = "Pulicat"
 trade_goods = cloth

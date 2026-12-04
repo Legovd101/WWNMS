@@ -1,6 +1,6 @@
 owner = KBO
 controller = KBO
-culture = central_thai
+culture = bilala
 religion = buddhism
 capital = "Kanchanaburi"
 trade_goods = ivory

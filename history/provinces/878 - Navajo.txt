@@ -1,7 +1,7 @@
 #878 - Navajo
 owner = ITA
 controller = ITA
-culture = navajo
+culture = tuscan
 religion = totemism
 capital = "Navajo"
 trade_goods = salt

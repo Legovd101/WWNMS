@@ -1,7 +1,7 @@
 #4213 - Luzhou
 owner = HAW
 controller = HAW
-culture = sichuanese
+culture = maori
 religion = confucianism
 capital = "Luzhou"
 trade_goods = grain

@@ -1,7 +1,7 @@
 # 2138 - Wuding
 owner = ARB
 controller = ARB
-culture = shandong_culture
+culture = al_misr_arabic
 religion = confucianism
 capital = "Wuding"
 trade_goods = grain

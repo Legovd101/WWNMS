@@ -1,7 +1,7 @@
 # 4747 - Dramburg
 owner = ZNI
 controller = ZNI
-culture = pommeranian
+culture = shoshone
 religion = catholic
 hre = yes
 base_tax = 2

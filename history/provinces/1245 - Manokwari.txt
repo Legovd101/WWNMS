@@ -1,5 +1,5 @@
 #1245 - Manokwari
-culture = papuan
+culture = nogaybak
 religion = animism
 capital = "Manokwari"
 trade_goods = unknown

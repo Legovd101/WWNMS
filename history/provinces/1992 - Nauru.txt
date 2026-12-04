@@ -1,5 +1,5 @@
 #1992 - Nauru
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Yaren"
 trade_goods = unknown

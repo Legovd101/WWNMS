@@ -1,7 +1,7 @@
 # 2135 - Garze
 owner = HAW
 controller = HAW
-culture = tibetan
+culture = maori
 religion = vajrayana
 capital = "Garze"
 trade_goods = grain

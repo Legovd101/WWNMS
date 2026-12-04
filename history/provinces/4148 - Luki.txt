@@ -1,7 +1,7 @@
 #4148 - Luki
 owner = SOM
 controller = SOM
-culture = novgorodian
+culture = tigray
 religion = orthodox
 base_tax = 2
 base_production = 1

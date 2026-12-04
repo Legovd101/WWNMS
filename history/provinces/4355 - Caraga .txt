@@ -1,5 +1,5 @@
 #4355 - Caraga
-culture = filipino
+culture = songhai
 religion = animism
 capital = "Caraga"
 trade_goods = unknown

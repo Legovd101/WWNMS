@@ -1,7 +1,7 @@
 # - Kairwan
 owner = CHU
 controller = CHU
-culture = tunisian
+culture = ainu
 religion = sunni
 capital = "Kairwan"
 trade_goods = grain

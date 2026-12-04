@@ -1,5 +1,5 @@
 # No previous file for Waccamaw
-culture = catawba
+culture = palawa
 religion = totemism
 capital = "Waccamaw"
 trade_goods = unknown

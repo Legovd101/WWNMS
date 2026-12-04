@@ -1,7 +1,7 @@
 #465 - Nogay
 owner = MIK
 controller = MIK
-culture = nogaybak
+culture = mikmaq
 religion = sunni
 capital = "Saraychik"
 trade_goods = salt

@@ -1,5 +1,5 @@
 #4851 - Gureng
-culture = aboriginal
+culture = kazani
 religion = dreamtime
 capital = "Gureng"
 base_manpower = 1

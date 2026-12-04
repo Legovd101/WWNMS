@@ -1,7 +1,7 @@
 #101 - Liguria
 owner = MAK
 controller = MAK
-culture = ligurian
+culture = acholi
 religion = catholic
 hre = yes
 base_tax = 10

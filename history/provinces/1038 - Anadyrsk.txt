@@ -1,7 +1,7 @@
 #1038 - Karalveyem
 owner = PER
 controller = PER
-culture = yukagyr
+culture = persian
 religion = tengri_pagan_reformed
 capital = "Karalveyem"
 trade_goods = fur

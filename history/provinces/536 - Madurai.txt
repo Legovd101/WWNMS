@@ -1,7 +1,7 @@
 #536 - Madurai
 owner = GRE
 controller = GRE
-culture = tamil
+culture = griko
 religion = hinduism
 capital = "Madurai"
 trade_goods = silk

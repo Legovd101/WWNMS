@@ -1,5 +1,5 @@
 # No previous file for Wampanoag
-culture = massachusset
+culture = yorumba
 religion = totemism
 capital = "Wampanoag"
 trade_goods = unknown

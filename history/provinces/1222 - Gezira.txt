@@ -1,7 +1,7 @@
 #1222 - Gezira
 owner = GER
 controller = GER
-culture = nubian
+culture = flemish
 religion = coptic
 capital = "Wad Madani"
 base_manpower = 2

@@ -1,5 +1,5 @@
 #991 - Nipissing
-culture = algonquin
+culture = malvi
 religion = totemism
 capital = "Nipissing"
 trade_goods = unknown

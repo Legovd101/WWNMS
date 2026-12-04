@@ -1,7 +1,7 @@
 #4443 - Karanja
 owner = CYA
 controller = CYA
-culture = marathi
+culture = chachapoyan
 religion = hinduism
 capital = "Karanja"
 trade_goods = cotton

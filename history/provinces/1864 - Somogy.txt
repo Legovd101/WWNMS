@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = MSA
 controller = MSA
-culture = hungarian
+culture = javanese
 religion = catholic
 capital = "Kaposvár"
 trade_goods = livestock

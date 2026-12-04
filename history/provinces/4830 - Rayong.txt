@@ -1,6 +1,6 @@
 owner = KBO
 controller = KBO
-culture = central_thai
+culture = fulani
 religion = buddhism
 capital = "Rayong"
 trade_goods = grain

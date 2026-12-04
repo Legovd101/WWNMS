@@ -1,7 +1,7 @@
 #630 - Kalapa
 owner = GRE
 controller = GRE
-culture = sundanese
+culture = cappadocian_greek
 religion = hinduism
 capital = "Kalapa"
 trade_goods = spices

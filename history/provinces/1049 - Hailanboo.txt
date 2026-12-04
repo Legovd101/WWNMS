@@ -1,7 +1,7 @@
 #1049 - Hailanboo
 owner = PER
 controller = PER
-culture = evenk
+culture = mazandarani
 religion = tengri_pagan_reformed
 capital = "Haiilanboo"
 trade_goods = fur

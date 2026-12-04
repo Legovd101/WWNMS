@@ -1,7 +1,7 @@
 #850 - Tlaxcala
 owner = DLH
 controller = DLH
-culture = aztek
+culture = kanauji
 religion = nahuatl
 capital = "Tlaxcala"
 trade_goods = sugar

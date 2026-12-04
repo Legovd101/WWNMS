@@ -1,7 +1,7 @@
 #2035 - Urmia
 owner = MIS
 controller = MIS
-culture = kurdish
+culture = cara
 religion = sunni
 capital = "Urmiyeh"
 trade_goods = wine

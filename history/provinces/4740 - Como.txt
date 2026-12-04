@@ -1,7 +1,7 @@
 #4740 - Como
 owner = MAK
 controller = MAK
-culture = lombard
+culture = beja
 religion = catholic
 hre = yes
 base_tax = 4

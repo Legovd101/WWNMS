@@ -1,7 +1,7 @@
 #4335 - Kashan
 owner = SPA
 controller = SPA
-culture = persian
+culture = aragonese
 religion = shiite
 capital = "Kashan"
 trade_goods = silk

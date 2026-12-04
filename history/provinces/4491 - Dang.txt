@@ -1,7 +1,7 @@
 #4491 - Dang
 owner = CUA
 controller = CUA
-culture = nepali
+culture = ge
 religion = hinduism
 capital = "Dang"
 trade_goods = wool

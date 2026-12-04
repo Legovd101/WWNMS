@@ -1,7 +1,7 @@
 #1066 - Altai
 owner = ARB
 controller = ARB
-culture = buryat
+culture = bedouin_arabic
 religion = tengri_pagan_reformed
 capital = "Altai Uriankhai"
 trade_goods = fur

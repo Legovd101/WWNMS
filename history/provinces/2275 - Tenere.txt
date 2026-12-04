@@ -2,7 +2,7 @@
 owner = TPA
 controller = TPA
 is_city = yes
-culture = tuareg
+culture = tupinamba
 religion = sunni
 capital = "Aghram"
 trade_goods = livestock

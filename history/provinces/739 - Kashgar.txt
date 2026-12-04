@@ -1,7 +1,7 @@
 #739 - Kashgar
 owner = HAW
 controller = HAW
-culture = uyghur
+culture = polynesian
 religion = sunni
 capital = "Kashgar"
 trade_goods = wool

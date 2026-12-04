@@ -1,5 +1,5 @@
 # No previous file for Mosopelea
-culture = osage
+culture = mon
 religion = totemism
 capital = "Mosopelea"
 trade_goods = unknown

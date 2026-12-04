@@ -1,7 +1,7 @@
 #131 - Zagorje
 owner = MSA
 controller = MSA
-culture = croatian
+culture = acehnese
 religion = catholic
 capital = "Zagreb"
 trade_goods = cloth

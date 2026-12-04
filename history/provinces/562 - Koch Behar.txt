@@ -1,7 +1,7 @@
 #562 - Koch Behar
 owner = SER
 controller = SER
-culture = kochi
+culture = serbian
 religion = hinduism
 capital = "Kamatapur"
 trade_goods = grain

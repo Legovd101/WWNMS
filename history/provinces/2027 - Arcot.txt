@@ -1,7 +1,7 @@
 #2027 - Arcot
 owner = CAD
 controller = CAD
-culture = tamil
+culture = caddo
 religion = hinduism
 capital = "Arcot"
 trade_goods = iron

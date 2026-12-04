@@ -1,7 +1,7 @@
 #4270 - Azraq
 owner = MNQ
 controller = MNQ
-culture = bedouin_arabic
+culture = aleutian
 religion = sunni
 capital = "Al Azraq"
 trade_goods = livestock

@@ -1,6 +1,6 @@
 owner = KBO
 controller = KBO
-culture = lao
+culture = kanuri
 religion = animism
 capital = "Xekong"
 trade_goods = ivory

@@ -1,7 +1,7 @@
 # No previous file for Sotuta
 owner = FRA
 controller = FRA
-culture = yucatec
+culture = normand
 religion = mesoamerican_religion
 capital = "Chikinchel"
 trade_goods = cocoa

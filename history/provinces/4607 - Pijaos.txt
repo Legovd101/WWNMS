@@ -1,5 +1,5 @@
 # No previous file for Pijaos
-culture = guajiro
+culture = korean
 discovered_by = south_american
 discovered_by = andean
 religion = animism

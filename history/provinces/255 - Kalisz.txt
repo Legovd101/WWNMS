@@ -1,7 +1,7 @@
 #255 - Kalisz
 owner = MSA
 controller = MSA
-culture = polish
+culture = sundanese
 religion = catholic
 capital = "Kalisz"
 trade_goods = cloth

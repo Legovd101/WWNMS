@@ -1,7 +1,7 @@
 # 2176 - Shangqiu
 owner = ARB
 controller = ARB
-culture = zhongyuan
+culture = aramaic
 religion = confucianism
 capital = "Shangqiu"
 trade_goods = cloth

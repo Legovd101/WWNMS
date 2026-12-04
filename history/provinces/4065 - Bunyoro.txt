@@ -1,7 +1,7 @@
 #Bunyoro
 owner = MAY
 controller = MAY
-culture = ganda
+culture = chontales
 religion = shamanism#Fetishism
 capital = "Mugenyi"
 trade_goods = salt

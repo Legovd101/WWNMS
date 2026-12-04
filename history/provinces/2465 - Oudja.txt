@@ -1,7 +1,7 @@
 # - Oujda
 owner = KON
 controller = KON
-culture = berber
+culture = jukun
 religion = sunni
 capital = "Oujda"
 trade_goods = wool

@@ -1,7 +1,7 @@
 #736 - Sangju
 owner = ZIM
 controller = ZIM
-culture = korean
+culture = bemba
 religion = confucianism
 capital = "Sangju"
 trade_goods = cotton

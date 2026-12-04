@@ -1,7 +1,7 @@
 #4489 - Hajipur
 owner = SER
 controller = SER
-culture = bihari
+culture = bulgarian
 religion = hinduism
 capital = "Hajipur"
 trade_goods = glass

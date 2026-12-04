@@ -2,7 +2,7 @@
 owner = SEN
 controller = SEN
 is_city = yes
-culture = nupe
+culture = huron
 religion = shamanism#Fetishism
 capital = "Lafia"
 native_size = 40

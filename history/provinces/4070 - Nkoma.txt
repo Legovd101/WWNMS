@@ -1,7 +1,7 @@
 #Nkoma
 owner = MAY
 controller = MAY
-culture = rwandan
+culture = wastek
 religion = shamanism#Fetishism
 capital = "Nkoma"
 trade_goods = iron

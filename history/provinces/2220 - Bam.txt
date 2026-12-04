@@ -1,7 +1,7 @@
 #2220 - Bam
 owner = SPA
 controller = SPA
-culture = baluchi
+culture = portugese
 religion = sunni
 capital = "Bam"
 trade_goods = cotton

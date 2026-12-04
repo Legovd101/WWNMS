@@ -1,7 +1,7 @@
 #4317 - Buhaira
 owner = MNQ
 controller = MNQ
-culture = al_misr_arabic
+culture = inuit
 religion = sunni
 capital = "Damanhur"
 trade_goods = salt#Wadi Natrun

@@ -1,5 +1,5 @@
 # No previous file for Tuintsundé
-culture = lipan
+culture = neapolitan
 religion = totemism
 capital = "Tuintsundé"
 trade_goods = unknown

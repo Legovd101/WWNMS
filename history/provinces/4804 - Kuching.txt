@@ -1,6 +1,6 @@
 owner = GRE
 controller = GRE
-culture = bornean
+culture = greek
 religion = sunni
 capital = "Kuching"
 trade_goods = fish

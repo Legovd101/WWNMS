@@ -1,5 +1,5 @@
 # No previous file for Canimar
-culture = arawak
+culture = burgundian
 religion = animism
 capital = "Canimar"
 trade_goods = unknown

@@ -1,5 +1,5 @@
 # No previous file for Itscheabine
-culture = nakota
+culture = russian
 religion = totemism
 capital = "Itscheabine"
 trade_goods = fur

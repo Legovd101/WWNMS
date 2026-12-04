@@ -1,5 +1,5 @@
 #866 - Guaycura
-culture = piman
+culture = dalmatian
 religion = animism
 capital = "Guaycura"
 trade_goods = unknown

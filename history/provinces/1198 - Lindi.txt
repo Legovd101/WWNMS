@@ -1,7 +1,7 @@
 #1198 - Lindi
 owner = SCA
 controller = SCA
-culture = swahili
+culture = danish
 religion = sunni
 capital = "Lindi"
 is_city = yes

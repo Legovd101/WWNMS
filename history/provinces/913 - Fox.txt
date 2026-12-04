@@ -1,7 +1,7 @@
 #913 - Fox
 owner = DAI
 controller = DAI
-culture = chiwere
+culture = khmer
 religion = totemism
 capital = "Fox"
 trade_goods = fur

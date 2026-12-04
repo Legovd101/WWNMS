@@ -1,5 +1,5 @@
 #793 - Iquique
-culture = diaguita
+culture = livonian
 discovered_by = south_american
 discovered_by = andean
 religion = animism

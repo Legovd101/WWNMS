@@ -1,7 +1,7 @@
 #313 - Soroka
 owner = CCM
 controller = CCM
-culture = novgorodian
+culture = guamares
 religion = orthodox
 base_tax = 1
 base_production = 2

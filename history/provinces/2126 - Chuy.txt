@@ -1,7 +1,7 @@
 # 2126 - Chuy
 owner = MIK
 controller = MIK
-culture = kirgiz
+culture = powhatan
 religion = sunni
 capital = "Chuy"
 trade_goods = wool

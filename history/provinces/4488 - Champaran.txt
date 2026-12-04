@@ -1,7 +1,7 @@
 #4488 - Champaran
 owner = SER
 controller = SER
-culture = bihari
+culture = bulgarian
 religion = hinduism
 capital = "Simraon"
 trade_goods = grain

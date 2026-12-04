@@ -1,5 +1,5 @@
 #2700 - Panay
-culture = filipino
+culture = dyola
 religion = animism
 capital = "Panay"
 trade_goods = grain

@@ -1,7 +1,7 @@
 #387 - Mocha
 owner = GER
 controller = GER
-culture = yemeni_culture
+culture = frisian
 religion = sunni
 capital = "Al Mukha"
 trade_goods = coffee

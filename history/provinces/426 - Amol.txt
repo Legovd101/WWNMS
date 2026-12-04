@@ -1,7 +1,7 @@
 #426 - Amol
 owner = SPA
 controller = SPA
-culture = mazandarani
+culture = catalan
 religion = shiite
 capital = "Amol"
 trade_goods = silk

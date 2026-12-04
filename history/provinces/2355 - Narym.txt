@@ -1,7 +1,7 @@
 # 2355 - Narym
 owner = MIK
 controller = MIK
-culture = khazak
+culture = mikmaq
 religion = sunni
 capital = "Narym"
 trade_goods = fish

@@ -1,7 +1,7 @@
 # 2128 - Ngari
 owner = HAW
 controller = HAW
-culture = tibetan
+culture = polynesian
 religion = vajrayana
 #capital = "Ngari"
 trade_goods = gold

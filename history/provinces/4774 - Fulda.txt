@@ -1,7 +1,7 @@
 #4774 - Fulda
 owner = MIN
 controller = MIN
-culture = hessian
+culture = chihan
 religion = catholic
 base_tax = 2
 base_production = 2

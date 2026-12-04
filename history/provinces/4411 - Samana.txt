@@ -1,7 +1,7 @@
 #4411 - Samana
 owner = IRE
 controller = IRE
-culture = panjabi
+culture = highland_scottish
 religion = hinduism
 capital = "Samana"
 trade_goods = cloth#Samianas

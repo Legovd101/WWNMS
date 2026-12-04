@@ -1,5 +1,5 @@
 #635 - West Timor
-culture = nusa_tenggara
+culture = diaguita
 religion = animism
 capital = "Lifau"
 trade_goods = unknown

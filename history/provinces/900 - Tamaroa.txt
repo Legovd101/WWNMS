@@ -1,5 +1,5 @@
 #900 - Tamaroa
-culture = illini
+culture = tunisian
 religion = totemism
 capital = "Tamaroa"
 trade_goods = unknown

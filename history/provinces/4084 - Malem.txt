@@ -1,6 +1,6 @@
 owner = BPR
 controller = BPR
-culture = mbangala
+culture = chin
 religion = shamanism#Fetishism
 capital = "Malem"
 trade_goods = slaves

@@ -2,7 +2,7 @@
 owner = GUJ
 controller = GUJ
 is_city = yes
-culture = huron
+culture = sindhi
 religion = totemism
 capital = "Attigneenongnahac"
 trade_goods = grain

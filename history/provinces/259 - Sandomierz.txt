@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 capital = "Sandomierz"
-culture = polish
+culture = sulawesi
 religion = catholic
 trade_goods = cloth
 base_tax = 4

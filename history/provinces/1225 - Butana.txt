@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 add_core = ABB
-culture = nubian
+culture = pommeranian
 religion = sunni
 capital = "Qarri"
 base_manpower = 1

@@ -2,7 +2,7 @@
 owner = NAH
 controller = NAH
 add_core = SIB
-culture = ostyaki
+culture = lipan
 religion = sunni
 capital = "Yugan"
 trade_goods = fur

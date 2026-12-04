@@ -1,7 +1,7 @@
 #4426 - Chitradurg
 owner = CAD
 controller = CAD
-culture = kannada
+culture = wichita
 religion = hinduism
 capital = "Chitradurg"
 trade_goods = cotton

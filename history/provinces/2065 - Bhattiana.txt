@@ -1,7 +1,7 @@
 #2065 - Bhattiana
 owner = IRE
 controller = IRE
-culture = rajput
+culture = highland_scottish
 religion = hinduism
 capital = "Hisar"
 trade_goods = livestock

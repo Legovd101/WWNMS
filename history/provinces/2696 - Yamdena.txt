@@ -1,5 +1,5 @@
 #2696 - Yamdena
-culture = moluccan
+culture = nogaybak
 religion = animism
 capital = "Yamdena"
 trade_goods = unknown

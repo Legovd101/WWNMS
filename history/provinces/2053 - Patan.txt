@@ -1,7 +1,7 @@
 #2053 - Patan
 owner = NTZ
 controller = NTZ
-culture = gujarati
+culture = chickasaw
 religion = hinduism
 capital = "Patan"
 trade_goods = cloth

@@ -1,7 +1,7 @@
 #698 - Guyuan
 owner = ARB
 controller = ARB
-culture = mongol
+culture = hejazi_culture
 religion = confucianism
 capital = "Ningxia"
 trade_goods = salt

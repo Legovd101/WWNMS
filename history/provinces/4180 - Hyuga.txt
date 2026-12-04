@@ -1,7 +1,7 @@
 #4180 - Hyuga
 owner = ZIM
 controller = ZIM
-culture = kyushuan
+culture = makua
 religion = shinto
 capital = "Obi"
 trade_goods = livestock

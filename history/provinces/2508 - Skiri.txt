@@ -1,5 +1,5 @@
 # No previous file for Skiri
-culture = pawnee
+culture = moroccan
 religion = totemism
 capital = "Skiri"
 trade_goods = unknown

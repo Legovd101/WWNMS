@@ -2,7 +2,7 @@
 owner = MOR
 controller = MOR
 is_city = yes
-culture = arapaho
+culture = algerian
 religion = totemism
 capital = "Mandan"
 trade_goods = unknown

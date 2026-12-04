@@ -1,7 +1,7 @@
 #Karagwe
 owner = MAY
 controller = MAY
-culture = ganda
+culture = chontales
 religion = shamanism#Fetishism
 capital = "Karagwe"
 trade_goods = iron

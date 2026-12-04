@@ -1,7 +1,7 @@
 # 71 - Ansbach
 owner = TIB
 controller = TIB
-culture = franconian
+culture = bai
 religion = catholic
 hre = yes
 trade_goods = salt

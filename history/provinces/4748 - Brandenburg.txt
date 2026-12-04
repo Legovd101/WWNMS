@@ -1,7 +1,7 @@
 # 4748 - Brandenburg
 owner = ZNI
 controller = ZNI
-culture = saxon
+culture = piman
 religion = catholic
 hre = yes
 base_tax = 4

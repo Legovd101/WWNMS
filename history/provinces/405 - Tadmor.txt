@@ -1,7 +1,7 @@
 #405 - Tadmor
 owner = MNQ
 controller = MNQ
-culture = bedouin_arabic
+culture = aleutian
 religion = sunni
 capital = "Tadmuriyah"
 trade_goods = livestock

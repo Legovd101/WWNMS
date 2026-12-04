@@ -1,5 +1,5 @@
 #1995 - Micronesia
-culture = polynesian
+culture = siberian
 religion = animism
 capital = "Palikir"
 trade_goods = unknown

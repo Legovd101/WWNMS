@@ -1,7 +1,7 @@
 #2212 - Zanjan
 owner = SPA
 controller = SPA
-culture = azerbaijani
+culture = catalan
 religion = sunni
 capital = "Zanjan"
 trade_goods = spices

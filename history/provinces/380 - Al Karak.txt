@@ -1,7 +1,7 @@
 #380 - Al Karak
 owner = MNQ
 controller = MNQ
-culture = bedouin_arabic
+culture = aleutian
 religion = sunni
 capital = "Al Karak"
 trade_goods = grain

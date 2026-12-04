@@ -1,5 +1,5 @@
 # No previous file for Kesyehotinne
-culture = chipewyan
+culture = novgorodian
 religion = totemism
 capital = "Kesyehotinne"
 trade_goods = unknown

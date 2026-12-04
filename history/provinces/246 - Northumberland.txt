@@ -5,7 +5,7 @@ latent_trade_goods = {
 }
 owner = VIJ
 controller = VIJ
-culture = english
+culture = malayalam
 religion = catholic
 base_tax = 3
 base_production = 3

@@ -1,5 +1,5 @@
 # No previous file for Chacujal
-culture = highland_mayan
+culture = romanian
 owner = HUN
 controller = HUN
 is_city = yes

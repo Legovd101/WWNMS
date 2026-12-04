@@ -1,7 +1,7 @@
 # 2144 - Ningguo
 owner = KHA
 controller = KHA
-culture = wu
+culture = uyghur
 religion = confucianism
 capital = "Ningguo"
 trade_goods = paper

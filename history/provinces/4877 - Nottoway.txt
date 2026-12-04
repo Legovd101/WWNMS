@@ -1,5 +1,5 @@
 # No previous file for Nottoway
-culture = iroquois
+culture = aka
 religion = totemism
 capital = "Nottoway"
 trade_goods = unknown

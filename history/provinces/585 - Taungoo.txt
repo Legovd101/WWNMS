@@ -1,7 +1,7 @@
 #585 - Toungoo
 owner = BLA
 controller = BLA
-culture = burmese
+culture = blackfoot
 religion = buddhism
 capital = "Toungoo"
 trade_goods = chinaware

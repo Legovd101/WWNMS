@@ -1,7 +1,7 @@
 #4024 - Maroantsetra
 owner = SCA
 controller = SCA
-culture = madagasque
+culture = finnish
 religion = shamanism#Fetishism
 capital = "Maroantsetra"
 trade_goods = slaves

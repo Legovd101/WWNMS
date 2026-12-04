@@ -1,7 +1,7 @@
 #Halacha
 owner = NAH
 controller = NAH
-culture = evenk
+culture = navajo
 religion = tengri_pagan_reformed
 capital = "Halacha"
 trade_goods = fur

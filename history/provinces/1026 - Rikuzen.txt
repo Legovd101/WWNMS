@@ -1,7 +1,7 @@
 #1026 - Mutsu
 owner = AZT
 controller = AZT
-culture = togoku
+culture = purepecha
 religion = shinto
 capital = "Aizu"
 trade_goods = grain

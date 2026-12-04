@@ -1,7 +1,7 @@
 #4689 - Om
 owner = MIK
 controller = MIK
-culture = siberian
+culture = maliseet
 religion = sunni
 capital = "Om"
 trade_goods = fur

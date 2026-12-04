@@ -1,7 +1,7 @@
 # - Matamba
 owner = BPR
 controller = BPR
-culture = mbundu
+culture = chin
 religion = shamanism#Fetishism
 capital = "Matamba"
 trade_goods = slaves

@@ -1,7 +1,7 @@
 #140 - Core of Bosnian kingdom, Soli+Usora+Most of Vrhbosna
 owner = MPC# Part of the Bosnian kingdom
 controller = MPC
-culture = bosnian
+culture = het
 religion = orthodox
 capital = "Doboj"#or Srebrenik
 trade_goods = salt

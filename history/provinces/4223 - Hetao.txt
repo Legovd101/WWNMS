@@ -1,7 +1,7 @@
 #4223 - Hetao
 owner = ARB
 controller = ARB
-culture = mongol
+culture = hejazi_culture
 religion = vajrayana
 capital = "Otog"
 trade_goods = livestock

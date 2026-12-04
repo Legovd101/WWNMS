@@ -1,7 +1,7 @@
 #1871 - Wallis
 owner = MIN
 controller = MIN
-culture = swiss
+culture = cantonese
 religion = catholic
 capital = "Sion"
 trade_goods = livestock

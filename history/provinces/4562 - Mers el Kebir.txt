@@ -1,7 +1,7 @@
 #337 - Oran
 owner = KON
 controller = KON
-culture = algerian
+culture = jukun
 religion = sunni
 capital = "Mers el Kebir"
 trade_goods = cloth

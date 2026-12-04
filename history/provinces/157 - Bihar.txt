@@ -1,7 +1,7 @@
 #157 - Bihar
 owner = MSA
 controller = MSA
-culture = transylvanian
+culture = moluccan
 religion = orthodox
 capital = "Oradea"
 trade_goods = naval_supplies

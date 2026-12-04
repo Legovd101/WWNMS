@@ -1,7 +1,7 @@
 #431 - Mogostan
 owner = MIS
 controller = MIS
-culture = gulf_arabic
+culture = muisca
 religion = sunni
 capital = "Gamrun"
 trade_goods = spices

@@ -1,7 +1,7 @@
 # 2153 - Tingzhou
 owner = KHA
 controller = KHA
-culture = hakka
+culture = turkmeni
 religion = confucianism
 capital = "Tingzhou"
 trade_goods = paper

@@ -1,7 +1,7 @@
 # - Madanda
 owner = AYU
 controller = AYU
-culture = shona
+culture = shan
 religion = shamanism
 capital = "Madanda"
 is_city = yes

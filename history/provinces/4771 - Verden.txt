@@ -1,7 +1,7 @@
 #4771 - Verden
 owner = ZNI
 controller = ZNI
-culture = lower_saxon
+culture = kiowa
 religion = catholic
 capital = "Verden"
 trade_goods = livestock

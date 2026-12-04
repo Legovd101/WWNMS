@@ -1,7 +1,7 @@
 #434 - Quhistan
 owner = SPA
 controller = SPA
-culture = baluchi
+culture = portugese
 religion = sunni
 capital = "Bampur"
 trade_goods = livestock

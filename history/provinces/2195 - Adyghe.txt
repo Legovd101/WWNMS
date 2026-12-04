@@ -1,7 +1,7 @@
 #2195 - Agyghe
 owner = ZAN
 controller = ZAN
-culture = circassian
+culture = bena
 religion = orthodox
 capital = "Sochi"
 trade_goods = livestock

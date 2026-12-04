@@ -1,5 +1,5 @@
 # - Puna de Atacama
-culture = diaguita
+culture = chiwere
 discovered_by = south_american
 discovered_by = andean
 religion = animism

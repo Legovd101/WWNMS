@@ -1,5 +1,5 @@
 #957 - Delaware
-culture = delaware
+culture = aka
 religion = totemism
 capital = "Delaware"
 trade_goods = unknown

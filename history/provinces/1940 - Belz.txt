@@ -2,7 +2,7 @@
 owner = CHD
 controller = CHD
 capital = "Belz"
-culture = ruthenian
+culture = garjati
 religion = orthodox
 trade_goods = livestock
 base_tax = 4

@@ -1,7 +1,7 @@
 #102 - Nice
 owner = MAK
 controller = MAK
-culture = ligurian
+culture = beja
 religion = catholic
 hre = yes
 base_tax = 4

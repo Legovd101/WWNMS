@@ -1,5 +1,5 @@
 #1088 - Wergaia
-culture = kulin
+culture = astrakhani
 religion = dreamtime
 capital = "Wergaia"
 trade_goods = unknown

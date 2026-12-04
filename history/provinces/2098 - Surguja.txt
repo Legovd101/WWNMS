@@ -1,7 +1,7 @@
 #2098 - Surguja
 owner = SER
 controller = SER
-culture = jharkhandi
+culture = bosnian
 religion = hinduism
 capital = "Surguja"
 trade_goods = cotton

@@ -1,7 +1,7 @@
 #672 - Chenzhou
 owner = KHA
 controller = KHA
-culture = xiang
+culture = kirgiz
 religion = confucianism
 capital = "Wulin"
 trade_goods = cotton

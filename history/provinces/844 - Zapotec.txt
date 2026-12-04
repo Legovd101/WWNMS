@@ -1,7 +1,7 @@
 #844 - Zapotec
 owner = HUN
 controller = HUN
-culture = zapotek
+culture = romanian
 religion = nahuatl
 capital = "Zaachila"
 trade_goods = sugar

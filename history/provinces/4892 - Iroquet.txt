@@ -1,5 +1,5 @@
 # No previous file for Iroquet
-culture = laurentian
+culture = sindhi
 religion = totemism
 capital = "Iroquet"
 trade_goods = unknown

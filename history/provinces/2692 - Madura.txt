@@ -1,7 +1,7 @@
 #2692 - Madura
 owner = GRE
 controller = GRE
-culture = javanese
+culture = cappadocian_greek
 religion = hinduism
 capital = "Madura"
 trade_goods = tropical_wood

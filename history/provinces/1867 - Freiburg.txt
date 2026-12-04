@@ -1,7 +1,7 @@
 #1867 - Freiburg
 owner = MIN
 controller = MIN
-culture = swiss
+culture = cantonese
 religion = catholic
 capital = "Lausanne"
 trade_goods = livestock

@@ -1,7 +1,7 @@
 #504 - Thatta
 owner = IRE
 controller = IRE
-culture = sindhi
+culture = irish
 religion = sunni
 capital = "Thatta"
 trade_goods = cloth

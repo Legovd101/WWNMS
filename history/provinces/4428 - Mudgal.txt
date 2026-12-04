@@ -1,7 +1,7 @@
 #4428 - Mudgal
 owner = RWA
 controller = RWA
-culture = kannada
+culture = ganda
 religion = hinduism
 capital = "Mudgal"
 trade_goods = cloth

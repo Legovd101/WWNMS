@@ -1,5 +1,5 @@
 # No previous file for Kichessipirini
-culture = algonquin
+culture = malvi
 religion = totemism
 capital = "Kichessipirini"
 trade_goods = unknown

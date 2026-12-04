@@ -1,6 +1,6 @@
 owner = BPR
 controller = BPR
-culture = lunda
+culture = karen
 religion = shamanism#Fetishism
 capital = "Lwena"
 trade_goods = ivory

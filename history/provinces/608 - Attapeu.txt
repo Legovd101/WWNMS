@@ -1,6 +1,6 @@
 owner = KBO
 controller = KBO
-culture = lao
+culture = tunjur
 religion = animism
 capital = "Attapeu"
 trade_goods = ivory

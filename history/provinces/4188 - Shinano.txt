@@ -1,7 +1,7 @@
 #2017 - Shinano
 owner = AZT
 controller = AZT
-culture = togoku
+culture = totonac
 religion = shinto
 capital = "Nagano"
 trade_goods = livestock

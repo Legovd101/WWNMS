@@ -1,5 +1,5 @@
 #999 - Nunavik
-culture = cree
+culture = rajput
 religion = totemism
 capital = "Nunavik"
 trade_goods = unknown

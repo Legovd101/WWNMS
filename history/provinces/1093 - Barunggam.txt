@@ -1,5 +1,5 @@
 #1093 - Barunggam
-culture = gamilaraay
+culture = kazani
 religion = dreamtime
 trade_goods = unknown
 capital = "Barunggam"

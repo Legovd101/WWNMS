@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 capital = "Leczyca"
-culture = polish
+culture = sundanese
 religion = catholic
 trade_goods = grain
 base_tax = 3

@@ -1,7 +1,7 @@
 #2099 - Kandy
 owner = GRE
 controller = GRE
-culture = sinhala
+culture = griko
 religion = buddhism
 capital = "Gampala"
 trade_goods = gems

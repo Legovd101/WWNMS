@@ -1,7 +1,7 @@
 #851 - Tarasco
 owner = DLH
 controller = DLH
-culture = tlapanec
+culture = avadhi
 religion = nahuatl
 capital = "Tarasco"
 trade_goods = fish

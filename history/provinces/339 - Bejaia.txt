@@ -1,7 +1,7 @@
 #339 - Bejaia
 owner = KON
 controller = KON
-culture = berber
+culture = sawabantu
 religion = sunni
 capital = "Bejaia"
 trade_goods = iron

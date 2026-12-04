@@ -1,7 +1,7 @@
 # - Huaraz
 owner = LIT
 controller = LIT
-culture = inca
+culture = latvian
 religion = inti
 capital = "Huaraz"
 trade_goods = grain

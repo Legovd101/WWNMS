@@ -2,7 +2,7 @@
 owner = NAH
 controller = NAH
 capital = "Usolye Kamskoye"
-culture = uralic
+culture = mescalero
 religion = tengri_pagan_reformed#Sami Shamanism
 trade_goods = salt# was center of salt mining
 base_tax = 3

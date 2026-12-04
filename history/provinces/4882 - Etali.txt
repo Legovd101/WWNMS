@@ -1,5 +1,5 @@
 # No previous file for Etali
-culture = cherokee
+culture = palawa
 religion = totemism
 capital = "Eta"
 trade_goods = unknown

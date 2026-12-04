@@ -1,7 +1,7 @@
 #841 - Guatemala
 owner = HUN
 controller = HUN
-culture = highland_mayan
+culture = romanian
 religion = mesoamerican_religion
 capital = "Tapachula"
 trade_goods = cocoa

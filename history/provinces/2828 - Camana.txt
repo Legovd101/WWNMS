@@ -1,5 +1,5 @@
 # - Camana
-culture = aimara
+culture = lithuanian
 religion = inti
 capital = "Camana"
 trade_goods = unknown

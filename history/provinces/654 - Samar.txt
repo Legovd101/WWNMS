@@ -1,5 +1,5 @@
 #654 - Samar
-culture = filipino
+culture = dyola
 religion = animism
 capital = "Samar"
 trade_goods = unknown

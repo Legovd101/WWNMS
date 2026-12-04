@@ -1,7 +1,7 @@
 #696 - Baoding
 owner = ARB
 controller = ARB
-culture = chihan
+culture = al_misr_arabic
 religion = confucianism
 capital = "Baoding"
 trade_goods = chinaware

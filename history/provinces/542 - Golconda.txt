@@ -1,7 +1,7 @@
 #542 - Golconda
 owner = CAD
 controller = CAD
-culture = telegu
+culture = pawnee
 religion = hinduism
 capital = "Golconda"
 trade_goods = gems#trade_goods = silk

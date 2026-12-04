@@ -1,7 +1,7 @@
 # - Hodna
 owner = KON
 controller = KON
-culture = algerian
+culture = sawabantu
 religion = sunni
 capital = "Msila"
 trade_goods = salt

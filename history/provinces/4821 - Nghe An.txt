@@ -1,6 +1,6 @@
 owner = KHA
 controller = KHA
-culture = vietnamese
+culture = khazak
 religion = mahayana
 capital = "Nghe An"
 trade_goods = grain

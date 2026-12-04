@@ -1,7 +1,7 @@
 #4651 - Tsushima
 owner = ZIM
 controller = ZIM
-culture = kyushuan
+culture = bemba
 religion = shinto
 capital = "Tsushima"
 trade_goods = chinaware

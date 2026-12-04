@@ -1,5 +1,5 @@
 # No previous file for Coiracoentanon
-culture = illini
+culture = moroccan
 religion = totemism
 capital = "Coiracoentanon"
 trade_goods = unknown

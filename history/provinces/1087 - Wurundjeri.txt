@@ -1,7 +1,7 @@
 #1087 - Wurundjeri
 owner = CRI
 controller = CRI
-culture = kulin
+culture = bashkir
 religion = dreamtime
 capital = "Wurundjeri"
 is_city = yes

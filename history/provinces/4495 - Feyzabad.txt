@@ -1,7 +1,7 @@
 #4495 - Feyzabad
 owner = CUA
 controller = CUA
-culture = avadhi
+culture = ge
 religion = hinduism
 capital = "Feyzabad"
 trade_goods = cloth

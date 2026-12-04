@@ -1,7 +1,7 @@
 #2792 - Togdheer
 owner = GER
 controller = GER
-culture = somali
+culture = prussian
 religion = sunni
 capital = "Togdheer"
 is_city = yes

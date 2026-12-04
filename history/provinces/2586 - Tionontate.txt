@@ -2,7 +2,7 @@
 owner = DAI
 controller = DAI
 is_city = yes
-culture = tionontate
+culture = vietnamese
 religion = totemism
 capital = "Tionontate"
 trade_goods = tobacco#were called the Tobacco indians

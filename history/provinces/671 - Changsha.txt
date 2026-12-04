@@ -1,7 +1,7 @@
 #671 - Changsha
 owner = KHA
 controller = KHA
-culture = xiang
+culture = uzbehk
 religion = confucianism
 capital = "Changsha"
 trade_goods = grain

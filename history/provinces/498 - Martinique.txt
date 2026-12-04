@@ -1,5 +1,5 @@
 #498 - Martinique
-culture = carib
+culture = wallonian
 religion = animism
 capital = "Martinique"
 trade_goods = unknown

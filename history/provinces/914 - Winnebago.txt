@@ -1,5 +1,5 @@
 #914 - Winnebago
-culture = chiwere
+culture = vietnamese
 religion = totemism
 capital = "Winnebago"
 trade_goods = unknown

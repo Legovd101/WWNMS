@@ -1,5 +1,5 @@
 # - Quillacas
-culture = aimara
+culture = dakota
 religion = inti
 capital = "Quillacas"
 discovered_by = south_american

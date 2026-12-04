@@ -1,7 +1,7 @@
 #Kovno
 owner = SOM
 controller = SOM
-culture = lithuanian
+culture = harari
 religion = catholic
 capital = "Kovno"
 trade_goods = livestock

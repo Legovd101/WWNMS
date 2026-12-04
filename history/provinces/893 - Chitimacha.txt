@@ -1,5 +1,5 @@
 #893 - Chitimacha
-culture = natchez
+culture = cosmopolitan_french
 religion = totemism
 capital = "Chitimacha"
 trade_goods = unknown

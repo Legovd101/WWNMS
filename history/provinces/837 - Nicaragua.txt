@@ -1,5 +1,5 @@
 #837 - Nicaragua
-culture = miskito
+culture = hungarian
 religion = animism
 capital = "Nicaragua"
 trade_goods = unknown

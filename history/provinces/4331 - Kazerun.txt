@@ -1,7 +1,7 @@
 #4331 - Kazerun
 owner = MIS
 controller = MIS
-culture = luri
+culture = muisca
 religion = sunni
 capital = "Kazerun"
 trade_goods = wine#and cotton and Dates

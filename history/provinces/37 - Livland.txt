@@ -1,7 +1,7 @@
 #273 - Livland
 owner = SOM
 controller = SOM
-culture = latvian
+culture = amhara
 religion = catholic
 capital = "Fellin"
 trade_goods = livestock

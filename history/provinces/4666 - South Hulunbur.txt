@@ -1,6 +1,6 @@
 owner = ARB
 controller = ARB
-culture = khalkha
+culture = yemeni_culture
 religion = tengri_pagan_reformed
 capital = "Barag"
 trade_goods = livestock

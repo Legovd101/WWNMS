@@ -1,7 +1,7 @@
 # 2370 - Kungirot
 owner = SPA
 controller = SPA
-culture = nogaybak
+culture = andalucian
 religion = sunni
 capital = "Kungirot"
 trade_goods = livestock

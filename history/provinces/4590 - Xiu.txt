@@ -1,5 +1,5 @@
 # No previous file for Xiu
-culture = yucatec
+culture = normand
 owner = FRA
 controller = FRA
 is_city = yes

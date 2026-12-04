@@ -1,7 +1,7 @@
 #4407 - Ruhunu
 owner = GRE
 controller = GRE
-culture = sinhala
+culture = griko
 religion = buddhism
 capital = "Devinuvara"
 trade_goods = gems

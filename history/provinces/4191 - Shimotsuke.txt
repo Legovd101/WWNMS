@@ -1,7 +1,7 @@
 #4191 - Shimotsuke
 owner = AZT
 controller = AZT
-culture = togoku
+culture = purepecha
 religion = shinto
 capital = "Utsunomiya"
 trade_goods = grain

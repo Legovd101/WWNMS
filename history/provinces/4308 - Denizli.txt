@@ -1,7 +1,7 @@
 #4308 - Denizli
 owner = CAB
 controller = CAB
-culture = turkish
+culture = guajiro
 religion = sunni
 capital = "Denizli"
 trade_goods = cloth

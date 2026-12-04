@@ -1,7 +1,7 @@
 #4325 - Sarakhs
 owner = SPA
 controller = SPA
-culture = khorasani
+culture = castillian
 religion = sunni
 capital = "Sarakhs"
 trade_goods = wool

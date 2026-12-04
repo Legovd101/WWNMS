@@ -1,7 +1,7 @@
 #843 - Belize
 owner = FRA
 controller = FRA
-culture = yucatec
+culture = normand
 religion = mesoamerican_religion
 capital = "Chactemal"
 trade_goods = sugar

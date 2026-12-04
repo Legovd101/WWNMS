@@ -2,7 +2,7 @@
 owner = SEN
 controller = SEN
 add_core = KBO
-culture = kanuri
+culture = cherokee
 religion = sunni
 capital = "Kotoko"
 trade_goods = grain

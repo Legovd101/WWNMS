@@ -1,5 +1,5 @@
 #2723 - Yos Sudarso
-culture = papuan
+culture = nogaybak
 religion = animism
 capital = "Yos Sudarso"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #540 - Coromandel 
 owner = CAD
 controller = CAD
-culture = tamil
+culture = caddo
 religion = hinduism
 capital = "Kuddaluru"
 trade_goods = cloth

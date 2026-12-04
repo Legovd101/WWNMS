@@ -1,7 +1,7 @@
 #2782 - Warsheikh
 owner = GUA
 controller = GUA
-culture = somali
+culture = chacoan
 religion = sunni
 capital = "Warsheikh"
 is_city = yes

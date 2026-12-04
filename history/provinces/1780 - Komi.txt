@@ -1,5 +1,5 @@
 #1780 - Komi
-culture = samoyed
+culture = mescalero
 religion = tengri_pagan_reformed#Sami Shamanism
 base_tax = 2
 base_production = 2

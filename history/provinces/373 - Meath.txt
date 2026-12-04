@@ -2,7 +2,7 @@
 owner = VIJ
 controller = VIJ
 add_core = MTH
-culture = irish
+culture = tamil
 religion = catholic
 base_tax = 3
 base_production = 3

@@ -1,7 +1,7 @@
 #531 - North Kanara
 owner = CAD
 controller = CAD
-culture = kannada
+culture = wichita
 religion = hinduism
 capital = "Bhatkal"
 trade_goods = spices

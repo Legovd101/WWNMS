@@ -1,5 +1,5 @@
 #997 - Labrador
-culture = innu
+culture = marathi
 religion = totemism
 capital = "Labrador"
 trade_goods = unknown

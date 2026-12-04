@@ -1,7 +1,7 @@
 #2234 - Rafsanjan
 owner = SPA
 controller = SPA
-culture = persian
+culture = castillian
 religion = sunni
 capital = "Rafsanjan"
 trade_goods = copper

@@ -1,7 +1,7 @@
 #4869 - Peerapper
 owner = CRI
 controller = CRI
-culture = palawa
+culture = bashkir
 religion = dreamtime
 capital = "Peerapper"
 is_city = yes

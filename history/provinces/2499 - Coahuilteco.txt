@@ -1,5 +1,5 @@
 # No previous file for Coahuilteco
-culture = lipan
+culture = sicilian
 religion = totemism
 capital = "Coahuilteco"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 # 4686 - Ekibastuz
 owner = MIK
 controller = MIK
-culture = khazak
+culture = massachusset
 religion = sunni
 capital = "Ekibastuz"
 trade_goods = salt

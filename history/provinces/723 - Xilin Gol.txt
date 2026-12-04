@@ -1,7 +1,7 @@
 #723 - Xilin Gol
 owner = ARB# The Oirads united much of Mongolia
 controller = ARB
-culture = mongol
+culture = omani_culture
 religion = vajrayana
 capital = "Xilin Gol"
 trade_goods = livestock

@@ -1,7 +1,7 @@
 #1874 - Bremen
 owner = ZNI
 controller = ZNI
-culture = lower_saxon
+culture = kiowa
 religion = catholic
 capital = "Bremen"
 trade_goods = fish

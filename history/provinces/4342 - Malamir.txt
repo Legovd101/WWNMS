@@ -1,7 +1,7 @@
 #4342 - Malamir
 owner = SPA
 controller = SPA
-culture = luri
+culture = basque
 religion = shiite
 capital = "Malamir"
 trade_goods = wool

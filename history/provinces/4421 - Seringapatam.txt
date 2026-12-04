@@ -1,7 +1,7 @@
 #4421 - Seringapatam
 owner = CAD
 controller = CAD
-culture = kannada
+culture = wichita
 religion = hinduism
 capital = "Seringapatam"
 trade_goods = cotton

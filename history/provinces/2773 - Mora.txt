@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 add_core = HAR
-culture = harari
+culture = dutch
 religion = sunni
 capital = "Ali Sabieh"
 is_city = yes

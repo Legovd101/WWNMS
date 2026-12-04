@@ -1,7 +1,7 @@
 #4027 - Betsileo
 owner = AYU#Had not yet formed a unified state, would submit to the Imerina in the early 18th century.
 controller = AYU
-culture = madagasque
+culture = central_thai
 religion = shamanism#Fetishism
 capital = "Betsileo"
 trade_goods = slaves

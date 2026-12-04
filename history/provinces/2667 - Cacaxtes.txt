@@ -1,5 +1,5 @@
 # No previous file for Cacaxtes
-culture = lipan
+culture = sicilian
 religion = totemism
 capital = "Cacaxtes"
 trade_goods = unknown

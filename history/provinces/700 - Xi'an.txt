@@ -1,7 +1,7 @@
 #700 - Shaanxi
 owner = HAW
 controller = HAW
-culture = xibei
+culture = melanesian
 religion = confucianism
 capital = "Xi'an"
 trade_goods = grain

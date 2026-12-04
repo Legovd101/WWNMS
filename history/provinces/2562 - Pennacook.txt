@@ -1,5 +1,5 @@
 # No previous file for Pennacook
-culture = massachusset
+culture = nupe
 religion = totemism
 capital = "Pennacook"
 trade_goods = unknown

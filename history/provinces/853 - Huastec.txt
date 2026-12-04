@@ -1,7 +1,7 @@
 #853 - Huastec
 owner = DLH
 controller = DLH
-culture = aztek
+culture = panjabi
 religion = nahuatl
 capital = "Tlapacoyan"
 trade_goods = cotton

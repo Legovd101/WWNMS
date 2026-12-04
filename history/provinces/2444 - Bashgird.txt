@@ -1,7 +1,7 @@
 #2444 - Bashgird
 owner = MIK
 controller = MIK
-culture = bashkir
+culture = delaware
 religion = sunni
 capital = "Bashgird"
 trade_goods = gold

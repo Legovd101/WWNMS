@@ -1,7 +1,7 @@
 #515 - Girnar
 owner = NTZ
 controller = NTZ
-culture = saurashtri
+culture = catawba
 religion = hinduism
 capital = "Girnar"
 trade_goods = iron

@@ -1,7 +1,7 @@
 #4259 - Velsk
 owner = SOM
 controller = SOM
-culture = russian
+culture = tigray
 religion = orthodox
 base_tax = 1
 base_production = 1

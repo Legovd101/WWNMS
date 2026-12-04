@@ -1,7 +1,7 @@
 #4732 - Terracina
 owner = MAK
 controller = MAK
-culture = umbrian
+culture = nubian
 religion = catholic
 base_tax = 3
 base_production = 3

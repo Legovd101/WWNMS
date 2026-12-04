@@ -1,7 +1,7 @@
 #4398 - Ayntab
 owner = ZAN
 controller = ZAN
-culture = turkish
+culture = swahili
 religion = sunni
 capital = "Ayntab"
 trade_goods = wool

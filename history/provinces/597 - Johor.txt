@@ -1,7 +1,7 @@
 #597 - Johor
 owner = GRE
 controller = GRE
-culture = malayan
+culture = greek
 religion = sunni
 capital = "Johor"
 trade_goods = chinaware

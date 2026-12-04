@@ -1,7 +1,7 @@
 #2100 - Vanni
 owner = GRE
 controller = GRE
-culture = tamil
+culture = griko
 religion = hinduism
 capital = "Yapapatuna"
 trade_goods = gems

@@ -1,7 +1,7 @@
 #2394 - Kedah
 owner = GRE
 controller = GRE
-culture = malayan
+culture = greek
 religion = sunni
 capital = "Kedah"
 trade_goods = grain

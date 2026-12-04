@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = MAL
 controller = MAL
-culture = bornean
+culture = bozo
 religion = hinduism
 capital = "Sambaliung"
 trade_goods = fish

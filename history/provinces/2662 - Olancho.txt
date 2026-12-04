@@ -1,5 +1,5 @@
 # No previous file for Olancho
-culture = miskito
+culture = transylvanian
 religion = animism
 capital = "Olancho"
 trade_goods = unknown
