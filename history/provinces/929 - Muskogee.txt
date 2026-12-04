@@ -1,5 +1,5 @@
 #929 - Muskogee
-culture = yamasee
+culture = paman
 religion = totemism
 capital = "Guale"
 trade_goods = unknown

@@ -1,5 +1,5 @@
 # No previous file for Combahee
-culture = yamasee
+culture = paman
 religion = totemism
 capital = "Combahee"
 trade_goods = unknown
