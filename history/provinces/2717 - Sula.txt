@@ -1,6 +1,6 @@
 #2717 - Sula
 culture = chimuan
-religion = animism
+religion = inti
 capital = "Sula"
 trade_goods = unknown
 base_tax = 2

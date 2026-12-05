@@ -2,7 +2,7 @@
 owner = MIN
 controller = MIN
 culture = cantonese
-religion = catholic
+religion = manichean
 capital = "Bern"
 trade_goods = iron
 hre = yes

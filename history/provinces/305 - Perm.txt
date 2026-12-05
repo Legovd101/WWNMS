@@ -2,7 +2,7 @@
 owner = NAH
 controller = NAH
 culture = mescalero
-religion = tengri_pagan_reformed#Sami Shamanism
+religion = totemism#Sami Shamanism
 base_tax = 4
 base_production = 4
 trade_goods = copper

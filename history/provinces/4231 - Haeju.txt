@@ -2,7 +2,7 @@
 owner = ZIM
 controller = ZIM
 culture = nguni
-religion = confucianism
+religion = sunni
 capital = "Haeju"
 trade_goods = naval_supplies
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = INC
 controller = INC
 culture = chimuan
-religion = animism
+religion = inti
 capital = "Tidore"
 trade_goods = cloves
 base_tax = 5

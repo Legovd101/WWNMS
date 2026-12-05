@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = bena
-religion = orthodox
+religion = buddhism
 capital = "Zugdidi"
 trade_goods = wine
 base_tax = 2

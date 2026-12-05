@@ -1,6 +1,6 @@
 #2727 - Minang
 culture = mishary
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Minang"
 trade_goods = unknown
 base_manpower = 2

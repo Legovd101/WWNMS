@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = hessian
-religion = coptic
+religion = germanic_pagan
 capital = "Lalibela"
 is_city = yes
 base_manpower = 2

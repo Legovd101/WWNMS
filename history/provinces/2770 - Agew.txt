@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = austrian
-religion = coptic
+religion = germanic_pagan
 capital = "Dangila"
 is_city = yes
 base_manpower = 1

@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = khazak
-religion = mahayana
+religion = shiite
 capital = "Hai Phong"
 trade_goods = naval_supplies
 base_tax = 5

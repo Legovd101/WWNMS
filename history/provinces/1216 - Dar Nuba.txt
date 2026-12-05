@@ -1,6 +1,6 @@
 #1216 - Tegali
 culture = swabian#Shilluk
-religion = shamanism#Fetishism
+religion = germanic_pagan#Fetishism
 capital = "Takala"
 native_size = 50
 trade_goods = unknown

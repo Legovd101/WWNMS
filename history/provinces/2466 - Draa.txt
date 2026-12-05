@@ -2,7 +2,7 @@
 owner = KON
 controller = KON
 culture = jukun
-religion = sunni
+religion = jewish
 capital = "Tagmadert"
 trade_goods = spices#Dates
 base_tax = 4

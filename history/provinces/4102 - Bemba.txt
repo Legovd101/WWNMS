@@ -1,5 +1,5 @@
 culture = mayan
-religion = shamanism#Fetishism
+religion = mesoamerican_religion#Fetishism
 trade_goods = unknown
 capital = "Bemba"
 base_tax = 1

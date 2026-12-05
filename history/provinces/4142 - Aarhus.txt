@@ -2,7 +2,7 @@
 owner = SAL
 controller = SAL
 culture = yokuts
-religion = catholic
+religion = totemism
 base_tax = 4
 base_production = 4
 trade_goods = naval_supplies

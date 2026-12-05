@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = guajiro
-religion = sunni
+religion = buddhism
 capital = "Ermenek"
 trade_goods = naval_supplies
 base_tax = 2

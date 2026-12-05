@@ -1,7 +1,7 @@
 owner = CAB
 controller = CAB
 culture = maipurean
-religion = orthodox
+religion = buddhism
 capital = "Tarnovo"
 trade_goods = cloth
 base_tax = 3

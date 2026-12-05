@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = kiowa
-religion = catholic
+religion = totemism
 capital = "Erfurt"
 trade_goods = dyes#Woad, also a center for glassmaking
 hre = yes

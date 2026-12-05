@@ -2,7 +2,7 @@
 owner = MPC
 controller = MPC
 culture = huarpe
-religion = orthodox
+religion = manichean
 capital = "Durrës"
 trade_goods = salt
 base_tax = 2

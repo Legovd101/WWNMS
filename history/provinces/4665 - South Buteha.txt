@@ -1,7 +1,7 @@
 owner = ARB
 controller = ARB
 culture = yemeni_culture
-religion = tengri_pagan_reformed
+religion = sunni
 capital = "West Buteha"
 trade_goods = livestock
 base_tax = 1

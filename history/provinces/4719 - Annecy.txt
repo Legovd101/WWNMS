@@ -1,7 +1,7 @@
 owner = MIN
 controller = MIN
 culture = cantonese
-religion = catholic
+religion = manichean
 hre = yes
 base_tax = 3
 base_production = 2

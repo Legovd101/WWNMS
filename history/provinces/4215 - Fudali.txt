@@ -2,7 +2,7 @@
 owner = PER
 controller = PER
 culture = azerbaijani
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Fudali"
 trade_goods = naval_supplies
 base_tax = 1

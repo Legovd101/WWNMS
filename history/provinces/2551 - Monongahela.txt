@@ -1,6 +1,6 @@
 # No previous file for Monongahela
 culture = dagomba
-religion = shamanism
+religion = animism
 capital = "Monongahela"
 trade_goods = unknown
 base_tax = 1

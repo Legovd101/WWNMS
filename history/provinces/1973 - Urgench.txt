@@ -2,7 +2,7 @@
 owner = SPA
 controller = SPA
 culture = andalucian
-religion = sunni
+religion = iberian_pagan
 capital = "Urgench"
 trade_goods = grain
 base_tax = 4

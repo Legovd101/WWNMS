@@ -2,7 +2,7 @@
 owner = SPA
 controller = SPA
 culture = leonese
-religion = sunni
+religion = iberian_pagan
 capital = "Atakent"
 trade_goods = livestock
 base_tax = 1

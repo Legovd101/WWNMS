@@ -2,7 +2,7 @@
 owner = SCA
 controller = SCA
 culture = danish
-religion = sunni
+religion = norse_pagan_reformed
 capital = "Lindi"
 is_city = yes
 base_manpower = 1

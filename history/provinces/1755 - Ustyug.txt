@@ -2,7 +2,7 @@
 owner = CCM# was part of Ustyug principality, annexed by Muscovy in 1474
 controller = CCM
 culture = yaqui
-religion = orthodox
+religion = animism
 base_tax = 2
 base_production = 2
 trade_goods = fur

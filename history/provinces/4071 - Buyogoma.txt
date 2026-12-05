@@ -2,7 +2,7 @@
 owner = MAY
 controller = MAY
 culture = wastek#Ha
-religion = shamanism#Fetishism
+religion = mesoamerican_religion#Fetishism
 trade_goods = grain
 capital = "Buyogoma"
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = melanesian
-religion = vajrayana
+religion = shiite
 capital = "Rebgong"
 trade_goods = livestock
 base_tax = 1

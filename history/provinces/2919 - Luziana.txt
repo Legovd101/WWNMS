@@ -1,7 +1,7 @@
 #2919 - Luziana
 culture = yukagyr
 discovered_by = south_american
-religion = animism
+religion = wakan
 capital = "Luziana"
 trade_goods = unknown
 base_tax = 1

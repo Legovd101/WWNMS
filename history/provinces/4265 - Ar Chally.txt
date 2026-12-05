@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 culture = delaware
-religion = sunni
+religion = totemism
 base_tax = 2
 base_production = 2
 trade_goods = grain

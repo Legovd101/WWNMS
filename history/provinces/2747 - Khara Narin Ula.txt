@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = hejazi_culture
-religion = vajrayana
+religion = sunni
 capital = "Khara Narin Ula"
 trade_goods = livestock
 base_tax = 1

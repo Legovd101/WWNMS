@@ -2,7 +2,7 @@
 owner = MAY
 controller = MAY
 culture = highland_mayan
-religion = shamanism#Fetishism
+religion = mesoamerican_religion#Fetishism
 capital = "Bukaleeba"
 trade_goods = fish
 base_tax = 3

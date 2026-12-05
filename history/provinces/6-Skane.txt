@@ -2,7 +2,7 @@
 owner = SAL
 controller = SAL
 culture = yokuts
-religion = catholic
+religion = totemism
 base_tax = 7
 base_production = 7
 #trade_goods = grain

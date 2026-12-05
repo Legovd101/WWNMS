@@ -3,7 +3,7 @@ latent_trade_goods = {
 	coal 
 }
 culture = dyola
-religion = hinduism
+religion = ibadi
 capital = "Cebu"
 trade_goods = gems#Pearls
 base_tax = 2

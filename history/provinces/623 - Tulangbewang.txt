@@ -1,6 +1,6 @@
 #623 - Tulangbewang
 culture = cappadocian_greek
-religion = hinduism
+religion = hellenic_pagan
 capital = "Tulangbewang"
 trade_goods = spices
 base_tax = 1

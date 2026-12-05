@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = carib
-religion = sunni
+religion = buddhism
 capital = "Izmit"
 trade_goods = grain
 base_tax = 3

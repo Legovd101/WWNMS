@@ -1,6 +1,6 @@
 #1057 - Udinsky
 culture = turkish
-religion = tengri_pagan_reformed
+religion = sunni
 capital = "Udinskoye"
 trade_goods = unknown
 base_tax = 3

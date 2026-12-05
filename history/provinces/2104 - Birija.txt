@@ -2,7 +2,7 @@
 owner = PER
 controller = PER
 culture = luri
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Niuman"
 trade_goods = fur
 base_tax = 1

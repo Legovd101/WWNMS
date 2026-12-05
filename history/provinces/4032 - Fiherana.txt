@@ -2,7 +2,7 @@
 owner = AYU
 controller = AYU
 culture = central_thai
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Fiherana"
 trade_goods = fish
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = kiowa
-religion = catholic
+religion = totemism
 capital = "Göttingen"
 trade_goods = cloth
 hre = yes

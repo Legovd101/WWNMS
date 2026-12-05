@@ -1,7 +1,7 @@
 #758 - Goias
 culture = yukagyr
 discovered_by = south_american
-religion = animism
+religion = wakan
 capital = "Goias"
 trade_goods = unknown
 base_tax = 1

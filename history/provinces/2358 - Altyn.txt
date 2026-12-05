@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 culture = pequot
-religion = sunni
+religion = totemism
 capital = "Altyn"
 trade_goods = livestock
 base_tax = 2

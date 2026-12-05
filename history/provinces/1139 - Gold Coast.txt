@@ -1,7 +1,7 @@
 #1139 - Gold Coast
 #Eastern part thereof, mostly Accra and Osu Castle
 culture = anishinabe
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Accra"
 trade_goods = unknown
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = mongol
-religion = confucianism
+religion = shiite
 capital = "Shiuhing"
 trade_goods = chinaware
 base_tax = 4

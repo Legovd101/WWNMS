@@ -2,7 +2,7 @@
 owner = SPA
 controller = SPA
 culture = leonese
-religion = sunni
+religion = iberian_pagan
 capital = "Shymkent"
 trade_goods = tea
 base_tax = 1

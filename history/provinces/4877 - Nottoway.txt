@@ -1,6 +1,6 @@
 # No previous file for Nottoway
 culture = aka
-religion = shamanism
+religion = animism
 capital = "Nottoway"
 trade_goods = unknown
 base_tax = 3

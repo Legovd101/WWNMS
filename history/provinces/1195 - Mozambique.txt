@@ -2,7 +2,7 @@
 owner = SCA
 controller = SCA
 culture = swedish
-religion = sunni
+religion = norse_pagan_reformed
 capital = "Mozambique"
 is_city = yes
 base_manpower = 2

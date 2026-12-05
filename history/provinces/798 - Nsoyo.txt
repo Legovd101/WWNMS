@@ -2,7 +2,7 @@
 owner = BPR
 controller = BPR
 culture = burmese
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Nsoyo"
 is_city = yes
 trade_goods = grain

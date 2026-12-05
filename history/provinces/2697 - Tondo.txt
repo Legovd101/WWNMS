@@ -2,7 +2,7 @@
 owner = MAL
 controller = MAL
 culture = soninke
-religion = animism
+religion = ibadi
 capital = "Tondo"
 trade_goods = spices
 base_tax = 5

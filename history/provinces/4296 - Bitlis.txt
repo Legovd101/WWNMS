@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = takama
-religion = sunni
+religion = buddhism
 capital = "Bitlis"
 trade_goods = wool
 base_tax = 2

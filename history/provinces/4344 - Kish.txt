@@ -2,7 +2,7 @@
 owner = SPA
 controller = SPA
 culture = leonese
-religion = sunni
+religion = iberian_pagan
 capital = "Shahrisabz"#Renamed by Timur, but both names in use for most our era.
 trade_goods = wool
 base_tax = 2

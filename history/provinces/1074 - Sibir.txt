@@ -2,7 +2,7 @@
 owner = NAH
 controller = NAH
 culture = lipan
-religion = sunni
+religion = totemism
 capital = "Qashliq"
 trade_goods = fur
 base_tax = 2

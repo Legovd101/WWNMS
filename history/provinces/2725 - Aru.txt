@@ -1,6 +1,6 @@
 #2725 - Aru
 culture = nogaybak
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Aru"
 trade_goods = unknown
 base_tax = 1

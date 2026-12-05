@@ -1,7 +1,7 @@
 # - Corumba
 culture = tungus
 discovered_by = south_american
-religion = animism
+religion = wakan
 capital = "Corumba"
 trade_goods = unknown
 base_tax = 1

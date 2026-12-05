@@ -1,6 +1,6 @@
 #2731 - Guugu Yimithirr
 culture = mishary
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Guugu Yimithirr"
 trade_goods = unknown
 base_tax = 2

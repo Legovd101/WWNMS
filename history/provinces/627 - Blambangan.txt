@@ -2,7 +2,7 @@
 owner = INC
 controller = INC
 culture = inca
-religion = hinduism
+religion = inti
 capital = "Blambangan"
 trade_goods = cotton
 base_tax = 4

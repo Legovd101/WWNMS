@@ -2,7 +2,7 @@
 owner = PER
 controller = PER
 culture = baluchi
-religion = confucianism
+religion = sunni
 capital = "Edala"
 trade_goods = grain
 base_tax = 3

@@ -1,7 +1,7 @@
 owner = MAY
 controller = MAY
 culture = mayan
-religion = shamanism#Fetishism
+religion = mesoamerican_religion#Fetishism
 capital = "Kusu"
 trade_goods = livestock
 base_tax = 2

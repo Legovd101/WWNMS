@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 culture = mikmaq
-religion = sunni
+religion = totemism
 capital = "Dzhemenika"
 trade_goods = fish
 base_tax = 1

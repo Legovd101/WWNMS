@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = khazak
-religion = confucianism
+religion = shiite
 capital = "Lingyun"
 trade_goods = tea
 base_tax = 1

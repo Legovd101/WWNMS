@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = oirats
-religion = confucianism
+religion = shiite
 capital = "Guilin"
 trade_goods = silk
 base_tax = 2

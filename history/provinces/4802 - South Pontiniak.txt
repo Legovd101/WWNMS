@@ -1,5 +1,5 @@
 culture = pontic_greek
-religion = hinduism
+religion = hellenic_pagan
 capital = "Pontiniak"
 trade_goods = gold
 base_tax = 5

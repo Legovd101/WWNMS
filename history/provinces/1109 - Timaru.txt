@@ -1,6 +1,6 @@
 #1109 - Timaru
 culture = crimean
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Kaiapoi"
 trade_goods = naval_supplies
 base_tax = 1

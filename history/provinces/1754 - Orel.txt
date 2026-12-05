@@ -2,7 +2,7 @@
 owner = GBR
 controller = GBR
 culture = scottish
-religion = orthodox
+religion = mahayana
 base_tax = 4
 base_production = 4
 trade_goods = grain

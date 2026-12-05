@@ -1,6 +1,6 @@
 #1246 - Ata Whenua
 culture = crimean
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Hokitika"
 trade_goods = gems
 base_tax = 1

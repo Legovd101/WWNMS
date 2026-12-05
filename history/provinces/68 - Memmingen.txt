@@ -2,7 +2,7 @@
 owner = TIB
 controller = TIB
 culture = bai
-religion = catholic
+religion = vajrayana
 hre = yes
 base_tax = 5
 base_production = 5

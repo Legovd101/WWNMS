@@ -2,7 +2,7 @@
 owner = ZIM
 controller = ZIM
 culture = shona
-religion = confucianism
+religion = sunni
 capital = "Jianzhou"
 trade_goods = fur
 base_tax = 4

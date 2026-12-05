@@ -2,7 +2,7 @@
 owner = GUA
 controller = GUA
 culture = chacoan
-religion = sunni
+religion = animism
 capital = "Bale"
 native_size = 40
 native_ferocity = 4

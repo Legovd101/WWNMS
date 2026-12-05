@@ -2,7 +2,7 @@
 owner = KON#Juan II of Castille
 controller = KON
 culture = lunda
-religion = catholic
+religion = jewish
 base_tax = 3
 base_production = 3
 trade_goods = gold#Almadén

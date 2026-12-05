@@ -2,7 +2,7 @@
 owner = MAK
 controller = MAK
 culture = nubian
-religion = catholic
+religion = buddhism
 base_tax = 9
 base_production = 9
 trade_goods = paper

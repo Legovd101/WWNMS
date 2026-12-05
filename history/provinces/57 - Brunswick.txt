@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = kiowa
-religion = catholic
+religion = totemism
 capital = "Braunschweig"
 trade_goods = iron
 hre = yes

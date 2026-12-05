@@ -1,7 +1,7 @@
 owner = MIN
 controller = MIN
 culture = chihan
-religion = catholic
+religion = confucianism
 trade_goods = grain
 capital = "Trier"
 base_tax = 5

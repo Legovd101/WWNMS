@@ -1,7 +1,7 @@
 owner = CAB
 controller = CAB
 culture = carib
-religion = orthodox
+religion = buddhism
 capital = "Gallipoli"
 trade_goods = livestock
 base_tax = 2

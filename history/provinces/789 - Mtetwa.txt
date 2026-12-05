@@ -1,6 +1,6 @@
 # - Mtetwa
 culture = shan
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Mtetwa"
 native_size = 50
 trade_goods = unknown

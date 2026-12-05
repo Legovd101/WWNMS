@@ -2,7 +2,7 @@
 owner = KON#Enrique III of Castille
 controller = KON
 culture = kongolese
-religion = catholic
+religion = jewish
 base_tax = 5
 base_production = 4
 trade_goods = naval_supplies

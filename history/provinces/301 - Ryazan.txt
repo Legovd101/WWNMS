@@ -2,7 +2,7 @@
 owner = GBR
 controller = GBR
 culture = welsh
-religion = orthodox
+religion = mahayana
 base_tax = 5
 base_production = 5
 trade_goods = wool

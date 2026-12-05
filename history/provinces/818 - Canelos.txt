@@ -1,6 +1,6 @@
 #818 - Canelos
 culture = samoyed
-religion = animism
+religion = suomi_pagan
 capital = "Canelos"
 trade_goods = unknown
 base_tax = 2

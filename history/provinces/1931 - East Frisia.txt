@@ -2,7 +2,7 @@
 owner = MIN
 controller = MIN
 culture = wu
-religion = catholic
+religion = confucianism
 capital = "Emden"
 trade_goods = salt
 base_tax = 2

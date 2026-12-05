@@ -2,7 +2,7 @@
 owner = SEN
 controller = SEN
 culture = cherokee
-religion = sunni
+religion = animism
 capital = "Gatiga"
 is_city = yes
 base_manpower = 1

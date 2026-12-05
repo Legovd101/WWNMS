@@ -1,6 +1,6 @@
 #644 - Manado
 culture = aimara
-religion = animism
+religion = inti
 capital = "Mamuju"
 trade_goods = unknown
 base_tax = 4

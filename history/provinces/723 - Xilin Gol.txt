@@ -2,7 +2,7 @@
 owner = ARB# The Oirads united much of Mongolia
 controller = ARB
 culture = omani_culture
-religion = vajrayana
+religion = sunni
 capital = "Xilin Gol"
 trade_goods = livestock
 base_tax = 2

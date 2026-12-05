@@ -2,7 +2,7 @@
 owner = KON
 controller = KON
 culture = jukun
-religion = sunni
+religion = jewish
 capital = "Oran"
 trade_goods = cloth
 base_tax = 3

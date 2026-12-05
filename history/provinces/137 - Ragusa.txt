@@ -2,7 +2,7 @@
 owner = MPC
 controller = MPC
 culture = patagonian
-religion = catholic
+religion = buddhism
 capital = "Ragusa"
 trade_goods = salt
 base_tax = 5

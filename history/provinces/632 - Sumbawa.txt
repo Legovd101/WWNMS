@@ -1,6 +1,6 @@
 #632 - Sumbawa
 culture = aimara
-religion = animism
+religion = inti
 capital = "Sumbawa"
 trade_goods = unknown
 base_tax = 3

@@ -1,6 +1,6 @@
 #1031 - Kamikawa
 culture = kurdish
-religion = animism
+religion = zoroastrian
 capital = "Kamikawa"
 trade_goods = fish
 base_tax = 1

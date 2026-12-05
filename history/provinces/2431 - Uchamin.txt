@@ -1,6 +1,6 @@
 #2431 - Uchamin
 culture = apache
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Uchaminskiy"
 trade_goods = unknown
 base_tax = 1

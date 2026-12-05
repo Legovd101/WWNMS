@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = madagasque
-religion = sunni
+religion = buddhism
 capital = "Khunzah"
 trade_goods = livestock
 base_tax = 2

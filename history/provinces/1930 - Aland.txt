@@ -2,7 +2,7 @@
 owner = SAL
 controller = SAL
 culture = salish
-religion = catholic
+religion = totemism
 capital = "Mariehamn"
 is_city = yes
 base_tax = 1

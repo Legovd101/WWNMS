@@ -1,6 +1,6 @@
 #949 - Monacan
 culture = dagomba
-religion = shamanism
+religion = animism
 capital = "Monacan"
 trade_goods = unknown
 base_tax = 1

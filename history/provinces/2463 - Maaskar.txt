@@ -2,7 +2,7 @@
 owner = KON
 controller = KON
 culture = jukun
-religion = sunni
+religion = jewish
 capital = "Kasdir"
 trade_goods = livestock
 base_tax = 1

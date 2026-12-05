@@ -1,6 +1,6 @@
 #1070 - Koda
 culture = lipan
-religion = tengri_pagan_reformed#Sami Shamanism
+religion = totemism#Sami Shamanism
 capital = "Narim"
 trade_goods = unknown
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = papuan
-religion = vajrayana
+religion = shiite
 capital = "Shigatse"
 trade_goods = incense
 base_tax = 2

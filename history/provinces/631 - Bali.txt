@@ -2,7 +2,7 @@
 owner = INC
 controller = INC
 culture = inca
-religion = hinduism
+religion = inti
 capital = "Gianyar"
 trade_goods = cloth
 base_tax = 3

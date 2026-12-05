@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = filipino
-religion = catholic
+religion = manichean
 capital = "Osijek"
 trade_goods = livestock
 base_tax = 2

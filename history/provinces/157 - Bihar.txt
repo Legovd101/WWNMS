@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = moluccan
-religion = orthodox
+religion = manichean
 capital = "Oradea"
 trade_goods = naval_supplies
 base_tax = 2

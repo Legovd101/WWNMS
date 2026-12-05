@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = bantu
-religion = orthodox
+religion = buddhism
 capital = "Trapezous"
 trade_goods = naval_supplies
 base_tax = 4

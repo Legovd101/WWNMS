@@ -2,7 +2,7 @@
 owner = GRE
 controller = GRE
 culture = pontic_greek
-religion = hinduism
+religion = hellenic_pagan
 capital = "Kutai"
 trade_goods = fish
 base_tax = 5

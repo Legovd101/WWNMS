@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = bavarian
-religion = shamanism
+religion = germanic_pagan
 capital = "Fofa"
 is_city = yes
 base_manpower = 1

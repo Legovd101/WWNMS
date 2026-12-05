@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = takama
-religion = orthodox
+religion = buddhism
 capital = "Akhaltsikhe"
 trade_goods = wine
 base_tax = 3

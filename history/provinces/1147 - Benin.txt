@@ -2,7 +2,7 @@
 owner = SEN
 controller = SEN
 culture = iroquois
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Oredo"
 is_city = yes
 base_manpower = 3

@@ -2,7 +2,7 @@
 owner = GER#Tahirids
 controller = GER#Tahirids
 culture = lower_saxon
-religion = shiite
+religion = germanic_pagan
 capital = "Beihan"
 trade_goods = livestock
 base_tax = 2

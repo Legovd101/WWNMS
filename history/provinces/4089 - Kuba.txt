@@ -1,7 +1,7 @@
 owner = BPR
 controller = BPR
 culture = kachin
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Kuba"
 trade_goods = cloth
 base_tax = 2

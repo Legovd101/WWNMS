@@ -2,7 +2,7 @@
 owner = TIB
 controller = TIB
 culture = bai
-religion = catholic
+religion = manichean
 capital = "Chur"
 trade_goods = livestock
 hre = yes

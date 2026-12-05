@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = oirats
-religion = confucianism
+religion = sunni
 capital = "Ganzhou"
 trade_goods = grain
 base_tax = 4

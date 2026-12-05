@@ -2,7 +2,7 @@
 owner = MAY
 controller = MAY
 culture = lacandon
-religion = shamanism#Fetishism
+religion = mesoamerican_religion#Fetishism
 capital = "Buzinza"
 trade_goods = iron
 base_tax = 2

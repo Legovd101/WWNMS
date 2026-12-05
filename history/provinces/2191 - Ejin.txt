@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = bedouin_arabic
-religion = vajrayana
+religion = shiite
 capital = "Ejin"
 trade_goods = livestock
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = cham
-religion = orthodox
+religion = buddhism
 capital = "Vidin"
 trade_goods = grain
 base_tax = 2

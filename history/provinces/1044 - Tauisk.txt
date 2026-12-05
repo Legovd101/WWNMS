@@ -1,6 +1,6 @@
 #1044 - Tauisk
 culture = persian
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Tauisk"
 trade_goods = unknown
 base_tax = 1

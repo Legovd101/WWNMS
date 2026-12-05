@@ -1,6 +1,6 @@
 #4865 - Kurrama
 culture = mishary
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Kurrama"
 trade_goods = unknown
 base_manpower = 1

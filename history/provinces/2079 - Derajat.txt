@@ -2,7 +2,7 @@
 owner = IRE
 controller = IRE
 culture = irish
-religion = sunni
+religion = zun_pagan
 capital = "Dera Ghazi Khan"
 trade_goods = wool
 base_tax = 3

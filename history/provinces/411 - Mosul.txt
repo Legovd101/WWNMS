@@ -2,7 +2,7 @@
 owner = SMI
 controller = SMI
 culture = kurdish
-religion = sunni
+religion = buddhism
 capital = "Al Mawsil"
 trade_goods = cloth
 base_tax = 4

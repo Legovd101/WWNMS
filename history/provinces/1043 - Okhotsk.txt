@@ -1,6 +1,6 @@
 #1043 - Okhotsk
 culture = persian
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Okhotsk"
 trade_goods = unknown
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = turkish
-religion = tengri_pagan_reformed
+religion = sunni
 capital = "Khiagt"
 trade_goods = fur
 base_tax = 2

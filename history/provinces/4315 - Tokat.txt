@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = bantu
-religion = sunni
+religion = buddhism
 capital = "Tokat"
 trade_goods = cloth
 base_tax = 3

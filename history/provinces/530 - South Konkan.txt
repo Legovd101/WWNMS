@@ -2,7 +2,7 @@
 owner = RWA
 controller = RWA
 culture = masaba
-religion = hinduism
+religion = zun_pagan
 capital = "Dabhol"
 trade_goods = spices
 base_tax = 4

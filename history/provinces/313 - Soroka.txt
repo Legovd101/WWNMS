@@ -2,7 +2,7 @@
 owner = CCM
 controller = CCM
 culture = guamares
-religion = orthodox
+religion = animism
 base_tax = 1
 base_production = 2
 trade_goods = fur

@@ -1,6 +1,6 @@
 #2438 - Kharya
 culture = persian
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Kharya"
 trade_goods = unknown
 base_tax = 1

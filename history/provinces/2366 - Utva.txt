@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 culture = delaware
-religion = sunni
+religion = totemism
 capital = "Utva"
 trade_goods = livestock
 base_tax = 1

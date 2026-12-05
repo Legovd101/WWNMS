@@ -1,6 +1,6 @@
 #1925 - Taveta
 culture = karelian#thagiicu
-religion = shamanism#Fetishism
+religion = norse_pagan_reformed#Fetishism
 trade_goods = unknown
 base_tax = 1
 base_production = 1

@@ -2,7 +2,7 @@
 owner = MIN
 controller = MIN
 culture = zhongyuan
-religion = catholic
+religion = confucianism
 trade_goods = paper
 capital = "Köln"
 base_tax = 6

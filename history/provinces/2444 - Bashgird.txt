@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 culture = delaware
-religion = sunni
+religion = totemism
 capital = "Bashgird"
 trade_goods = gold
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = kirgiz
-religion = confucianism
+religion = sunni
 capital = "Wulin"
 trade_goods = cotton
 base_tax = 3

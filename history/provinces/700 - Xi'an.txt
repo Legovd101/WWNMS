@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = melanesian
-religion = confucianism
+religion = sunni
 capital = "Xi'an"
 trade_goods = grain
 base_tax = 7

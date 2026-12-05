@@ -2,7 +2,7 @@
 owner = SCA
 controller = SCA
 culture = icelandic
-religion = sunni
+religion = norse_pagan_reformed
 capital = "Lamu"
 is_city = yes
 base_manpower = 1

@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = mahri_culture
-religion = tengri_pagan_reformed
+religion = sunni
 capital = "Dornogovi"
 trade_goods = livestock
 base_tax = 1

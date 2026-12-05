@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 culture = delaware
-religion = sunni
+religion = totemism
 capital = "Bashkort"
 trade_goods = wool
 base_tax = 3

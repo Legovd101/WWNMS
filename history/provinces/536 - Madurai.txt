@@ -2,7 +2,7 @@
 owner = GRE
 controller = GRE
 culture = griko
-religion = hinduism
+religion = hellenic_pagan
 capital = "Madurai"
 trade_goods = silk
 base_tax = 4

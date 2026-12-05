@@ -2,7 +2,7 @@
 owner = INC
 controller = INC
 culture = chimuan
-religion = animism
+religion = inti
 capital = "Palopo"
 trade_goods = iron
 base_tax = 3

@@ -2,7 +2,7 @@
 owner = SCA
 controller = SCA
 culture = scanian
-religion = shamanism#Fetishism
+religion = norse_pagan_reformed#Fetishism
 capital = "Mzizima"
 is_city = yes
 base_manpower = 1

@@ -1,6 +1,6 @@
 #1036 - Podzhiversk
 culture = persian
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Srednekolymsk"
 trade_goods = unknown
 base_tax = 1

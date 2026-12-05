@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 culture = massachusset
-religion = sunni
+religion = totemism
 capital = "Kerey"
 trade_goods = copper
 base_tax = 2

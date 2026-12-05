@@ -2,7 +2,7 @@
 owner = GER#Tahirids
 controller = GER#Tahirids
 culture = frisian
-religion = sunni
+religion = germanic_pagan
 capital = "Aden"
 trade_goods = incense
 base_tax = 4

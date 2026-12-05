@@ -2,7 +2,7 @@
 owner = AYU
 controller = AYU
 culture = central_thai
-religion = sunni
+religion = animism
 capital = "Vohipeno"
 trade_goods = slaves
 base_tax = 2

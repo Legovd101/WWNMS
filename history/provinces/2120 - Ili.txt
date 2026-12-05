@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 culture = powhatan
-religion = sunni
+religion = totemism
 capital = "Ili"
 trade_goods = grain
 base_tax = 2

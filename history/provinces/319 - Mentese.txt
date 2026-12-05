@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = arawak
-religion = sunni
+religion = buddhism
 capital = "Mughla"
 trade_goods = salt
 base_tax = 3

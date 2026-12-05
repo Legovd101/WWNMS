@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = kiowa
-religion = catholic
+religion = totemism
 hre = yes
 base_tax = 5
 base_production = 5

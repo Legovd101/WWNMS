@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = nusa_tenggara
-religion = orthodox
+religion = mahayana
 capital = "Huszt"
 trade_goods = naval_supplies
 base_tax = 2

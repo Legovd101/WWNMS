@@ -2,7 +2,7 @@
 owner = EGY
 controller = EGY
 culture = old_egyptian
-religion = orthodox
+religion = atenism
 capital = "Mytilene"
 trade_goods = fish
 base_tax = 2

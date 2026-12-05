@@ -2,7 +2,7 @@
 owner = ARB# ruled by a Chagataiid 
 controller = ARB
 culture = bedouin_arabic
-religion = tengri_pagan_reformed
+religion = sunni
 capital = "Balikul"
 trade_goods = wine
 base_tax = 3

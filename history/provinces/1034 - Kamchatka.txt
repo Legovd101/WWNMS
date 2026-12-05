@@ -2,7 +2,7 @@
 owner = PER
 controller = PER
 culture = persian
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Kamchatka"
 trade_goods = fish
 base_tax = 1

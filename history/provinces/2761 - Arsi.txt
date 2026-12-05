@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = bavarian
-religion = sunni
+religion = germanic_pagan
 capital = "Assela"
 is_city = yes
 base_manpower = 2

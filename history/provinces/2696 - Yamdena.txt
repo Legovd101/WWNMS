@@ -1,6 +1,6 @@
 #2696 - Yamdena
 culture = nogaybak
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Yamdena"
 trade_goods = unknown
 base_tax = 3

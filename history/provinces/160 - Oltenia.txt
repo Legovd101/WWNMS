@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = cham
-religion = orthodox
+religion = buddhism
 capital = "Craiova"
 trade_goods = copper
 base_tax = 3

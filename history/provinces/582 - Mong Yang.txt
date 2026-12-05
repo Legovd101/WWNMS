@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = chahar
-religion = buddhism
+religion = tengri_pagan_reformed
 capital = "Mong Yang"
 trade_goods = copper
 base_tax = 3

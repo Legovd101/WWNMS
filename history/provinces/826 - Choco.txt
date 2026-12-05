@@ -1,6 +1,6 @@
 #826 - Choco
 culture = ingrian
-religion = animism
+religion = suomi_pagan
 capital = "Choco"
 trade_goods = unknown
 base_tax = 1

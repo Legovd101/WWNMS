@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = polynesian#Dardic/Shina and Balti
-religion = buddhism
+religion = tapuism
 capital = "Skardu"
 trade_goods = wool
 base_tax = 1

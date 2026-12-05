@@ -2,7 +2,7 @@
 owner = SCA
 controller = SCA
 culture = swedish
-religion = sunni
+religion = norse_pagan_reformed
 capital = "Angoche"
 is_city = yes
 base_manpower = 1

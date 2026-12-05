@@ -1,6 +1,6 @@
 #1993 - Marshal Islands
 culture = siberian
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Majuro"
 trade_goods = unknown
 base_tax = 1

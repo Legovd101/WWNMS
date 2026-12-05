@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = bedouin_arabic
-religion = tengri_pagan_reformed
+religion = sunni
 capital = "Bechbaliq"
 trade_goods = salt
 base_tax = 2

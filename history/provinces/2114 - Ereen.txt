@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = omani_culture
-religion = vajrayana
+religion = sunni
 capital = "Ereen"
 trade_goods = livestock
 base_tax = 2

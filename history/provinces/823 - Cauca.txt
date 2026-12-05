@@ -2,7 +2,7 @@
 culture = ostyaki
 discovered_by = south_american
 discovered_by = andean
-religion = animism
+religion = suomi_pagan
 capital = "Cauca"
 trade_goods = unknown
 base_tax = 2

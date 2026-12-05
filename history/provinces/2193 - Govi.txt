@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = bedouin_arabic
-religion = tengri_pagan_reformed
+religion = sunni
 capital = "Govi"
 trade_goods = livestock
 base_tax = 1

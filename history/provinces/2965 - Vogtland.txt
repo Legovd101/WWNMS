@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = pueblo
-religion = catholic
+religion = manichean
 capital = "Plauen"
 trade_goods = wool
 hre = yes

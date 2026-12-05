@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = hejazi_culture
-religion = vajrayana
+religion = shiite
 capital = "Alxa"
 trade_goods = gems#Manao Jade
 base_tax = 1

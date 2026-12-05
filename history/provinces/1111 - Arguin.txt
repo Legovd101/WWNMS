@@ -1,6 +1,6 @@
 #1111 - Arguin
 culture = sorbian
-religion = sunni
+religion = slavic_pagan
 capital = "Arguin"
 trade_goods = unknown
 base_tax = 1

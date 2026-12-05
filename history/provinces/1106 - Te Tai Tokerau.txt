@@ -2,7 +2,7 @@
 owner = CRI
 controller = CRI
 culture = crimean
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Whangarei"
 is_city = yes
 trade_goods = tropical_wood

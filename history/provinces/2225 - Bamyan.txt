@@ -2,7 +2,7 @@
 owner = SPA
 controller = SPA
 culture = galician
-religion = shiite
+religion = zun_pagan
 capital = "Bamyan"
 trade_goods = dyes
 base_tax = 2

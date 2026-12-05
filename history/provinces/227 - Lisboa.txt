@@ -2,7 +2,7 @@
 owner = KON
 controller = KON
 culture = chokwe
-religion = catholic
+religion = jewish
 capital = "Lisboa"
 trade_goods = fish
 base_tax = 6

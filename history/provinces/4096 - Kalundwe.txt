@@ -1,7 +1,7 @@
 owner = BPR
 controller = BPR
 culture = kachin
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Kalundwe"
 trade_goods = livestock
 base_tax = 2

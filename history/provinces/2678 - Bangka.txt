@@ -1,6 +1,6 @@
 #2678 - Bangka
 culture = greek
-religion = hinduism
+religion = hellenic_pagan
 capital = "Bangka"
 trade_goods = unknown
 base_tax = 3

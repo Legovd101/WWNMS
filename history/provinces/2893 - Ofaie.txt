@@ -1,7 +1,7 @@
 # - Ofaie
 culture = tungus
 discovered_by = south_american
-religion = animism
+religion = wakan
 capital = "Tres Lagoas"
 trade_goods = unknown
 base_tax = 1

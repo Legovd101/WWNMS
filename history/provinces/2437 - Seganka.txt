@@ -1,6 +1,6 @@
 #2437 - Seganka
 culture = navajo
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Seganka"
 trade_goods = unknown
 base_tax = 1

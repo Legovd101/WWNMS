@@ -2,7 +2,7 @@
 owner = ARB# The Oirads united much of Mongolia
 controller = ARB
 culture = bedouin_arabic
-religion = tengri_pagan_reformed
+religion = sunni
 capital = "Kobdo"
 trade_goods = cloth
 base_tax = 2

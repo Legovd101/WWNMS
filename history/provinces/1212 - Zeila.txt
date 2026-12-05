@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = dutch# issa
-religion = sunni
+religion = germanic_pagan
 capital = "Zayla"
 is_city = yes
 trade_goods = incense

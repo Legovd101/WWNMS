@@ -2,7 +2,7 @@
 owner = KON
 controller = KON
 culture = sawabantu
-religion = sunni
+religion = jewish
 capital = "Annaba"
 trade_goods = naval_supplies
 base_tax = 2

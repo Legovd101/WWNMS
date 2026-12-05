@@ -2,7 +2,7 @@
 owner = NTZ
 controller = NTZ
 culture = catawba
-religion = hinduism
+religion = zun_pagan
 capital = "Bhavnagar"
 trade_goods = salt
 base_tax = 3

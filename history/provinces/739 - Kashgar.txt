@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = polynesian
-religion = sunni
+religion = shiite
 capital = "Kashgar"
 trade_goods = wool
 base_tax = 2

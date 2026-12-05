@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = takama
-religion = coptic
+religion = buddhism
 capital = "Yerevan"
 trade_goods = wine
 base_tax = 4

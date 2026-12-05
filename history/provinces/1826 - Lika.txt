@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = acehnese
-religion = catholic
+religion = vajrayana
 capital = "Senj"
 trade_goods = fish
 base_tax = 3

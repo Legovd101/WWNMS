@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = kirgiz
-religion = animism
+religion = sunni
 capital = "Tongren"
 trade_goods = tea
 base_tax = 1

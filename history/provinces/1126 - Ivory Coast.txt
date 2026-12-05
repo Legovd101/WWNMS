@@ -1,6 +1,6 @@
 #1126 - Ivory Coast
 culture = anishinabe
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Assinie"
 trade_goods = unknown
 base_tax = 1

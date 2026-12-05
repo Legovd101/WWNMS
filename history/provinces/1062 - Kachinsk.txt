@@ -1,6 +1,6 @@
 #1062 - Kachinsk
 culture = apache
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Angara"
 trade_goods = unknown
 base_tax = 1

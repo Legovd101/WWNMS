@@ -2,7 +2,7 @@
 owner = PRM
 controller = PRM
 culture = ostyaki
-religion = inti
+religion = suomi_pagan
 capital = "Piwra"
 trade_goods = fish
 base_tax = 1

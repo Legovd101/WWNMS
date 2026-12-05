@@ -2,7 +2,7 @@
 owner = CRI
 controller = CRI
 culture = bashkir
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Wurundjeri"
 is_city = yes
 trade_goods = livestock

@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = uyghur
-religion = confucianism
+religion = sunni
 capital = "Ningguo"
 trade_goods = paper
 base_tax = 3

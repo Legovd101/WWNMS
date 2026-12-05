@@ -1,6 +1,6 @@
 #1847 - Shiribeshi
 culture = kurdish
-religion = animism
+religion = zoroastrian
 capital = "Shiribeshi"
 trade_goods = fish
 base_tax = 1

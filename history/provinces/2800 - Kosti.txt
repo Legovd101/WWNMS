@@ -1,6 +1,6 @@
 #2800 - Kosti
 culture = swabian
-religion = shamanism#Fetishism
+religion = germanic_pagan#Fetishism
 capital = "Kosti"
 native_size = 50
 native_ferocity = 4

@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = sulawesi
-religion = catholic
+religion = vajrayana
 capital = "Nowy Sacz"
 base_tax = 6
 base_production = 6

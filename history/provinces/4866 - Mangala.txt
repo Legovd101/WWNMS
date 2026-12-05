@@ -1,6 +1,6 @@
 #4866 - Mangala
 culture = mishary
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Mangala"
 trade_goods = unknown
 base_manpower = 1

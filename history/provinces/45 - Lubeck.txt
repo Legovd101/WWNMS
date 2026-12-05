@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = piman
-religion = catholic
+religion = totemism
 hre = yes
 base_tax = 7
 base_production = 7

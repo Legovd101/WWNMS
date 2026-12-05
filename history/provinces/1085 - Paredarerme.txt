@@ -4,7 +4,7 @@
 #controller = PLW
 tribal_owner = PLW
 culture = bashkir
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Paredarerme"
 trade_goods = fish
 base_tax = 2

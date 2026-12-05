@@ -2,7 +2,7 @@
 owner = MAL
 controller = MAL
 culture = bozo
-religion = hinduism
+religion = animism
 capital = "Tarakan"
 trade_goods = fish
 base_tax = 2

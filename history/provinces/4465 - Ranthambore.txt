@@ -2,7 +2,7 @@
 owner = CUA
 controller = CUA
 culture = charruan
-religion = hinduism
+religion = zun_pagan
 capital = "Ranthambore"
 trade_goods = dyes
 base_tax = 2

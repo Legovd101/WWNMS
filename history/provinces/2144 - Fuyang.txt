@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = aramaic
-religion = confucianism
+religion = sunni
 capital = "Fuyang"
 trade_goods = grain
 base_tax = 2

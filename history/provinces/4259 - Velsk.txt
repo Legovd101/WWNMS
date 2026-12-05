@@ -2,7 +2,7 @@
 owner = SOM
 controller = SOM
 culture = tigray
-religion = orthodox
+religion = animism
 base_tax = 1
 base_production = 1
 trade_goods = fur

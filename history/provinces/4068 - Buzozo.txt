@@ -2,7 +2,7 @@
 owner = MAY
 controller = MAY
 culture = mayan
-religion = shamanism#Fetishism
+religion = mesoamerican_religion#Fetishism
 capital = "Bafuriru"
 trade_goods = grain
 base_tax = 2

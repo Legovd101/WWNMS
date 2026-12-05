@@ -2,7 +2,7 @@
 owner = KON
 controller = KON
 culture = chokwe
-religion = catholic
+religion = jewish
 capital = "Faro"
 trade_goods = salt
 base_tax = 3

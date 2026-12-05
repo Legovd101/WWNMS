@@ -2,7 +2,7 @@
 owner = NTZ
 controller = NTZ
 culture = yamasee
-religion = hinduism
+religion = zun_pagan
 capital = "Mandsaur"
 trade_goods = spices#Opium
 base_tax = 3

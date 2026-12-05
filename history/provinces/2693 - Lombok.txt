@@ -1,6 +1,6 @@
 #2693 - Lombok
 culture = inca
-religion = animism
+religion = inti
 capital = "Lombok"
 trade_goods = unknown
 base_tax = 2

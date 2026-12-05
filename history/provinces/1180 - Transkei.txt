@@ -1,6 +1,6 @@
 #1180 - Transkei
 culture = zhuang
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Thembu"
 native_size = 70
 trade_goods = unknown

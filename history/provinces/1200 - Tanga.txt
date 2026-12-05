@@ -2,7 +2,7 @@
 owner = SCA
 controller = SCA
 culture = icelandic
-religion = shamanism#Fetishism
+religion = norse_pagan_reformed#Fetishism
 capital = "Vumba Kuu"
 is_city = yes
 base_manpower = 2

@@ -1,7 +1,7 @@
 owner = MSA
 controller = MSA
 culture = bornean
-religion = orthodox
+religion = buddhism
 capital = "Tolcu"
 trade_goods = wool
 base_tax = 2

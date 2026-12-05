@@ -2,7 +2,7 @@
 owner = GRE
 controller = GRE
 culture = greek
-religion = buddhism
+religion = hellenic_pagan
 capital = "Nakhon Si Thammarat"
 trade_goods = tropical_wood
 base_tax = 5

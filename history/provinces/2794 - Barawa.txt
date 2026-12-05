@@ -2,7 +2,7 @@
 owner = SCA
 controller = SCA
 culture = swedish
-religion = sunni
+religion = norse_pagan_reformed
 capital = "Barawa"
 trade_goods = livestock
 is_city = yes

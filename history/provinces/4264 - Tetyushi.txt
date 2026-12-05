@@ -2,7 +2,7 @@
 owner = GBR
 controller = GBR
 culture = scottish
-religion = sunni
+religion = mahayana
 capital = "Tetyushi"
 trade_goods = grain
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = MPC
 controller = MPC
 culture = huarpe
-religion = orthodox
+religion = manichean
 capital = "Vlorë"
 trade_goods = wool#or salt
 base_tax = 2

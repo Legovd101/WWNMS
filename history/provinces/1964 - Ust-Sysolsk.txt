@@ -2,7 +2,7 @@
 owner = NAH
 controller = NAH
 culture = mescalero
-religion = orthodox
+religion = totemism
 base_tax = 1
 base_production = 1
 trade_goods = fur

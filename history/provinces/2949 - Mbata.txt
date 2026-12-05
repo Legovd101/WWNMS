@@ -2,7 +2,7 @@
 owner = BPR
 controller = BPR
 culture = chin
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Mbata"
 trade_goods = grain
 base_tax = 2

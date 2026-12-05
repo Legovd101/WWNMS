@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = bena
-religion = orthodox
+religion = buddhism
 capital = "Adyche"
 trade_goods = livestock
 base_tax = 2

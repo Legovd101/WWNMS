@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = gulf_arabic
-religion = confucianism
+religion = sunni
 capital = "Xuanhua"
 trade_goods = grain
 base_tax = 3

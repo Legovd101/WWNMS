@@ -1,7 +1,7 @@
 owner = BPR
 controller = BPR
 culture = kachin
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Kikondja"
 trade_goods = salt
 base_tax = 2

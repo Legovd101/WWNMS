@@ -1,6 +1,6 @@
 #1219 - Darfur
 culture = swabian
-religion = shamanism#Fetishism
+religion = germanic_pagan#Fetishism
 capital = "Al-Fashir"
 add_core = DAR
 native_size = 50

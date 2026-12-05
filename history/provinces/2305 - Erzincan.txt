@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = swahili
-religion = coptic
+religion = buddhism
 capital = "Erzindjan"
 trade_goods = copper
 base_tax = 3

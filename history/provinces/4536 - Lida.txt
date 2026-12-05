@@ -1,7 +1,7 @@
 #4536 - Lida
 owner = SOM
 controller = SOM
-religion = "catholic"
+religion = "animism"
 culture = harari
 capital = "Lyda"
 trade_goods = livestock

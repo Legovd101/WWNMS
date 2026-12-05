@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = oirats
-religion = confucianism
+religion = sunni
 capital = "Ji'an"
 trade_goods = cloth
 base_tax = 4

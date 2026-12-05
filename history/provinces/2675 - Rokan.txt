@@ -2,7 +2,7 @@
 owner = GRE
 controller = GRE
 culture = cappadocian_greek
-religion = sunni
+religion = hellenic_pagan
 capital = "Rokan"
 trade_goods = fish
 base_tax = 3

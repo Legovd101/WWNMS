@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = javanese
-religion = catholic
+religion = buddhism
 capital = "Bács"
 trade_goods = livestock
 base_tax = 2

@@ -1,6 +1,6 @@
 #1063 - Sayan
 culture = apache
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Sayan"
 trade_goods = unknown
 base_tax = 1

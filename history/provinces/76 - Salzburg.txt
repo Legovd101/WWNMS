@@ -2,7 +2,7 @@
 owner = TIB
 controller = TIB
 culture = tibetan
-religion = catholic
+religion = vajrayana
 capital = "Salzburg"
 trade_goods = salt
 hre = yes

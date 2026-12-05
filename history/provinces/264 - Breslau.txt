@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = pueblo
-religion = catholic
+religion = totemism
 capital = "Breslau"
 trade_goods = cloth
 hre = yes

@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = aramaic
-religion = confucianism
+religion = sunni
 capital = "Shangqiu"
 trade_goods = cloth
 base_tax = 5

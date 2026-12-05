@@ -1,6 +1,6 @@
 #1037 - Nizhe-Kolymsk
 culture = persian
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Omolon"
 trade_goods = unknown
 base_tax = 1

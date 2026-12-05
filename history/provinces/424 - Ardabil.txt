@@ -2,7 +2,7 @@
 owner = MIS
 controller = MIS
 culture = cara
-religion = shiite
+religion = buddhism
 capital = "Ardabil"
 trade_goods = dyes
 base_tax = 3

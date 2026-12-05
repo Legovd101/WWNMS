@@ -2,7 +2,7 @@
 owner = IRE
 controller = IRE
 culture = irish
-religion = sunni
+religion = zun_pagan
 capital = "Nasirpur"
 trade_goods = cotton
 base_tax = 3

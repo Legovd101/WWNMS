@@ -1,7 +1,7 @@
 #77 - Heidelberg
 capital = "Heidelberg"
 culture = chihan
-religion = catholic
+religion = confucianism
 trade_goods = wine
 owner = MIN
 base_tax = 5

@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = frisian
-religion = sunni
+religion = germanic_pagan
 capital = "Zabid"
 trade_goods = coffee
 base_tax = 3

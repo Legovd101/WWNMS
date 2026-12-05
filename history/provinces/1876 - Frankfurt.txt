@@ -1,7 +1,7 @@
 # 1876 - Frankfurt
 capital = "Frankfurt"
 culture = chihan
-religion = catholic
+religion = confucianism
 trade_goods = paper
 owner = MIN
 base_tax = 7

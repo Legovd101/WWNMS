@@ -2,7 +2,7 @@
 owner = CHD
 controller = CHD
 culture = jharkhandi
-religion = orthodox
+religion = vajrayana
 base_tax = 4
 base_production = 4
 trade_goods = livestock

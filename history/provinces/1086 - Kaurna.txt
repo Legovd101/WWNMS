@@ -2,7 +2,7 @@
 owner = CRI
 controller = CRI
 culture = astrakhani
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Kaurna"
 trade_goods = fish
 is_city = yes

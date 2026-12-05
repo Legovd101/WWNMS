@@ -1,6 +1,6 @@
 #2446 - Chara
 culture = navajo
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Chara"
 trade_goods = unknown
 base_tax = 3

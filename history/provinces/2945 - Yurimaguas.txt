@@ -1,6 +1,6 @@
 # - Yurimaguas
 culture = samoyed
-religion = animism
+religion = suomi_pagan
 capital = "Yurimaguas"
 trade_goods = unknown
 base_tax = 1

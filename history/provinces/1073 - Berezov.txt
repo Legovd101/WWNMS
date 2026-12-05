@@ -1,6 +1,6 @@
 #1073 - Berezov
 culture = lipan
-religion = tengri_pagan_reformed#Sami Shamanism
+religion = totemism#Sami Shamanism
 capital = "Berezov"
 trade_goods = unknown
 base_tax = 1

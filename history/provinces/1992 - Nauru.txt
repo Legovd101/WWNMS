@@ -1,6 +1,6 @@
 #1992 - Nauru
 culture = siberian
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Yaren"
 trade_goods = unknown
 base_tax = 1

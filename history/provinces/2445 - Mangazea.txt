@@ -1,6 +1,6 @@
 #2445 - Mangazea
 culture = lipan
-religion = tengri_pagan_reformed#Sami Shamanism
+religion = totemism#Sami Shamanism
 capital = "Mangazea"
 trade_goods = fur
 base_tax = 3

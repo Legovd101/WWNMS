@@ -1,6 +1,6 @@
 #2432 - Chulym
 culture = apache
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Igarka"
 trade_goods = unknown
 base_tax = 1

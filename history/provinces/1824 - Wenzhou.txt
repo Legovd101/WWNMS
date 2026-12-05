@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = turkmeni
-religion = confucianism
+religion = ibadi
 capital = "Wenzhou"
 trade_goods = chinaware
 base_tax = 3

@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = guajiro
-religion = sunni
+religion = buddhism
 capital = "Karahisar"
 trade_goods = livestock
 base_tax = 2

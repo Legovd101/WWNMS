@@ -2,7 +2,7 @@
 owner = SEN
 controller = SEN
 culture = susquehannock
-religion = sunni
+religion = animism
 capital = "Biram"
 trade_goods = dyes
 base_tax = 2

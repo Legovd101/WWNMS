@@ -2,7 +2,7 @@
 owner = AYU
 controller = AYU
 culture = northern_thai
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Katsekera"
 is_city = yes
 base_manpower = 2

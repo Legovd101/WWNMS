@@ -2,7 +2,7 @@
 owner = MAL
 controller = MAL
 culture = mali
-religion = hinduism
+religion = shiite
 capital = "Kauthara"
 trade_goods = incense
 base_tax = 4

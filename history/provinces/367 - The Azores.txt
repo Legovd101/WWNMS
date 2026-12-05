@@ -1,6 +1,6 @@
 #367 - The Azores
 culture = jukun
-religion = animism
+religion = jewish
 capital = "The Azores"
 trade_goods = fish
 base_tax = 3

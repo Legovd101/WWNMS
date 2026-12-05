@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = carib
-religion = sunni
+religion = buddhism
 capital = "Bursa"
 trade_goods = silk
 base_tax = 5

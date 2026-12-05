@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = sumatran
-religion = catholic
+religion = vajrayana
 capital = "Trencin"
 trade_goods = iron
 base_tax = 2

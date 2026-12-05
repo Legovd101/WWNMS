@@ -2,7 +2,7 @@
 owner = SCA
 controller = SCA
 culture = finnish#Malagasy
-religion = shamanism#Fetishism
+religion = norse_pagan_reformed#Fetishism
 capital = "Majunga"
 trade_goods = slaves
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = prussian
-religion = sunni
+religion = germanic_pagan
 capital = "Las Khorey"
 trade_goods = incense
 is_city = yes

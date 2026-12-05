@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = kirgiz
-religion = confucianism
+religion = sunni
 capital = "Chongqing"
 trade_goods = spices
 base_tax = 8

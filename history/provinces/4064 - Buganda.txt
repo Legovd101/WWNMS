@@ -2,7 +2,7 @@
 owner = MAY
 controller = MAY
 culture = chontales
-religion = shamanism#Fetishism
+religion = mesoamerican_religion#Fetishism
 capital = "Kitala"#Should really change with each monarch
 trade_goods = salt
 base_tax = 4

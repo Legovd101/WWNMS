@@ -2,7 +2,7 @@
 culture = ingrian
 discovered_by = south_american
 discovered_by = MCA
-religion = animism
+religion = suomi_pagan
 capital = "Magangué"
 trade_goods = unknown
 base_tax = 1

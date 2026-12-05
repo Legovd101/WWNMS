@@ -2,7 +2,7 @@
 owner = MAK
 controller = MAK
 culture = beja
-religion = catholic
+religion = vajrayana
 hre = yes
 base_tax = 5
 base_production = 5

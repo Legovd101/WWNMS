@@ -1,6 +1,6 @@
 #803 - Moxos
 culture = buryat
-religion = animism
+religion = wakan
 capital = "Moxos"
 trade_goods = unknown
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = RWA
 controller = RWA
 culture = ganda
-religion = hinduism
+religion = zun_pagan
 capital = "Honnavara"
 trade_goods = spices
 base_tax = 2

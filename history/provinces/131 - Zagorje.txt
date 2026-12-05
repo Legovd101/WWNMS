@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = acehnese
-religion = catholic
+religion = vajrayana
 capital = "Zagreb"
 trade_goods = cloth
 base_tax = 3

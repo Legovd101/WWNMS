@@ -2,7 +2,7 @@
 owner = SOM
 controller = SOM
 culture = afar
-religion = catholic
+religion = animism
 capital = "Varniai"
 trade_goods = livestock
 base_tax = 2

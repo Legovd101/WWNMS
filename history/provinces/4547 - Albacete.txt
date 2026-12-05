@@ -2,7 +2,7 @@
 owner = KON# Juan II of Castille
 controller = KON
 culture = kongolese
-religion = catholic
+religion = jewish
 base_tax = 2
 base_production = 2
 trade_goods = grain

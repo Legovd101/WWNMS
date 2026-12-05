@@ -2,7 +2,7 @@
 owner = MAK
 controller = MAK
 culture = acholi
-religion = catholic
+religion = vajrayana
 hre = yes
 base_tax = 6
 base_production = 6

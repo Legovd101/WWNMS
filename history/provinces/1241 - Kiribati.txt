@@ -1,6 +1,6 @@
 #1241 - Kiribati
 culture = siberian
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Kiribati"
 trade_goods = unknown
 base_tax = 1

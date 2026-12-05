@@ -1,6 +1,6 @@
 #1068 - Pegaya Orda
 culture = lipan
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Ket"
 trade_goods = unknown
 base_tax = 1

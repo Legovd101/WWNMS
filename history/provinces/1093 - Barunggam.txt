@@ -1,6 +1,6 @@
 #1093 - Barunggam
 culture = kazani
-religion = dreamtime
+religion = tengri_pagan_reformed
 trade_goods = unknown
 capital = "Barunggam"
 base_tax = 1

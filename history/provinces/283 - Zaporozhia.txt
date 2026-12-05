@@ -2,7 +2,7 @@
 owner = CHD
 controller = CHD
 culture = gondi
-religion = sunni
+religion = mahayana
 base_tax = 1
 base_production = 1
 trade_goods = livestock

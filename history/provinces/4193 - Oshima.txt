@@ -1,6 +1,6 @@
 #4193 - Oshima
 culture = kurdish
-religion = shinto
+religion = zoroastrian
 capital = "Katsuyama"
 trade_goods = fish
 base_tax = 1

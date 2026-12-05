@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = cham
-religion = catholic
+religion = manichean
 capital = "Temesvár"
 trade_goods = wool
 base_tax = 3

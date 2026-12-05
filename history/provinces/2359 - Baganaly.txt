@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 culture = pequot
-religion = sunni
+religion = totemism
 capital = "Baganaly"
 trade_goods = grain
 base_tax = 1

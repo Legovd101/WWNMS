@@ -2,7 +2,7 @@
 owner = CYA
 controller = CYA
 culture = chachapoyan
-religion = hinduism
+religion = zun_pagan
 capital = "Wairagarh"
 trade_goods = cotton
 base_tax = 3

@@ -2,7 +2,7 @@
 owner = ZIM
 controller = ZIM
 culture = shona
-religion = vajrayana
+religion = sunni
 capital = "Boduna"
 trade_goods = iron
 base_tax = 3

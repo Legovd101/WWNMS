@@ -2,7 +2,7 @@
 owner = PER
 controller = PER
 culture = azerbaijani
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Deren"
 trade_goods = fur
 base_tax = 4

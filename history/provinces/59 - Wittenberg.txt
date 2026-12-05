@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = piman
-religion = catholic
+religion = totemism
 capital = "Wittenberg"
 trade_goods = wool
 hre = yes

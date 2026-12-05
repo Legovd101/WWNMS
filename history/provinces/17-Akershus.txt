@@ -2,7 +2,7 @@
 owner = HDA
 controller = HDA
 culture = athabascan
-religion = catholic
+religion = totemism
 base_tax = 3
 base_production = 3
 trade_goods = fish

@@ -1,6 +1,6 @@
 #2439 - Zasjiversk
 culture = persian
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Zasjiversk"
 trade_goods = unknown
 base_tax = 1

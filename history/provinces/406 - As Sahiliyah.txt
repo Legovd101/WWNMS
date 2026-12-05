@@ -2,7 +2,7 @@
 owner = SMI
 controller = SMI
 culture = al_iraqiya_arabic
-religion = sunni
+religion = buddhism
 capital = "Sahiliyah"
 trade_goods = livestock
 base_tax = 2

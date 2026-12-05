@@ -1,6 +1,6 @@
 #1780 - Komi
 culture = mescalero
-religion = tengri_pagan_reformed#Sami Shamanism
+religion = totemism#Sami Shamanism
 base_tax = 2
 base_production = 2
 trade_goods = fur

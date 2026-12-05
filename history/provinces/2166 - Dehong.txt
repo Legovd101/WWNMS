@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = khalkha
-religion = buddhism
+religion = tengri_pagan_reformed
 capital = "Dehong"
 trade_goods = tropical_wood
 base_tax = 1

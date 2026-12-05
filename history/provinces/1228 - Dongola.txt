@@ -1,6 +1,6 @@
 #1228 - Dongola
 culture = pommeranian
-religion = shiite
+religion = germanic_pagan
 capital = "Dunqula"
 owner = GER
 controller = GER
