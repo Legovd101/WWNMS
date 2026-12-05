@@ -1,7 +1,7 @@
 #1019 - Harima
 owner = AZT
 controller = AZT
-culture = matlatzinca
+culture = totonac
 religion = shinto
 capital = "Himeji"
 trade_goods = grain

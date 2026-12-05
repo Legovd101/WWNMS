@@ -1,5 +1,5 @@
 #962 - Unami
-culture = yorumba
+culture = fon
 religion = shamanism
 capital = "Unami"
 trade_goods = unknown

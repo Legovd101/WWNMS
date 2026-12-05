@@ -1,5 +1,5 @@
 # No previous file for Seri
-culture = lombard
+culture = dalmatian
 religion = catholic
 capital = "Seri"
 trade_goods = unknown
@@ -11,7 +11,8 @@ native_ferocity = 1
 native_hostileness = 2
 discovered_by = north_american
 discovered_by = mesoamerican
-is_city = no
-add_core = ITA
-owner = ITA
-controller = ITA
+is_city = yes
+owner = DAL
+controller = DAL
+add_core = DAL
+hre = yes

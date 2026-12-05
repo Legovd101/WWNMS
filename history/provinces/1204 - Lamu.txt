@@ -1,7 +1,7 @@
 #1204 - Lamu
 owner = SCA
 controller = SCA
-culture = icelandic
+culture = norwegian
 religion = sunni
 capital = "Lamu"
 is_city = yes

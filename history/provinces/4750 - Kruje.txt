@@ -1,7 +1,7 @@
 # 4750 - Krujë, Tirana, central Albania
 owner = MPC
 controller = MPC
-culture = huarpe
+culture = mapuche
 religion = orthodox
 capital = "Krujë"
 trade_goods = wool

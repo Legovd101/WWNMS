@@ -1,7 +1,7 @@
 #336 - Tlemcen
 owner = KON
 controller = KON
-culture = jukun
+culture = yaka
 religion = sunni
 capital = "Tlemcen"
 trade_goods = cloth

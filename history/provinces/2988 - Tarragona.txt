@@ -2,7 +2,7 @@
 owner = KON#Alfons V of Aragon
 controller = KON
 add_core = CAT
-culture = yaka
+culture = mbundu
 religion = catholic
 base_tax = 3
 base_production = 2

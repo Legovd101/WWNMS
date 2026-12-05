@@ -1,7 +1,7 @@
 # 2193 - Govi
 owner = ARB
 controller = ARB
-culture = bedouin_arabic
+culture = hejazi_culture
 religion = tengri_pagan_reformed
 capital = "Govi"
 trade_goods = livestock

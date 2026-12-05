@@ -4,7 +4,6 @@ capital = "Durlach"
 is_city = yes
 culture = chihan
 religion = catholic
-hre = yes
 base_tax = 3
 base_production = 3
 base_manpower = 2

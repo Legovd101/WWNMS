@@ -1,9 +1,8 @@
 #44 - Hamburg
 owner = ZNI
 controller = ZNI
-culture = piman
+culture = kiowa
 religion = catholic
-hre = yes
 base_tax = 7
 base_production = 7
 trade_goods = fish

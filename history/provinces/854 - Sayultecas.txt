@@ -16,3 +16,4 @@ discovered_by = mesoamerican
 extra_cost = 8
 center_of_trade = 1
 add_core = DLH
+hre = yes

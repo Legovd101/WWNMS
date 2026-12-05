@@ -1,7 +1,7 @@
 # - Kasdir
 owner = KON
 controller = KON
-culture = jukun
+culture = yaka
 religion = sunni
 capital = "Kasdir"
 trade_goods = livestock

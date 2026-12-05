@@ -1,7 +1,7 @@
 #348 - Sus
 owner = KON
 controller = KON
-culture = jukun
+culture = luba
 religion = sunni
 capital = "Taroudant"
 trade_goods = sugar

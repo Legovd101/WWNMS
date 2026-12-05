@@ -1,7 +1,7 @@
 #467 - Borisoglebsk
 owner = GBR
 controller = GBR
-culture = english
+culture = scottish
 religion = sunni
 capital = "Borisoglebsk"
 trade_goods = livestock

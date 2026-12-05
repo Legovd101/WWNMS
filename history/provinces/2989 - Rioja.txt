@@ -1,7 +1,7 @@
 # - Rioja
 owner = KON#Juan II of Castille
 controller = KON
-culture = mbangala
+culture = lunda
 religion = catholic
 base_tax = 2
 base_production = 2

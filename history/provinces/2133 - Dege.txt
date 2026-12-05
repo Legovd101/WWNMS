@@ -1,7 +1,7 @@
 # 2133 - Dege
 owner = HAW
 controller = HAW
-culture = papuan
+culture = melanesian
 religion = vajrayana
 capital = "Dege"
 trade_goods = wool

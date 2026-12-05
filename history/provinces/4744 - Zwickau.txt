@@ -3,7 +3,6 @@ owner = ZNI
 controller = ZNI
 culture = pueblo
 religion = catholic
-hre = yes
 base_tax = 2
 base_production = 3
 trade_goods = cloth

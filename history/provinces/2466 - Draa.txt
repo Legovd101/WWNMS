@@ -1,7 +1,7 @@
 # - Draa
 owner = KON
 controller = KON
-culture = jukun
+culture = luba
 religion = sunni
 capital = "Tagmadert"
 trade_goods = spices#Dates

@@ -1,7 +1,7 @@
 # 2141 - Xuzhou
 owner = ARB
 controller = ARB
-culture = aramaic
+culture = al_misr_arabic
 religion = confucianism
 capital = "Xuzhou"
 trade_goods = iron

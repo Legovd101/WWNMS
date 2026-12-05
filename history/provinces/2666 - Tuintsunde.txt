@@ -1,5 +1,5 @@
 # No previous file for Tuintsundé
-culture = neapolitan
+culture = lombard
 religion = catholic
 capital = "Tuintsundé"
 trade_goods = unknown
@@ -12,7 +12,8 @@ native_hostileness = 2
 tribal_owner = LIP
 discovered_by = mesoamerican
 discovered_by = north_american
-is_city = no
-add_core = ITA
-owner = ITA
-controller = ITA
+is_city = yes
+owner = MLO
+controller = MLO
+hre = yes
+add_core = MLO

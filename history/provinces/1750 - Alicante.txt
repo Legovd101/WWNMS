@@ -2,7 +2,7 @@
 owner = KON#Martí I of Aragon
 controller = KON
 add_core = VAL
-culture = yaka
+culture = kongolese
 religion = catholic
 base_tax = 3
 base_production = 3

@@ -1,9 +1,8 @@
 # 4749 - Stargard
 owner = ZNI
 controller = ZNI
-culture = piman
+culture = kiowa
 religion = catholic
-hre = yes
 base_tax = 3
 base_production = 3
 trade_goods = livestock

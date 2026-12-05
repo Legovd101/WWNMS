@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 capital = "Osterode"
-culture = shoshone
+culture = piman
 religion = catholic
 trade_goods = naval_supplies
 base_tax = 2

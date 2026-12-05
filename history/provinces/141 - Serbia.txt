@@ -1,7 +1,7 @@
 #141 - Serbia
 owner = MPC
 controller = MPC
-culture = het
+culture = huarpe
 religion = orthodox
 capital = "Smederevo"
 trade_goods = grain

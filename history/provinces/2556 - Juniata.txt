@@ -1,5 +1,5 @@
 # No previous file for Juniata
-culture = fon
+culture = dagomba
 religion = shamanism
 capital = "Juniata"
 trade_goods = unknown

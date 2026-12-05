@@ -1,7 +1,7 @@
 # 2116 - Ih Huree
 owner = ARB
 controller = ARB
-culture = turkish
+culture = mahri_culture
 religion = tengri_pagan_reformed
 capital = "Ih Huree"
 trade_goods = fur

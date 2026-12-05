@@ -1,7 +1,7 @@
 #1202 - Mombasa
-owner = SCA
-controller = SCA
-culture = icelandic
+owner = SWE
+controller = SWE
+culture = swedish
 religion = sunni
 capital = "Mombasa"
 is_city = yes
@@ -16,4 +16,4 @@ discovered_by = ottoman
 discovered_by = central_african
 extra_cost = 16
 center_of_trade = 2
-add_core = SCA
+add_core = SWE

@@ -2,7 +2,7 @@
 owner = KON#Enrique III of Castille
 controller = KON
 add_core = ASU
-culture = mbangala
+culture = kuba
 religion = catholic
 base_tax = 3
 base_production = 3

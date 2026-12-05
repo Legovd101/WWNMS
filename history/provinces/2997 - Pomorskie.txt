@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 capital = "Tuchel"
-culture = shoshone
+culture = piman
 religion = catholic
 trade_goods = grain
 base_tax = 3

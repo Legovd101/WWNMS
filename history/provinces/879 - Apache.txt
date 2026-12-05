@@ -1,8 +1,8 @@
 #879 - Apache
-owner = ITA
-controller = ITA
+owner = URB
+controller = URB
 is_city = yes
-culture = lombard
+culture = umbrian
 religion = catholic
 capital = "Apache"
 trade_goods = salt
@@ -13,4 +13,5 @@ native_size = 5
 native_ferocity = 2
 native_hostileness = 5
 discovered_by = north_american
-add_core = ITA
+add_core = URB
+hre = yes

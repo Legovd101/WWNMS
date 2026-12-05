@@ -1,7 +1,7 @@
 #308 - Yaroslavl
 owner = GBR
 controller = GBR
-culture = scottish
+culture = welsh
 religion = orthodox
 base_tax = 4
 base_production = 4

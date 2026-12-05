@@ -1,9 +1,8 @@
 #4141 - Ditmarschen
 owner = ZNI
 controller = ZNI
-culture = piman
+culture = kiowa
 religion = catholic
-hre = yes
 base_tax = 2
 base_production = 3
 trade_goods = grain

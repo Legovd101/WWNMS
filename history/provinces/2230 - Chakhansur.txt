@@ -1,7 +1,7 @@
 #2230 - Chakansur
 owner = SPA
 controller = SPA
-culture = castillian
+culture = galician
 religion = sunni
 capital = "Chakansur"
 trade_goods = livestock

@@ -14,3 +14,4 @@ is_city = yes
 add_core = LOU
 owner = LOU
 controller = LOU
+hre = yes

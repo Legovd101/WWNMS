@@ -6,7 +6,6 @@ capital = "Chotebuz"
 culture = piman
 religion = catholic
 trade_goods = livestock
-hre = yes
 base_tax = 2
 base_production = 2
 base_manpower = 1

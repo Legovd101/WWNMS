@@ -1,7 +1,7 @@
 #4253 - Pereyaslavl-Zalesskiy & Yuriev-Polskiy
 owner = GBR
 controller = GBR
-culture = scottish
+culture = welsh
 religion = orthodox
 base_tax = 3
 base_production = 3

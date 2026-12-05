@@ -1,7 +1,7 @@
 #1854 - Negev
 owner = MNQ
 controller = MNQ
-culture = aleutian
+culture = inuit
 religion = sunni
 capital = "Nablus"
 trade_goods = sugar

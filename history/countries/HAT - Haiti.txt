@@ -3,11 +3,9 @@ add_government_reform = autocracy_reform
 technology_group = western
 religion = catholic
 primary_culture = occitain
-capital = 488	# Port-Au-Prince
-
-
-1804.1.1 = {
-	monarch = {
+capital = 488# Port-Au-Prince
+1804.1.1 = { 
+	monarch = { 
 		name = "Jean-Jacques"
 		dynasty = "Dessalines"
 		adm = 3
@@ -15,3 +13,4 @@ capital = 488	# Port-Au-Prince
 		mil = 4
 	}
 }
+government_rank = 1

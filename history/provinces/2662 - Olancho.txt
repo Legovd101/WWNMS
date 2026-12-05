@@ -1,5 +1,5 @@
 # No previous file for Olancho
-culture = transylvanian
+culture = hungarian
 religion = catholic
 capital = "Olancho"
 trade_goods = unknown
@@ -10,7 +10,7 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 2
 discovered_by = mesoamerican
-is_city = no
+is_city = yes
 add_core = HUN
 owner = HUN
 controller = HUN

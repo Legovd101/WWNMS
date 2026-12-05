@@ -2,7 +2,7 @@
 owner = GBR
 controller = GBR
 capital = "Hlynov"
-culture = scottish
+culture = cornish
 religion = orthodox
 trade_goods = copper
 base_tax = 3

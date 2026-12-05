@@ -1,7 +1,7 @@
 #304 - Pensa
 owner = GBR
 controller = GBR
-culture = english
+culture = welsh
 religion = sunni
 base_tax = 3
 base_production = 3

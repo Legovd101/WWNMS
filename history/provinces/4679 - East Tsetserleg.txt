@@ -1,6 +1,6 @@
 owner = ARB
 controller = ARB
-culture = turkish
+culture = mahri_culture
 religion = tengri_pagan_reformed
 capital = "Khovsgol"
 trade_goods = fur

@@ -2,7 +2,7 @@
 owner = GBR
 controller = GBR
 capital = "Galich"
-culture = scottish
+culture = cornish
 religion = orthodox
 trade_goods = salt
 base_tax = 4

@@ -1,7 +1,7 @@
 #347 - Ifni
 owner = KON
 controller = KON
-culture = jukun
+culture = luba
 religion = sunni
 capital = "Sidi Ifni"
 trade_goods = fish

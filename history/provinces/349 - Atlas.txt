@@ -1,7 +1,7 @@
 #349 - Figuig
 owner = KON
 controller = KON
-culture = jukun
+culture = yaka
 religion = sunni
 capital = "Figuig"
 trade_goods = livestock

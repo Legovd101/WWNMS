@@ -5,7 +5,6 @@ capital = "Mons"
 is_city = yes
 culture = xibei
 religion = catholic
-hre = yes
 base_tax = 6
 base_production = 6
 trade_goods = cloth

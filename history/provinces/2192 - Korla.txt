@@ -1,7 +1,7 @@
 # 2192 - Korla
 owner = HAW
 controller = HAW
-culture = polynesian
+culture = papuan
 religion = vajrayana
 capital = "Korla"
 trade_goods = grain

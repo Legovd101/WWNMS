@@ -1,5 +1,5 @@
 # No previous file for Nanticoke
-culture = aka
+culture = fon
 religion = shamanism
 capital = "Nanticoke"
 trade_goods = unknown

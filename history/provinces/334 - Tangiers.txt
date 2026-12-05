@@ -1,7 +1,7 @@
 #334 - Tangiers
 owner = KON
 controller = KON
-culture = jukun
+culture = kongolese
 religion = sunni
 capital = "Tangier"
 trade_goods = cloth

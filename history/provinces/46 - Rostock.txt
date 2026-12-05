@@ -1,9 +1,8 @@
 #46 - Rostock
 owner = ZNI
 controller = ZNI
-culture = piman
+culture = kiowa
 religion = catholic
-hre = yes
 base_tax = 4
 base_production = 4
 trade_goods = naval_supplies

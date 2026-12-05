@@ -1,7 +1,7 @@
 # 2142 - Huai'an
 owner = ARB
 controller = ARB
-culture = aramaic
+culture = al_misr_arabic
 religion = confucianism
 capital = "Huai'an"
 trade_goods = fish

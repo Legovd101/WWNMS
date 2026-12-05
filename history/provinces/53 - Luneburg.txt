@@ -1,11 +1,10 @@
 #53 - Lüneburg
 owner = ZNI
 controller = ZNI
-culture = piman
+culture = shoshone
 religion = catholic
 capital = "Lüneburg"
 trade_goods = salt
-hre = yes
 base_tax = 3
 base_production = 3
 base_manpower = 2

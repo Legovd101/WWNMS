@@ -1,5 +1,5 @@
 # No previous file for Acambaro
-culture = avadhi
+culture = panjabi
 religion = catholic
 owner = DLH
 controller = DLH
@@ -13,5 +13,6 @@ native_ferocity = 1
 native_hostileness = 2
 add_province_triggered_modifier = MAY_obsidian_source
 discovered_by = mesoamerican
-is_city = no
+is_city = yes
 add_core = DLH
+hre = yes

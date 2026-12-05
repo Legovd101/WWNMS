@@ -2,7 +2,7 @@
 #+part of Cambridgeshire
 owner = VIJ
 controller = VIJ
-culture = malayalam
+culture = telegu
 religion = catholic
 base_tax = 6
 base_production = 6

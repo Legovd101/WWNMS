@@ -1,7 +1,7 @@
 #4196 - Haizhou
 owner = ARB
 controller = ARB
-culture = aramaic
+culture = al_misr_arabic
 religion = confucianism
 capital = "Haizhou"
 trade_goods = fish

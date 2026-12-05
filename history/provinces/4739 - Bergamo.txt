@@ -3,7 +3,6 @@ owner = MAK
 controller = MAK
 culture = beja
 religion = catholic
-hre = yes
 base_tax = 4
 base_production = 3
 trade_goods = cloth

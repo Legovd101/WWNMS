@@ -1,7 +1,7 @@
 #852 - Mexico
 owner = DLH
 controller = DLH
-culture = kashmiri
+culture = kanauji
 religion = catholic
 capital = "Tenochtitlan"
 trade_goods = gold
@@ -15,4 +15,5 @@ discovered_by = ZAP
 extra_cost = 8
 center_of_trade = 1
 add_core = DLH
+hre = yes
 fort_15th = yes

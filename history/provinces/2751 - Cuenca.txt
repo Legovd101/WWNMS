@@ -1,7 +1,7 @@
 #2751 - Cuenca
 owner = KON#Juan II of Castille
 controller = KON
-culture = lunda
+culture = mbundu
 religion = catholic
 base_tax = 4
 base_production = 4

@@ -1,7 +1,7 @@
 #1820 - Awa
 owner = AZT
 controller = AZT
-culture = matlatzinca
+culture = totonac
 religion = shinto
 capital = "Tokushima"
 trade_goods = fish

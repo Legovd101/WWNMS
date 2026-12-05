@@ -4,7 +4,6 @@ capital = "Zhorelec"
 is_city = yes
 culture = pueblo
 religion = catholic
-hre = yes
 base_tax = 2
 base_production = 2
 trade_goods = livestock

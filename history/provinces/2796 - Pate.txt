@@ -1,7 +1,7 @@
 #2796 - Pate
 owner = SCA
 controller = SCA
-culture = icelandic
+culture = norwegian
 religion = sunni
 capital = "Siyu"
 is_city = yes

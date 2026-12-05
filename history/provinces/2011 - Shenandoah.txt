@@ -1,5 +1,5 @@
 #2011 - Shenandoah
-culture = dagomba
+culture = aka
 religion = shamanism
 capital = "Manahoac"
 trade_goods = unknown

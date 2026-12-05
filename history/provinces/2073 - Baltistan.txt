@@ -1,7 +1,7 @@
 #2073 - Baltistan
 owner = HAW
 controller = HAW
-culture = polynesian#Dardic/Shina and Balti
+culture = papuan#Dardic/Shina and Balti
 religion = buddhism
 capital = "Skardu"
 trade_goods = wool

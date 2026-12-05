@@ -1,7 +1,7 @@
 #337 - Oran
 owner = KON
 controller = KON
-culture = jukun
+culture = yaka
 religion = sunni
 capital = "Oran"
 trade_goods = cloth

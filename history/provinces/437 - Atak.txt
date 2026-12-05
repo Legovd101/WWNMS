@@ -1,7 +1,7 @@
 #437 - Atak
 owner = SPA
 controller = SPA
-culture = andalucian
+culture = catalan
 religion = sunni
 capital = "Nisa"
 trade_goods = livestock

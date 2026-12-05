@@ -1,7 +1,7 @@
 #2422 - Veda-Suvar
 owner = GBR
 controller = GBR
-culture = scottish
+culture = cornish
 religion = sunni
 capital = "Veda-Suvar"
 trade_goods = grain

@@ -1,7 +1,7 @@
 #4519 - Damxung
 owner = HAW
 controller = HAW
-culture = papuan
+culture = polynesian
 religion = vajrayana
 capital = "Damxung"
 trade_goods = wool

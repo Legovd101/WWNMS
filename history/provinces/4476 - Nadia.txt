@@ -1,7 +1,7 @@
 #4476 - Nadia
 owner = SER
 controller = SER
-culture = croatian
+culture = serbian
 religion = hinduism
 capital = "Nadia"
 trade_goods = silk

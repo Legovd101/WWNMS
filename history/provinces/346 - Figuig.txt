@@ -1,7 +1,7 @@
 #346 - Tafilalt
 owner = KON
 controller = KON
-culture = jukun
+culture = luba
 religion = sunni
 capital = "Tafilalt"
 trade_goods = gold

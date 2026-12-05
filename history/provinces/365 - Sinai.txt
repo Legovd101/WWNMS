@@ -1,7 +1,7 @@
 #365 - Sinai
 owner = MNQ
 controller = MNQ
-culture = aleutian
+culture = inuit
 religion = sunni
 capital = "At Tur"
 trade_goods = gems#Turquoise

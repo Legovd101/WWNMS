@@ -1,7 +1,7 @@
 # - Saoura
 owner = KON
 controller = KON
-culture = jukun
+culture = luba
 religion = sunni
 capital = "Oulad Mhedi"
 trade_goods = livestock

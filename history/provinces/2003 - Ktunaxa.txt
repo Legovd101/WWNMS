@@ -1,5 +1,5 @@
 #2003 - Ktunaxa
-culture = russian
+culture = novgorodian
 religion = orthodox
 capital = "Ktunaxa"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 # 2123 - Qakilik
 owner = HAW
 controller = HAW
-culture = polynesian
+culture = papuan
 religion = vajrayana
 capital = "Qakilik"
 trade_goods = livestock

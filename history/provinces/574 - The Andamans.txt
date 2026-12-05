@@ -1,5 +1,5 @@
 #574 - The Andamans (and Nicobars)
-culture = cappadocian_greek#closest we can get without making a new culture
+culture = greek#closest we can get without making a new culture
 religion = animism
 capital = "The Andamans"
 trade_goods = unknown

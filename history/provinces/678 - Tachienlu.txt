@@ -1,7 +1,7 @@
 #678 - Kham
 owner = HAW
 controller = HAW
-culture = maori
+culture = melanesian
 religion = vajrayana
 capital = "Tachienlu"
 trade_goods = tea

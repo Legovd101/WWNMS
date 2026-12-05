@@ -1,5 +1,5 @@
 # No previous file for Sawokli
-culture = paman
+culture = gamilaraay
 religion = dreamtime
 capital = "Sawokli"
 trade_goods = unknown

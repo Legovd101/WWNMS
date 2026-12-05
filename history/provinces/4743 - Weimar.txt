@@ -1,9 +1,8 @@
 # 4743 - Weimar
 owner = ZNI
 controller = ZNI
-culture = pueblo
+culture = shoshone
 religion = catholic
-hre = yes
 base_tax = 3
 base_production = 3
 trade_goods = grain

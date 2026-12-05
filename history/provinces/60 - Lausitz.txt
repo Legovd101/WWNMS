@@ -6,7 +6,6 @@ capital = "Budyšín"
 culture = pueblo
 religion = catholic
 trade_goods = cloth
-hre = yes
 base_tax = 2
 base_production = 2
 base_manpower = 1

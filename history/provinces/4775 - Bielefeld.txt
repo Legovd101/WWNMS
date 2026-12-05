@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 add_core = LPP
-culture = kiowa
+culture = shoshone
 religion = catholic
 trade_goods = cloth#linen
 capital = "Bielefeld"
@@ -14,5 +14,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-hre = yes
 add_core = ZNI

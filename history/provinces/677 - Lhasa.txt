@@ -1,7 +1,7 @@
 #677 - Qamdo
 owner = HAW
 controller = HAW
-culture = papuan
+culture = polynesian
 religion = vajrayana
 capital = "Lhasa"
 trade_goods = cloth

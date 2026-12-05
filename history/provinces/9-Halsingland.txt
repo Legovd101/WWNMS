@@ -1,7 +1,7 @@
 #Hälsingland-Gästrikland-Medelpad, from Gävle to Näs
 owner = SAL
 controller = SAL
-culture = chinook
+culture = salish
 religion = catholic
 base_tax = 2
 base_production = 2

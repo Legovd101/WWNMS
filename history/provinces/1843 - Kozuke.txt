@@ -1,7 +1,7 @@
 #1843 - Kozuke
 owner = AZT
 controller = AZT
-culture = aztek
+culture = matlatzinca
 religion = shinto
 capital = "Mayabashi"
 trade_goods = livestock

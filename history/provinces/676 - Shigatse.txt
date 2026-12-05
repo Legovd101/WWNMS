@@ -1,7 +1,7 @@
 #676 - U-Tsang
 owner = HAW
 controller = HAW
-culture = papuan
+culture = polynesian
 religion = vajrayana
 capital = "Shigatse"
 trade_goods = incense

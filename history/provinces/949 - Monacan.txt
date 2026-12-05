@@ -1,5 +1,5 @@
 #949 - Monacan
-culture = dagomba
+culture = aka
 religion = shamanism
 capital = "Monacan"
 trade_goods = unknown

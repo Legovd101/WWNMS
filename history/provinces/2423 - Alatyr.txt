@@ -1,7 +1,7 @@
 #2423 - Alatyr
 owner = GBR
 controller = GBR
-culture = english
+culture = welsh
 religion = orthodox
 base_tax = 3
 base_production = 3

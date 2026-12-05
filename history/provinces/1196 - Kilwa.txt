@@ -1,7 +1,7 @@
 #1196 - Kilwa
-owner = SCA
-controller = SCA
-culture = scanian
+owner = SWE
+controller = SWE
+culture = swedish
 religion = sunni
 capital = "Kilwa Kisiwani"
 is_city = yes
@@ -16,4 +16,4 @@ discovered_by = ottoman
 discovered_by = central_african
 extra_cost = 8
 center_of_trade = 1
-add_core = SCA
+add_core = SWE

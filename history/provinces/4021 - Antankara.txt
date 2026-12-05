@@ -1,7 +1,7 @@
 #4021 - Antankara
-owner = SCA
-controller = SCA
-culture = finnish#Malagasy
+owner = DAN
+controller = DAN
+culture = danish#Malagasy
 religion = shamanism#Fetishism
 capital = "Ambilobe"
 trade_goods = slaves
@@ -11,4 +11,4 @@ base_manpower = 1
 is_city = yes
 add_local_autonomy = 40#Ruled by independent chiefs
 discovered_by = east_african
-add_core = SCA
+add_core = DAN

@@ -1,7 +1,7 @@
 #717 - Selenge
 owner = ARB# The Oirads united much of Mongolia
 controller = ARB
-culture = turkish
+culture = mahri_culture
 religion = tengri_pagan_reformed
 capital = "Kherlen"
 trade_goods = livestock

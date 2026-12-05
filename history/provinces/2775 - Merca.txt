@@ -1,7 +1,7 @@
 #2775 - Merca
 owner = SCA
 controller = SCA
-culture = swedish
+culture = norwegian
 religion = sunni
 capital = "Merca"
 is_city = yes

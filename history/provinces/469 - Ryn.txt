@@ -1,7 +1,7 @@
 #469 - Ryn
 owner = GBR
 controller = GBR
-culture = english
+culture = scottish
 religion = sunni
 capital = "Ryn"
 trade_goods = fish

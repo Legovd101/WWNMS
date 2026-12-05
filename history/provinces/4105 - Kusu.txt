@@ -1,6 +1,6 @@
 owner = MAY
 controller = MAY
-culture = mayan
+culture = kachin
 religion = shamanism#Fetishism
 capital = "Kusu"
 trade_goods = livestock

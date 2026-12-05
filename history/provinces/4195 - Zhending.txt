@@ -1,7 +1,7 @@
 #4195 - Zhending
 owner = ARB
 controller = ARB
-culture = al_misr_arabic
+culture = turkish
 religion = confucianism
 capital = "Zhending"
 trade_goods = grain

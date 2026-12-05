@@ -1,7 +1,7 @@
 #708 - Gansu
 owner = ARB
 controller = ARB
-culture = bedouin_arabic
+culture = hejazi_culture
 religion = confucianism
 capital = "Zhangye"
 trade_goods = livestock

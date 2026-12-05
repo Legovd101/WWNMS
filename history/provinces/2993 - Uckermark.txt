@@ -4,7 +4,6 @@ controller = ZNI
 add_core = STE
 culture = piman
 religion = catholic
-hre = yes
 base_tax = 4
 base_production = 3
 trade_goods = cloth

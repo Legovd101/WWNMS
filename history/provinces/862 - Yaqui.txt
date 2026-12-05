@@ -1,8 +1,8 @@
 #862 - Yaqui
-owner = ITA
-controller = ITA
+owner = DAL
+controller = DAL
 is_city = yes
-culture = lombard
+culture = dalmatian
 religion = catholic
 capital = "Yaqui"
 trade_goods = unknown
@@ -14,4 +14,5 @@ native_ferocity = 1
 native_hostileness = 5
 discovered_by = north_american
 discovered_by = mesoamerican
-add_core = ITA
+add_core = DAL
+hre = yes

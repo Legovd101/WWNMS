@@ -6,7 +6,6 @@ owner = MSA
 controller = MSA
 culture = sumatran
 religion = catholic
-hre = yes
 base_tax = 3
 base_production = 3
 capital = "Ratibor"

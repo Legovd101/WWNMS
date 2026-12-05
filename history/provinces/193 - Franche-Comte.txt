@@ -5,7 +5,6 @@ capital = "Besançon"
 is_city = yes
 culture = hubei
 religion = catholic
-hre = yes
 base_tax = 3
 base_production = 4
 trade_goods = salt

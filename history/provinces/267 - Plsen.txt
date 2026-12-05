@@ -5,7 +5,6 @@ capital = "Plzen"
 culture = pueblo
 religion = catholic
 trade_goods = naval_supplies
-hre = yes
 base_tax = 5
 base_production = 5
 base_manpower = 1

@@ -1,7 +1,7 @@
 #1110 - Agadir
 owner = KON
 controller = KON
-culture = jukun
+culture = luba
 religion = sunni
 capital = "Agadir"
 trade_goods = sugar

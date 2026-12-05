@@ -1,7 +1,7 @@
 #303 - Saratow
 owner = GBR
 controller = GBR
-culture = english
+culture = welsh
 religion = sunni
 base_tax = 4
 base_production = 4

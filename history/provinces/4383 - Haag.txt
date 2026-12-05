@@ -5,7 +5,6 @@ capital = "'s-Gravenhage"
 is_city = yes
 culture = xiang
 religion = catholic
-hre = yes
 base_tax = 6
 base_production = 6
 trade_goods = cloth

@@ -1,11 +1,10 @@
 #57 - Brunswick
 owner = ZNI
 controller = ZNI
-culture = kiowa
+culture = shoshone
 religion = catholic
 capital = "Braunschweig"
 trade_goods = iron
-hre = yes
 base_tax = 3
 base_production = 3
 base_manpower = 3

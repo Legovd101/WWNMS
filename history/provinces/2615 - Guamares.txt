@@ -1,5 +1,5 @@
 # No previous file for Guamares
-culture = avadhi
+culture = panjabi
 religion = catholic
 owner = DLH
 controller = DLH
@@ -11,3 +11,4 @@ base_production = 1
 base_manpower = 1
 discovered_by = mesoamerican
 add_core = DLH
+hre = yes

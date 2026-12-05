@@ -1,7 +1,7 @@
 #2447 - Mantrega
 owner = GBR
 controller = GBR
-culture = cornish
+culture = english
 religion = orthodox
 base_tax = 2
 base_production = 2

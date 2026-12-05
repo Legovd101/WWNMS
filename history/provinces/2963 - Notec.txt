@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 capital = "Naklo"
-culture = shoshone
+culture = piman
 religion = catholic
 trade_goods = livestock
 base_tax = 1

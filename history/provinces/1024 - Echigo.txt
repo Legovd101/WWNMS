@@ -1,7 +1,7 @@
 #1024 - Echigo
 owner = AZT
 controller = AZT
-culture = totonac
+culture = purepecha
 religion = shinto
 capital = "Naoetsu"
 trade_goods = grain

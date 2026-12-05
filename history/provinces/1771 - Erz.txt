@@ -5,7 +5,6 @@ capital = "Litomerice"
 culture = pueblo
 religion = catholic
 trade_goods = glass
-hre = yes
 base_tax = 4
 base_production = 5
 base_manpower = 2

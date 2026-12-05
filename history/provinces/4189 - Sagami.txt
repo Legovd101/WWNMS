@@ -1,7 +1,7 @@
 #4189 - Sagami
 owner = AZT
 controller = AZT
-culture = aztek
+culture = matlatzinca
 religion = shinto
 capital = "Kamakura"
 trade_goods = iron

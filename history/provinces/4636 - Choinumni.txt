@@ -1,7 +1,7 @@
 # No previous file for Choinumni
-owner = ITA
-controller = ITA
-culture = romagnan
+owner = NAP
+controller = NAP
+culture = neapolitan
 religion = catholic
 capital = "Choinumni"
 trade_goods = grain
@@ -13,4 +13,5 @@ native_size = 6
 native_ferocity = 2
 native_hostileness = 8
 discovered_by = north_american
-add_core = ITA
+add_core = NAP
+hre = yes

@@ -5,7 +5,6 @@ capital = "Brno"
 culture = yi
 religion = hussite
 trade_goods = wine
-hre = yes
 base_tax = 3
 base_production = 3
 base_manpower = 2

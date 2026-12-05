@@ -1,7 +1,7 @@
 #1023 - Echizen
 owner = AZT
 controller = AZT
-culture = totonac
+culture = aztek
 religion = shinto
 capital = "Takefu"
 trade_goods = paper

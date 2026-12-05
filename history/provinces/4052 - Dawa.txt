@@ -1,5 +1,5 @@
 #4052 - Dawa
-culture = norwegian
+culture = karelian
 religion = sunni
 capital = "Dawa"
 native_size = 40
@@ -11,6 +11,6 @@ base_production = 1
 base_manpower = 1
 discovered_by = east_african
 is_city = no
-add_core = SCA
-owner = SCA
-controller = SCA
+owner = KRL
+controller = KRL
+add_core = KRL

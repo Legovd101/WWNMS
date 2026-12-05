@@ -1,5 +1,5 @@
 #1057 - Udinsky
-culture = turkish
+culture = mahri_culture
 religion = tengri_pagan_reformed
 capital = "Udinskoye"
 trade_goods = unknown

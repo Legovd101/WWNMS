@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 add_core = RUG
-culture = piman
+culture = kiowa
 religion = catholic
 hre = yes
 base_tax = 2

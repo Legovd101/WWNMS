@@ -1,8 +1,8 @@
 # No previous file for Hasinai
-owner = ITA
-controller = ITA
+owner = AQU
+controller = AQU
 is_city = yes
-culture = neapolitan
+culture = venetian
 religion = catholic
 capital = "Hasinai"
 trade_goods = unknown
@@ -13,4 +13,5 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 2
 discovered_by = north_american
-add_core = ITA
+hre = yes
+add_core = AQU

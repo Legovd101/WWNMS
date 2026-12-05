@@ -1,7 +1,7 @@
 #2044 - Bhagalpur
 owner = SER
 controller = SER
-culture = bulgarian
+culture = serbian
 religion = hinduism
 capital = "Bhagalpur"
 trade_goods = silk

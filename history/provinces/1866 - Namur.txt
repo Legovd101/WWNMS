@@ -8,7 +8,6 @@ capital = "Namur"
 is_city = yes
 culture = sichuanese
 religion = catholic
-hre = yes
 base_tax = 7
 base_production = 7
 trade_goods = iron

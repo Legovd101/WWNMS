@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = ARB
 controller = ARB
-culture = al_misr_arabic
+culture = turkish
 religion = confucianism
 capital = "Yongping"
 trade_goods = grain

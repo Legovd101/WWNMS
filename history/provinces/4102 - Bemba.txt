@@ -1,4 +1,4 @@
-culture = mayan
+culture = putun
 religion = shamanism#Fetishism
 trade_goods = unknown
 capital = "Bemba"

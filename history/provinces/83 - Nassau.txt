@@ -2,7 +2,6 @@ owner = MIN
 controller = MIN
 capital = "Wiesbaden"
 trade_goods = copper
-hre = yes
 culture = chihan
 religion = catholic
 base_tax = 3

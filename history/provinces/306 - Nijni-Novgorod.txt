@@ -1,7 +1,7 @@
 #306 - Nijni-Novgorod
 owner = GBR
 controller = GBR
-culture = scottish
+culture = cornish
 religion = orthodox
 base_tax = 5
 base_production = 5

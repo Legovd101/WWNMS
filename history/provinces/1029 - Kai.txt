@@ -1,7 +1,7 @@
 #1029 - Kai
 owner = AZT
 controller = AZT
-culture = aztek
+culture = matlatzinca
 religion = shinto
 capital = "Kofu"
 trade_goods = livestock

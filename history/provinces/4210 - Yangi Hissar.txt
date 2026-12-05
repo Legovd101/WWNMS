@@ -1,7 +1,7 @@
 #4210 - Yangi Hissar
 owner = HAW
 controller = HAW
-culture = polynesian
+culture = papuan
 religion = sunni
 capital = "Yangi Hissar"
 trade_goods = wool

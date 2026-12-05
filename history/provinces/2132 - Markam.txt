@@ -1,7 +1,7 @@
 # 2132 - Markam
 owner = HAW
 controller = HAW
-culture = papuan
+culture = polynesian
 religion = vajrayana
 capital = "Markam"
 trade_goods = livestock

@@ -1,5 +1,5 @@
 #957 - Delaware
-culture = aka
+culture = fon
 religion = shamanism
 capital = "Delaware"
 trade_goods = unknown

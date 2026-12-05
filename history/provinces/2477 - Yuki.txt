@@ -11,7 +11,8 @@ native_ferocity = 1
 native_hostileness = 2
 # Jean Francois la Perouse
 discovered_by = north_american
-is_city = no
-add_core = ITA
-owner = ITA
-controller = ITA
+is_city = yes
+owner = SAR
+controller = SAR
+add_core = SAR
+hre = yes

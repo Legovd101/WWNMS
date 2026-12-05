@@ -2,7 +2,7 @@
 owner = MNQ
 controller = MNQ
 add_core = BEJ
-culture = beja
+culture = inuit
 religion = sunni
 capital = "Halaib"
 is_city = yes

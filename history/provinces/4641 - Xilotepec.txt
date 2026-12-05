@@ -2,7 +2,7 @@
 owner = DLH
 controller = DLH
 is_city = yes
-culture = avadhi
+culture = panjabi
 religion = catholic
 capital = "Xilotepec"
 trade_goods = grain
@@ -15,3 +15,4 @@ native_ferocity = 1
 native_hostileness = 2
 discovered_by = mesoamerican
 add_core = DLH
+hre = yes

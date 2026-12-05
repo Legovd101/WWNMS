@@ -1,5 +1,5 @@
 religion = totemism
-capital = 356
+capital = 361
 technology_group = north_american
 primary_culture = inuit
 government = theocracy

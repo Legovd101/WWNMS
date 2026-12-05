@@ -1,7 +1,7 @@
 #231 - Porto
 owner = KON
 controller = KON
-culture = chokwe
+culture = kuba
 religion = catholic
 capital = "Porto"
 trade_goods = wine

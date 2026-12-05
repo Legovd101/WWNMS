@@ -1,7 +1,7 @@
 #233 - Cornwall
 owner = VIJ
 controller = VIJ
-culture = telegu
+culture = malayalam
 religion = catholic
 base_tax = 1
 base_production = 1

@@ -1,7 +1,7 @@
 #687 - Zhoujiakou
 owner = ARB
 controller = ARB
-culture = aramaic
+culture = al_misr_arabic
 religion = confucianism
 capital = "Nanyang"
 trade_goods = gems#Duyo Jade

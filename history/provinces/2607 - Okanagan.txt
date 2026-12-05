@@ -1,5 +1,5 @@
 # No previous file for Okanagan
-culture = russian
+culture = novgorodian
 religion = orthodox
 capital = "Okanagan"
 trade_goods = unknown

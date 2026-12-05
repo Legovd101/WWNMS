@@ -1,7 +1,7 @@
 #1827 - Raska
 owner = MPC
 controller = MPC
-culture = het
+culture = huarpe
 religion = orthodox
 capital = "Trgoviste"
 trade_goods = livestock

@@ -16,3 +16,4 @@ native_hostileness = 2
 center_of_trade = 1#Island of Cozumel
 discovered_by = mesoamerican
 add_core = BRI
+hre = yes

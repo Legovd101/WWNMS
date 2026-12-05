@@ -1,7 +1,7 @@
 # 2130 - Nyingchi
 owner = HAW
 controller = HAW
-culture = papuan
+culture = polynesian
 religion = vajrayana
 capital = "Nyingchi"
 trade_goods = grain

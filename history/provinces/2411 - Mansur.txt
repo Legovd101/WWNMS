@@ -1,7 +1,7 @@
 #2411 - Mansur
 owner = GBR
 controller = GBR
-culture = welsh
+culture = scottish
 religion = sunni
 base_tax = 3
 base_production = 3
