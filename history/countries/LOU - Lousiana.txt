@@ -1,8 +1,8 @@
 government = republic
 technology_group = western
 primary_culture = louisianans
-religion = reformed
-capital = 922	# Mobile
+religion = catholic
+capital = 893	# nouvelle orléans
 
 1720.1.1 = { capital = 921 } # Biloxi
 

@@ -1,16 +1,16 @@
 # No previous file for Adai
-culture = cosmopolitan_french
+culture = louisianans
 religion = catholic
 capital = "Adai"
-trade_goods = unknown
+trade_goods = fish
 base_tax = 2
 base_production = 1
-base_manpower = 1
+base_manpower = 2
 native_size = 5
 native_ferocity = 1
 native_hostileness = 2
 discovered_by = north_american
-is_city = no
-add_core = FRA
-owner = FRA
-controller = FRA
+is_city = yes
+add_core = LOU
+owner = LOU
+controller = LOU

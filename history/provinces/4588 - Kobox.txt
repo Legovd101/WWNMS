@@ -1,7 +1,7 @@
 # No previous file for Kobox
-owner = FRA
-controller = FRA
-culture = normand
+owner = BRI
+controller = BRI
+culture = breton
 religion = catholic
 capital = "Kobox"
 trade_goods = cocoa
@@ -10,4 +10,4 @@ base_production = 2
 base_manpower = 1
 is_city = yes
 discovered_by = mesoamerican
-add_core = FRA
+add_core = BRI

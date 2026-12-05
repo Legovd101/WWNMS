@@ -1,8 +1,8 @@
 #845 - Campeche
-owner = FRA
-controller = FRA
-culture = normand
-religion = catholic
+owner = BRI
+controller = BRI
+culture = breton
+religion = hussite
 capital = "Campeche"
 trade_goods = sugar
 base_tax = 4
@@ -10,4 +10,4 @@ base_production = 4
 base_manpower = 1
 is_city = yes
 discovered_by = mesoamerican
-add_core = FRA
+add_core = BRI

@@ -1623,7 +1623,7 @@ french	= {
 	}
 	quebecois = {
 		
-		primary = QUE
+		primary = FLO
 	}
 	anglois = {
 		primary = AVE

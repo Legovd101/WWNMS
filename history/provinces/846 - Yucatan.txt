@@ -1,8 +1,8 @@
 #846 - Yucatan
-owner = FRA
-controller = FRA
-culture = normand
-religion = catholic
+owner = BRI
+controller = BRI
+culture = breton
+religion = hussite
 capital = "Sotuta"
 trade_goods = fish
 base_tax = 4
@@ -11,4 +11,4 @@ base_manpower = 1
 is_city = yes
 discovered_by = mesoamerican
 add_province_triggered_modifier = mayan_chichen_itza
-add_core = FRA
+add_core = BRI
