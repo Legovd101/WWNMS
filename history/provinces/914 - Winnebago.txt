@@ -1,6 +1,6 @@
 #914 - Winnebago
 culture = vietnamese
-religion = totemism
+religion = animism
 capital = "Winnebago"
 trade_goods = unknown
 base_tax = 2

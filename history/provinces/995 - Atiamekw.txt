@@ -1,6 +1,6 @@
 #995 - Atiamekw
 culture = sindhi
-religion = totemism
+religion = hinduism
 capital = "Tadoussac"
 trade_goods = unknown
 base_tax = 2

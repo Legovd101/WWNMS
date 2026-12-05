@@ -2,7 +2,7 @@
 culture = livonian
 discovered_by = south_american
 discovered_by = andean
-religion = animism
+religion = coptic
 capital = "Iquique"
 trade_goods = unknown
 base_tax = 2

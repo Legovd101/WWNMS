@@ -1,6 +1,6 @@
 # No previous file for Sihabi
 culture = russian
-religion = totemism
+religion = orthodox
 capital = "Sihabi"
 trade_goods = unknown
 base_tax = 3

@@ -1,6 +1,6 @@
 # No previous file for Huichol
 culture = avadhi
-religion = nahuatl
+religion = catholic
 owner = DLH
 controller = DLH
 capital = "Huichol"

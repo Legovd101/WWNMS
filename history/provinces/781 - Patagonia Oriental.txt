@@ -1,6 +1,6 @@
 #781 - Patagonia Oriental
 culture = circassian
-religion = animism
+religion = coptic
 capital = "Puerto Desaedo"
 trade_goods = unknown
 base_tax = 1

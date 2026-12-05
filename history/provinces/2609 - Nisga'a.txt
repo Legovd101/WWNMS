@@ -1,6 +1,6 @@
 # No previous file for Nisga'a
 culture = byelorussian#sub-branch of Tsimshian, suspected Penutian language
-religion = totemism
+religion = orthodox
 capital = "Quileute"
 trade_goods = unknown
 base_tax = 1

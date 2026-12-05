@@ -1,6 +1,6 @@
 #957 - Delaware
 culture = aka
-religion = totemism
+religion = shamanism
 capital = "Delaware"
 trade_goods = unknown
 base_tax = 4

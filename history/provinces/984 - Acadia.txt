@@ -1,6 +1,6 @@
 #984 - Acadia
 culture = saurashtri
-religion = totemism
+religion = hinduism
 capital = "Sipeknekatik"
 trade_goods = unknown
 base_tax = 2

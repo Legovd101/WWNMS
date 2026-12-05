@@ -1,6 +1,6 @@
 #952 - Powhatan
 culture = aka
-religion = totemism
+religion = shamanism
 capital = "Powhatan"
 trade_goods = tobacco
 base_tax = 2

@@ -5,7 +5,7 @@
 #is_city = yes
 tribal_owner = CCM
 culture = panjabi
-religion = animism
+religion = catholic
 capital = "Pame"
 trade_goods = unknown
 base_tax = 1

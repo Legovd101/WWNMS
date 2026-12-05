@@ -1,6 +1,6 @@
 # No previous file for Goshute
 culture = ryazanian
-religion = totemism
+religion = orthodox
 capital = "Goshute"
 trade_goods = unknown
 base_tax = 1

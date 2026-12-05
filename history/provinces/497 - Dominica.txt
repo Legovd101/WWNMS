@@ -1,6 +1,6 @@
 #497 - Dominica
 culture = wallonian
-religion = animism
+religion = catholic
 capital = "Dominica"
 trade_goods = unknown
 base_tax = 4

@@ -1,6 +1,6 @@
 #2008 - Yankton
 culture = algerian#Old plains people
-religion = totemism
+religion = catholic
 capital = "Lakota"
 trade_goods = unknown
 base_tax = 1

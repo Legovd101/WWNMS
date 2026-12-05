@@ -1,6 +1,6 @@
 # No previous file for Piegan
 culture = russian
-religion = totemism
+religion = orthodox
 capital = "Piegan"
 trade_goods = unknown
 base_tax = 1

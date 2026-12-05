@@ -1,6 +1,6 @@
 #947 - Erie
 culture = mon
-religion = totemism
+religion = animism
 capital = "Erie"
 trade_goods = unknown
 base_tax = 2

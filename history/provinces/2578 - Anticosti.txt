@@ -1,6 +1,6 @@
 # No previous file for Anticosti
 culture = parsi
-religion = totemism
+religion = hinduism
 capital = "Anticosti"
 trade_goods = unknown
 base_tax = 1

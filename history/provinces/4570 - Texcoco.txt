@@ -2,7 +2,7 @@
 owner = DLH
 controller = DLH
 culture = kashmiri
-religion = nahuatl
+religion = catholic
 capital = "Texcoco"
 trade_goods = gold
 base_tax = 5

@@ -2,7 +2,7 @@
 culture = aquitaine
 discovered_by = south_american
 discovered_by = MCA
-religion = animism
+religion = catholic
 capital = "Guanipa"
 trade_goods = unknown
 base_tax = 1

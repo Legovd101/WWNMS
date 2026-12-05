@@ -1,6 +1,6 @@
 #866 - Guaycura
 culture = dalmatian
-religion = animism
+religion = catholic
 capital = "Guaycura"
 trade_goods = unknown
 base_tax = 1

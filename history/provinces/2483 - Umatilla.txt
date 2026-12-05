@@ -1,6 +1,6 @@
 # No previous file for Umatilla
 culture = ryazanian
-religion = totemism
+religion = orthodox
 capital = "Umatilla"
 trade_goods = unknown
 base_tax = 1

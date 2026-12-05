@@ -2,7 +2,7 @@
 owner = DLH
 controller = DLH
 culture = kanauji
-religion = nahuatl
+religion = catholic
 capital = "Tlaxcala"
 trade_goods = sugar
 base_tax = 4

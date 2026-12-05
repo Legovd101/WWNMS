@@ -1,6 +1,6 @@
 # No previous file for Magua
 culture = occitain
-religion = animism
+religion = catholic
 capital = "Magua"
 trade_goods = unknown
 base_tax = 2

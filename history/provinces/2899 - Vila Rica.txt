@@ -1,7 +1,7 @@
 # - Vila Rica
 culture = japanese
 discovered_by = south_american
-religion = animism
+religion = shinto
 capital = "Vila Rica"
 trade_goods = unknown
 base_tax = 2

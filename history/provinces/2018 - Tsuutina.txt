@@ -1,6 +1,6 @@
 #2018 - Tsuu Tina
 culture = novgorodian
-religion = totemism
+religion = orthodox
 capital = "Tsuutina"
 trade_goods = unknown
 base_tax = 1

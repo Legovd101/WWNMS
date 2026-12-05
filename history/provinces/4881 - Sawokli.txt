@@ -1,6 +1,6 @@
 # No previous file for Sawokli
 culture = paman
-religion = totemism
+religion = dreamtime
 capital = "Sawokli"
 trade_goods = unknown
 base_tax = 3

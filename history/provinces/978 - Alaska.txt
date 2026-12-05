@@ -1,6 +1,6 @@
 #978 - Alaska
 culture = byelorussian
-religion = totemism
+religion = zoroastrian
 capital = "Alaska"
 trade_goods = unknown
 base_tax = 1

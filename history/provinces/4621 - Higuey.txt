@@ -1,6 +1,6 @@
 # No previous file for Higuey
 culture = gascon
-religion = animism
+religion = catholic
 capital = "Higuey"
 trade_goods = unknown
 base_tax = 2

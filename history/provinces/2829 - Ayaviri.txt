@@ -2,7 +2,7 @@
 owner = LIT
 controller = LIT
 culture = pruthenian
-religion = inti
+religion = coptic
 capital = "Ayaviri"
 is_city = yes
 trade_goods = wool

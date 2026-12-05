@@ -1,6 +1,6 @@
 #999 - Nunavik
 culture = rajput
-religion = totemism
+religion = hinduism
 capital = "Nunavik"
 trade_goods = unknown
 base_tax = 1

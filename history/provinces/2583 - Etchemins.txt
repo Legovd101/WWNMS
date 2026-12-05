@@ -1,6 +1,6 @@
 # No previous file for Etchemins
 culture = sindhi
-religion = totemism
+religion = hinduism
 capital = "Etchemins"
 trade_goods = unknown
 base_tax = 2

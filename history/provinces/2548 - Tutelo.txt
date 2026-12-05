@@ -1,6 +1,6 @@
 # No previous file for Tutelo
 culture = yura
-religion = totemism
+religion = dreamtime
 capital = "Tutelo"
 trade_goods = unknown
 base_tax = 2

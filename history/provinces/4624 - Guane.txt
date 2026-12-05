@@ -1,6 +1,6 @@
 # No previous file for Guane
 culture = burgundian
-religion = animism
+religion = catholic
 capital = "Guane"
 trade_goods = unknown
 base_tax = 2

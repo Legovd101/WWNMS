@@ -1,6 +1,6 @@
 #499 - St. Lucia
 culture = wallonian
-religion = animism
+religion = catholic
 capital = "St. Lucia"
 trade_goods = unknown
 base_tax = 4

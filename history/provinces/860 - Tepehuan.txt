@@ -1,6 +1,6 @@
 #860 - Tepehuan
 culture = vindhyan
-religion = animism
+religion = catholic
 capital = "Tepehuan"
 trade_goods = unknown
 base_tax = 1

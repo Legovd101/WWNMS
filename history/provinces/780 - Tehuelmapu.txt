@@ -1,6 +1,6 @@
 #780 - Candelaria
 culture = circassian
-religion = animism
+religion = coptic
 capital = "Candelaria"
 trade_goods = unknown
 base_tax = 1

@@ -1,5 +1,5 @@
 culture = ruthenian
-religion = totemism
+religion = orthodox
 capital = "Yakima"
 trade_goods = unknown
 base_tax = 1

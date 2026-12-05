@@ -1,6 +1,6 @@
 #990 - Kwedech
 culture = sindhi
-religion = totemism
+religion = hinduism
 capital = "Maisouna"
 trade_goods = unknown
 base_tax = 3

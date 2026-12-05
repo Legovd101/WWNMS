@@ -1,6 +1,6 @@
 # No previous file for Paipai
 culture = dalmatian
-religion = totemism
+religion = catholic
 capital = "Paipai"
 trade_goods = unknown
 base_tax = 1

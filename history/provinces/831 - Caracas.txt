@@ -1,7 +1,7 @@
 #831 - Caracas
 culture = aquitaine
 discovered_by = south_american
-religion = animism
+religion = catholic
 capital = "Caracas"
 trade_goods = unknown
 base_tax = 1

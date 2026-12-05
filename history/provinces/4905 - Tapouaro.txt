@@ -1,6 +1,6 @@
 # No previous file for Tapouaro
 culture = khmer
-religion = totemism
+religion = animism
 capital = "Tapouaro"
 trade_goods = unknown
 base_tax = 3

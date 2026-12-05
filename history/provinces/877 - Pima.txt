@@ -2,7 +2,7 @@
 owner = ITA
 controller = ITA
 culture = tuscan
-religion = totemism
+religion = catholic
 capital = "Pima"
 trade_goods = salt
 base_tax = 1

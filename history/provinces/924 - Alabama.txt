@@ -1,6 +1,6 @@
 #924 - Alabama
 culture = gamilaraay
-religion = totemism
+religion = dreamtime
 capital = "Alabama"
 trade_goods = unknown
 base_tax = 1

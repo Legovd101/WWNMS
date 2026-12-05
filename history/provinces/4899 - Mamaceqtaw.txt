@@ -1,6 +1,6 @@
 # No previous file for Mamaceqtaw
 culture = vietnamese
-religion = totemism
+religion = animism
 capital = "Mamaceqtaw"
 trade_goods = unknown
 base_tax = 3

@@ -1,6 +1,6 @@
 # No previous file for Eskikewakik
 culture = saurashtri
-religion = totemism
+religion = hinduism
 capital = "Eskikewakik"
 trade_goods = unknown
 base_tax = 2

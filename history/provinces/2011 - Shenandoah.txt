@@ -1,6 +1,6 @@
 #2011 - Shenandoah
 culture = dagomba
-religion = totemism
+religion = shamanism
 capital = "Manahoac"
 trade_goods = unknown
 base_tax = 2

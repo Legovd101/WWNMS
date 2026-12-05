@@ -2,7 +2,7 @@
 owner = DLH
 controller = DLH
 culture = vindhyan
-religion = animism
+religion = catholic
 capital = "Guachichil"
 trade_goods = gold
 base_tax = 1

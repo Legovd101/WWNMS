@@ -1,6 +1,6 @@
 # No previous file for Keinouche
 culture = malvi
-religion = totemism
+religion = hinduism
 capital = "Keinouche"
 trade_goods = unknown
 base_tax = 3

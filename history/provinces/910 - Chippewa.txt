@@ -1,6 +1,6 @@
 #910 - Chippewa
 culture = vietnamese
-religion = totemism
+religion = animism
 capital = "Makoua"
 trade_goods = unknown
 base_tax = 1

@@ -1,6 +1,6 @@
 # No previous file for Uluas
 culture = hungarian
-religion = animism
+religion = catholic
 capital = "Uluas"
 trade_goods = unknown
 base_tax = 1

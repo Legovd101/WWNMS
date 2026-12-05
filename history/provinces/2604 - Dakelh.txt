@@ -1,6 +1,6 @@
 # No previous file for Dakelh
 culture = novgorodian
-religion = totemism
+religion = orthodox
 capital = "Dakelh"
 trade_goods = unknown
 base_tax = 1

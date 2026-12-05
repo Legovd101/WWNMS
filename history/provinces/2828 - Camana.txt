@@ -1,6 +1,6 @@
 # - Camana
 culture = lithuanian
-religion = inti
+religion = coptic
 capital = "Camana"
 trade_goods = unknown
 base_tax = 2

@@ -1,6 +1,6 @@
 #495 - Antigua
 culture = gascon
-religion = animism
+religion = catholic
 capital = "Antigua"
 trade_goods = unknown
 base_tax = 4

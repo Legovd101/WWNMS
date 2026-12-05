@@ -1,6 +1,6 @@
 #948 - Ohio
 culture = mon
-religion = totemism
+religion = animism
 capital = "Ohio"
 trade_goods = unknown
 base_tax = 1

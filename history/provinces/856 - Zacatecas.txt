@@ -1,6 +1,6 @@
 #856 - Zacatecas
 culture = vindhyan
-religion = animism
+religion = catholic
 #is_city = yes
 #owner = CCM
 #controller = CCM

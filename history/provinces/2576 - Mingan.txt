@@ -1,6 +1,6 @@
 # No previous file for Mingan
 culture = marathi
-religion = totemism
+religion = hinduism
 capital = "Mingan"
 trade_goods = unknown
 base_tax = 1

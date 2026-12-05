@@ -2,7 +2,7 @@
 owner = GMI
 controller = GMI
 culture = gamilaraay
-religion = totemism
+religion = dreamtime
 capital = "Tuskegee"
 trade_goods = cotton
 base_tax = 2

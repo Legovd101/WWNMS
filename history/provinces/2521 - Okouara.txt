@@ -1,6 +1,6 @@
 # No previous file for Okouara
 culture = vietnamese
-religion = totemism
+religion = arianism
 capital = "Okouara"
 trade_goods = unknown
 base_tax = 1

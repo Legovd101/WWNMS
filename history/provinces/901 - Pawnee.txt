@@ -2,7 +2,7 @@
 owner = MOR
 controller = MOR
 culture = moroccan
-religion = totemism
+religion = catholic
 capital = "Pawnee"
 trade_goods = grain
 base_tax = 2

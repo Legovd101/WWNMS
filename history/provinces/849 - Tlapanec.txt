@@ -2,7 +2,7 @@
 owner = DLH
 controller = DLH
 culture = kanauji
-religion = nahuatl
+religion = catholic
 capital = "Acapulco"
 trade_goods = gold
 base_tax = 4

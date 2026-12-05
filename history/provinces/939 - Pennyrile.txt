@@ -1,6 +1,6 @@
 #939 - Pennyrile
 culture = kulin
-religion = totemism
+religion = dreamtime
 capital = "Pennyrile"
 trade_goods = unknown
 base_tax = 2

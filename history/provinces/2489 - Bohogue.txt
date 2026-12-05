@@ -1,6 +1,6 @@
 # No previous file for Bohogue
 culture = ryazanian
-religion = totemism
+religion = orthodox
 capital = "Bohogue"
 trade_goods = unknown
 base_tax = 1

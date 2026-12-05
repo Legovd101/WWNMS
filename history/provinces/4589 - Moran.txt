@@ -2,7 +2,7 @@
 owner = FRA
 controller = FRA
 culture = normand
-religion = mesoamerican_religion
+religion = catholic
 capital = "Moran"
 trade_goods = cocoa
 base_tax = 2

@@ -1,6 +1,6 @@
 # No previous file for Omushkego
 culture = rajput
-religion = totemism
+religion = hinduism
 capital = "Omushkego"
 trade_goods = unknown
 base_tax = 1

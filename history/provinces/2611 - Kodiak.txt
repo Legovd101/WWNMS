@@ -1,6 +1,6 @@
 # No previous file for Kodiak
 culture = byelorussian
-religion = totemism
+religion = zoroastrian
 capital = "Quileute"
 trade_goods = unknown
 base_tax = 1

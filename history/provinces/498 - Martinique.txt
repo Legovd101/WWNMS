@@ -1,6 +1,6 @@
 #498 - Martinique
 culture = wallonian
-religion = animism
+religion = catholic
 capital = "Martinique"
 trade_goods = unknown
 base_tax = 4

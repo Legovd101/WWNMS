@@ -1,7 +1,7 @@
 # - Guasipati
 culture = assamese
 discovered_by = south_american
-religion = animism
+religion = nestorian
 capital = "Guasipati"
 trade_goods = unknown
 base_tax = 1

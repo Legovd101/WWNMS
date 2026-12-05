@@ -1,6 +1,6 @@
 #1105 - Vestbygden
 culture = parsi
-religion = totemism
+religion = hinduism
 capital = "Vestbygden"
 trade_goods = unknown
 base_tax = 1

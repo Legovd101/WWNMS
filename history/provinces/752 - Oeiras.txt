@@ -1,7 +1,7 @@
 #752 - Oeiras
 culture = nepali
 discovered_by = south_american
-religion = animism
+religion = nestorian
 capital = "Oeiras"
 trade_goods = unknown
 base_tax = 1

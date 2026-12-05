@@ -1,6 +1,6 @@
 # No previous file for Chicora
 culture = nyoongah
-religion = totemism
+religion = dreamtime
 capital = "Chicora"
 trade_goods = unknown
 base_tax = 2

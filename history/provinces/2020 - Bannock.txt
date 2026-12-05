@@ -1,6 +1,6 @@
 #2020 - Bannock
 culture = ryazanian
-religion = totemism
+religion = orthodox
 capital = "Bannock"
 trade_goods = fur
 base_tax = 1

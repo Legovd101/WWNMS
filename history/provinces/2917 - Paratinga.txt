@@ -1,7 +1,7 @@
 # - Paratinga
 culture = togoku
 discovered_by = south_american
-religion = animism
+religion = shinto
 capital = "Paratinga"
 trade_goods = unknown
 base_tax = 1

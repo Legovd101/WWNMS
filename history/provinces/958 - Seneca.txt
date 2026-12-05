@@ -2,7 +2,7 @@
 owner = DAI
 controller = DAI
 culture = mon
-religion = totemism
+religion = animism
 capital = "Seneca"
 trade_goods = fur
 base_tax = 1

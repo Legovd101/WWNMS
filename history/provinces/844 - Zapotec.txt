@@ -2,7 +2,7 @@
 owner = HUN
 controller = HUN
 culture = romanian
-religion = nahuatl
+religion = catholic
 capital = "Zaachila"
 trade_goods = sugar
 base_tax = 2

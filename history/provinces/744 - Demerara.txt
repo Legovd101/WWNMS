@@ -1,7 +1,7 @@
 #744 - Demerara
 culture = bihari
 discovered_by = south_american
-religion = animism
+religion = nestorian
 capital = "Demerara"
 trade_goods = unknown
 base_tax = 1

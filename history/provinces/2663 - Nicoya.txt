@@ -1,7 +1,7 @@
 # No previous file for Nicoya
 culture = hungarian
 discovered_by = MCA
-religion = animism
+religion = catholic
 capital = "Nicoya"
 trade_goods = unknown
 base_tax = 1

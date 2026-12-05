@@ -1,6 +1,6 @@
 # No previous file for Jocome
 culture = lombard
-religion = totemism
+religion = catholic
 capital = "Jocome"
 trade_goods = unknown
 base_tax = 1

@@ -1,6 +1,6 @@
 # - Poya
 culture = armenian
-religion = animism
+religion = coptic
 capital = "Poya"
 trade_goods = unknown
 base_tax = 1

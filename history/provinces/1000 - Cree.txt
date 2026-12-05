@@ -1,6 +1,6 @@
 #1000 - Cree
 culture = rajput
-religion = totemism
+religion = hinduism
 capital = "Cree"
 trade_goods = unknown
 base_tax = 1

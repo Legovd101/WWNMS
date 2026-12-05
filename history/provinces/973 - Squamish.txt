@@ -1,6 +1,6 @@
 #973 - Squamish
 culture = ruthenian
-religion = totemism
+religion = orthodox
 capital = "Squamish"
 trade_goods = unknown
 base_tax = 2

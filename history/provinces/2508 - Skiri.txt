@@ -1,6 +1,6 @@
 # No previous file for Skiri
 culture = moroccan
-religion = totemism
+religion = catholic
 capital = "Skiri"
 trade_goods = unknown
 base_tax = 1

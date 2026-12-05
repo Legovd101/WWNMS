@@ -1,6 +1,6 @@
 #840 - Honduras
 culture = hungarian
-religion = animism
+religion = catholic
 capital = "Honduras"
 trade_goods = unknown
 base_tax = 1

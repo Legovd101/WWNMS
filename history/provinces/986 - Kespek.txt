@@ -1,6 +1,6 @@
 #986 - Kespek
 culture = saurashtri
-religion = totemism
+religion = hinduism
 capital = "Kespek"
 trade_goods = unknown
 base_tax = 1

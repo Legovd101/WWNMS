@@ -1,6 +1,6 @@
 #899 - Osage
 culture = tunisian
-religion = totemism
+religion = catholic
 capital = "Pahatsi"
 trade_goods = grain
 base_tax = 1

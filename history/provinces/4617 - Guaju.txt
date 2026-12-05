@@ -2,7 +2,7 @@
 culture = assamese
 discovered_by = south_american
 discovered_by = MCA
-religion = animism
+religion = nestorian
 capital = "Guaju"
 trade_goods = unknown
 base_tax = 1

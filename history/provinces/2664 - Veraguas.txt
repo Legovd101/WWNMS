@@ -1,7 +1,7 @@
 # No previous file for Veraguas
 culture = hungarian
 discovered_by = MCA
-religion = animism
+religion = catholic
 capital = "Veraguas"
 trade_goods = unknown
 base_tax = 1

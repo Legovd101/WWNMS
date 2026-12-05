@@ -1,6 +1,6 @@
 #492 - Puerto Rico
 culture = gascon
-religion = animism
+religion = catholic
 capital = "Puerto Rico"
 trade_goods = unknown
 base_tax = 4

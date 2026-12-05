@@ -1,6 +1,6 @@
 # No previous file for Managua
 culture = hungarian
-religion = animism
+religion = catholic
 capital = "Managua"
 trade_goods = unknown
 base_tax = 1

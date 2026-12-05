@@ -1,6 +1,6 @@
 #977 - Yakutat
 culture = byelorussian
-religion = totemism
+religion = zoroastrian
 capital = "Yakutat"
 trade_goods = unknown
 base_tax = 1

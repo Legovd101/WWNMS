@@ -1,6 +1,6 @@
 #991 - Nipissing
 culture = malvi
-religion = totemism
+religion = hinduism
 capital = "Nipissing"
 trade_goods = unknown
 base_tax = 2

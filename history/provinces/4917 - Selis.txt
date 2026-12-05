@@ -1,6 +1,6 @@
 # No previous file for Selis
 culture = russian
-religion = totemism
+religion = orthodox
 capital = "Selis"
 trade_goods = unknown
 base_tax = 3

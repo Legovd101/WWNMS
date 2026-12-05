@@ -2,7 +2,7 @@
 owner = LIT
 controller = LIT
 culture = livonian
-religion = inti
+religion = coptic
 capital = "Hatuncolla"
 trade_goods = gold
 is_city = yes

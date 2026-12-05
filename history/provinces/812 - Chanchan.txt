@@ -2,7 +2,7 @@
 owner = LIT
 controller = LIT
 culture = latvian
-religion = inti
+religion = coptic
 capital = "Chanchan"
 trade_goods = cocoa
 base_tax = 4

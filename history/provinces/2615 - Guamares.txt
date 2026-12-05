@@ -1,6 +1,6 @@
 # No previous file for Guamares
 culture = avadhi
-religion = animism
+religion = catholic
 owner = DLH
 controller = DLH
 is_city = yes

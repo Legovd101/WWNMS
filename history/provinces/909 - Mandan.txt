@@ -1,6 +1,6 @@
 #909 - Mandan
 culture = algerian
-religion = totemism
+religion = catholic
 capital = "Mandan"
 trade_goods = unknown
 base_tax = 1

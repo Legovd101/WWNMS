@@ -1,6 +1,6 @@
 # No previous file for Combahee
 culture = paman
-religion = totemism
+religion = dreamtime
 capital = "Combahee"
 trade_goods = unknown
 base_tax = 3

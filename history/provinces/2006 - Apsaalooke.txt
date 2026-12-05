@@ -1,6 +1,6 @@
 #2006 - Apsáalooke
 culture = russian
-religion = totemism
+religion = orthodox
 capital = "Apsáalooke"
 trade_goods = fur
 base_tax = 1

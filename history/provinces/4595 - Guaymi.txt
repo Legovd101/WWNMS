@@ -1,7 +1,7 @@
 # No previous file for Guaymi
 culture = hungarian
 discovered_by = MCA
-religion = animism
+religion = catholic
 capital = "Guaymi"
 trade_goods = unknown
 base_tax = 1

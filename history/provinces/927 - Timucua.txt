@@ -1,6 +1,6 @@
 #927 - Timucua
 culture = paman
-religion = totemism
+religion = dreamtime
 capital = "Timucua"
 trade_goods = unknown
 base_tax = 1

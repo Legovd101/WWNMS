@@ -1,6 +1,6 @@
 #1881 - St. Martin
 culture = gascon
-religion = animism
+religion = catholic
 capital = "St. Martin"
 trade_goods = unknown
 base_tax = 4

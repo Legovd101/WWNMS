@@ -1,6 +1,6 @@
 # No previous file for Mosopelea
 culture = mon
-religion = totemism
+religion = animism
 capital = "Mosopelea"
 trade_goods = unknown
 base_tax = 3

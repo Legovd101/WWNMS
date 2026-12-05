@@ -1,6 +1,6 @@
 # No previous file for Olancho
 culture = transylvanian
-religion = animism
+religion = catholic
 capital = "Olancho"
 trade_goods = unknown
 base_tax = 1

@@ -1,7 +1,7 @@
 # - Rosario
 culture = dagestani
 discovered_by = south_american
-religion = animism
+religion = coptic
 capital = "Rosario"
 trade_goods = unknown
 base_tax = 1

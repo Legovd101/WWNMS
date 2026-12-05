@@ -2,7 +2,7 @@
 owner = DLH
 controller = DLH
 culture = panjabi
-religion = nahuatl
+religion = catholic
 capital = "Tlapacoyan"
 trade_goods = cotton
 base_tax = 3

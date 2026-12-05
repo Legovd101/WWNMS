@@ -1,6 +1,6 @@
 # No previous file for Talamanca
 culture = hungarian
-religion = animism
+religion = catholic
 capital = "Talamanca"
 trade_goods = unknown
 base_tax = 1

@@ -1,6 +1,6 @@
 # No previous file for Pennacook
 culture = nupe
-religion = totemism
+religion = shamanism
 capital = "Pennacook"
 trade_goods = unknown
 base_tax = 2

@@ -1,6 +1,6 @@
 #922 - Mobile
 culture = gamilaraay
-religion = totemism
+religion = dreamtime
 capital = "Mobile"
 trade_goods = unknown
 base_tax = 2

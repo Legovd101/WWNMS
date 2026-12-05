@@ -1,6 +1,6 @@
 #483 - Turks Islands
 culture = burgundian
-religion = animism
+religion = catholic
 capital = "Grand Turk"
 trade_goods = unknown
 base_tax = 3

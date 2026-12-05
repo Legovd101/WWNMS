@@ -1,6 +1,6 @@
 #1104 - Eiriksfjord
 culture = parsi
-religion = totemism
+religion = hinduism
 capital = "Eiriksfjord"
 trade_goods = unknown
 base_tax = 1

@@ -1,6 +1,6 @@
 #2005 - Asinaan
 culture = russian
-religion = totemism
+religion = orthodox
 capital = "Asinaan"
 trade_goods = unknown
 base_tax = 1

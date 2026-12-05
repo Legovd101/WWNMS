@@ -2,7 +2,7 @@
 owner = LIT
 controller = LIT
 culture = pruthenian
-religion = inti
+religion = coptic
 capital = "Cuzco"
 trade_goods = gold
 base_tax = 6

@@ -1,7 +1,7 @@
 #766 - Sao Vicente
 culture = japanese
 discovered_by = south_american
-religion = animism
+religion = shinto
 capital = "Sao Vicente"
 trade_goods = unknown
 base_tax = 2

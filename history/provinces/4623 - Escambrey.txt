@@ -1,6 +1,6 @@
 # No previous file for Escambrey
 culture = burgundian
-religion = animism
+religion = catholic
 capital = "Escambrey"
 trade_goods = unknown
 base_tax = 2

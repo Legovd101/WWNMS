@@ -1,6 +1,6 @@
 # No previous file for Lenca
 culture = transylvanian
-religion = animism
+religion = catholic
 capital = "Lenca"
 trade_goods = unknown
 base_tax = 1

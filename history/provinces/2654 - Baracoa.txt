@@ -1,6 +1,6 @@
 # No previous file for Baracoa
 culture = burgundian
-religion = animism
+religion = catholic
 capital = "Baracoa"
 trade_goods = unknown
 base_tax = 2

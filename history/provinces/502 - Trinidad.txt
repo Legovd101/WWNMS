@@ -1,6 +1,6 @@
 #502 - Trinidad
 culture = wallonian
-religion = animism
+religion = catholic
 capital = "Trinidad"
 trade_goods = unknown
 base_tax = 4

@@ -2,7 +2,7 @@
 owner = DAI
 controller = DAI
 culture = khmer
-religion = totemism
+religion = animism
 capital = "Illinois"
 trade_goods = grain
 base_tax = 1

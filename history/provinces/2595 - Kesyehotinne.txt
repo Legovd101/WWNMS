@@ -1,6 +1,6 @@
 # No previous file for Kesyehotinne
 culture = novgorodian
-religion = totemism
+religion = orthodox
 capital = "Kesyehotinne"
 trade_goods = unknown
 base_tax = 1

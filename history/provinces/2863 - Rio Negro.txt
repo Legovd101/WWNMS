@@ -1,7 +1,7 @@
 # - Rio Negro
 culture = dagestani
 discovered_by = south_american
-religion = animism
+religion = coptic
 capital = "Rio Negro"
 trade_goods = unknown
 base_tax = 1

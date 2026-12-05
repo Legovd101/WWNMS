@@ -1,6 +1,6 @@
 # No previous file for Wadopabina
 culture = russian
-religion = totemism
+religion = orthodox
 capital = "Wadopabina"
 trade_goods = unknown
 base_tax = 3

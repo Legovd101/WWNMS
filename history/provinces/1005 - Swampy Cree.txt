@@ -1,6 +1,6 @@
 #1005 - Swampy Cree
 culture = rajput
-religion = totemism
+religion = hinduism
 capital = "Swampy Cree"
 trade_goods = unknown
 base_tax = 1

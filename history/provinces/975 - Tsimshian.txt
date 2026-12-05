@@ -1,6 +1,6 @@
 #975 - Tsimshian
 culture = ruthenian
-religion = totemism
+religion = orthodox
 capital = "Tsimshian"
 trade_goods = unknown
 base_tax = 1

@@ -1,6 +1,6 @@
 # No previous file for Cotoname
 culture = sicilian
-religion = animism
+religion = catholic
 capital = "Cotoname"
 trade_goods = unknown
 base_tax = 1

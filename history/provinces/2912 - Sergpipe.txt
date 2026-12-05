@@ -1,7 +1,7 @@
 # - Sergipe
 culture = togoku
 discovered_by = south_american
-religion = animism
+religion = shinto
 capital = "Sergipe"
 trade_goods = unknown
 base_tax = 2

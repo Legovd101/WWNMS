@@ -1,6 +1,6 @@
 #983 - Epekwitk
 culture = saurashtri
-religion = totemism
+religion = hinduism
 capital = "Epekwitk"
 trade_goods = unknown
 base_tax = 1

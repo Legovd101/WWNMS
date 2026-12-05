@@ -1,6 +1,6 @@
 #806 - Nazca
 culture = lithuanian
-religion = inti
+religion = coptic
 capital = "Nazca"
 trade_goods = fish
 base_tax = 1

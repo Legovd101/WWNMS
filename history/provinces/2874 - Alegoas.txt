@@ -1,6 +1,6 @@
 # - Aysen
 culture = circassian
-religion = animism
+religion = coptic
 capital = "Alacaluf"
 trade_goods = unknown
 base_tax = 1

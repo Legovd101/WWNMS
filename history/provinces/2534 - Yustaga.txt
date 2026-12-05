@@ -1,6 +1,6 @@
 # No previous file for Yustaga
 culture = paman
-religion = totemism
+religion = dreamtime
 capital = "Yustaga"
 trade_goods = unknown
 base_tax = 1

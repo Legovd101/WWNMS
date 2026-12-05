@@ -1,7 +1,7 @@
 # - Jeremoabo
 culture = togoku
 discovered_by = south_american
-religion = animism
+religion = shinto
 capital = "Jeremoabo"
 trade_goods = unknown
 base_tax = 1

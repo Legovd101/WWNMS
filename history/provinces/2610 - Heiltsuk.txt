@@ -1,6 +1,6 @@
 # No previous file for Heiltsuk
 culture = ruthenian
-religion = totemism
+religion = orthodox
 capital = "Heiltsuk"
 trade_goods = unknown
 base_tax = 2

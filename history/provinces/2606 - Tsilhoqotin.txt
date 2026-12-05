@@ -1,6 +1,6 @@
 # No previous file for Tsilhoqotin
 culture = novgorodian
-religion = totemism
+religion = orthodox
 capital = "Tsilhqotin"
 trade_goods = unknown
 base_tax = 1

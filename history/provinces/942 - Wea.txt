@@ -1,6 +1,6 @@
 #942 - Wea
 culture = khmer
-religion = totemism
+religion = animism
 capital = "Wea"
 trade_goods = unknown
 base_tax = 1

@@ -1,6 +1,6 @@
 # No previous file for Kespukwitk
 culture = saurashtri
-religion = totemism
+religion = hinduism
 capital = "Kespukwitk"
 trade_goods = unknown
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = DLH
 controller = DLH
 culture = avadhi
-religion = nahuatl
+religion = catholic
 capital = "Tarasco"
 trade_goods = fish
 base_tax = 3

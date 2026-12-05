@@ -1,6 +1,6 @@
 #490 - Barahonas
 culture = occitain
-religion = animism
+religion = catholic
 capital = "Barahona"
 trade_goods = unknown
 base_tax = 2

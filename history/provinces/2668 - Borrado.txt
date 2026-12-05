@@ -1,6 +1,6 @@
 # No previous file for Borrado
 culture = sicilian
-religion = totemism
+religion = catholic
 capital = "Borrado"
 trade_goods = unknown
 base_tax = 1

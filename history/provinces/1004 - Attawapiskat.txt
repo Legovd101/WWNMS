@@ -1,6 +1,6 @@
 #1004 - Attawapiskat
 culture = rajput
-religion = totemism
+religion = hinduism
 capital = "Attawapiskat"
 trade_goods = unknown
 base_tax = 1

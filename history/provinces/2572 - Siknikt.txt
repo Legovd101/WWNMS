@@ -1,6 +1,6 @@
 # No previous file for Siknikt
 culture = saurashtri
-religion = totemism
+religion = hinduism
 capital = "Siknikt"
 trade_goods = unknown
 base_tax = 2

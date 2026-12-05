@@ -1,6 +1,6 @@
 #837 - Nicaragua
 culture = hungarian
-religion = animism
+religion = catholic
 capital = "Nicaragua"
 trade_goods = unknown
 base_tax = 1

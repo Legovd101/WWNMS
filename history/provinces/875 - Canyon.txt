@@ -1,6 +1,6 @@
 #875 - Canyon
 culture = tuscan
-religion = totemism
+religion = catholic
 capital = "Canyon"
 trade_goods = salt
 base_tax = 1

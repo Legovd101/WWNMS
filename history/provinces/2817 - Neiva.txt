@@ -2,7 +2,7 @@
 culture = korean
 discovered_by = south_american
 discovered_by = andean
-religion = inti
+religion = catholic
 capital = "Neiva"
 trade_goods = unknown
 base_tax = 4

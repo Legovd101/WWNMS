@@ -1,6 +1,6 @@
 # No previous file for Tuintsundé
 culture = neapolitan
-religion = totemism
+religion = catholic
 capital = "Tuintsundé"
 trade_goods = unknown
 base_tax = 1

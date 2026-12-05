@@ -1,6 +1,6 @@
 #796 - Arica
 culture = livonian
-religion = inti
+religion = coptic
 capital = "Arica"
 trade_goods = unknown
 base_tax = 2

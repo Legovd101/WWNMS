@@ -1,6 +1,6 @@
 # No previous file for Sekani
 culture = novgorodian
-religion = totemism
+religion = orthodox
 capital = "Sekani"
 trade_goods = unknown
 base_tax = 1

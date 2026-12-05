@@ -1,6 +1,6 @@
 # No previous file for Xochipillan
 culture = vindhyan
-religion = animism
+religion = catholic
 #owner = GAM
 #controller = GAM
 #add_core = GAM

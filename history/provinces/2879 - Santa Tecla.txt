@@ -1,7 +1,7 @@
 # - Santa Tecla
 culture = georgian
 discovered_by = south_american
-religion = animism
+religion = coptic
 capital = "Santa Tecla"
 trade_goods = unknown
 base_tax = 1

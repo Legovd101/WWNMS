@@ -1,6 +1,6 @@
 #1002 - Abitbi
 culture = rajput
-religion = totemism
+religion = hinduism
 capital = "Abitbi"
 trade_goods = unknown
 base_tax = 1

@@ -1,6 +1,6 @@
 # No previous file for Mascouten
 culture = vietnamese
-religion = totemism
+religion = arianism
 capital = "Mascouten"
 trade_goods = unknown
 base_tax = 1

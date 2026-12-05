@@ -1,6 +1,6 @@
 # No previous file for Quileute
 culture = ruthenian
-religion = totemism
+religion = orthodox
 capital = "Quileute"
 trade_goods = unknown
 base_tax = 1

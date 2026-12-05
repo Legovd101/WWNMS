@@ -1,6 +1,6 @@
 #2573 - Placientia
 culture = parsi
-religion = totemism
+religion = hinduism
 capital = "Placentia"
 trade_goods = unknown
 base_tax = 1

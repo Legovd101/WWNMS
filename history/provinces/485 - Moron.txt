@@ -1,6 +1,6 @@
 #485 - Moron
 culture = burgundian
-religion = animism
+religion = catholic
 capital = "Moron"
 trade_goods = unknown
 base_tax = 2

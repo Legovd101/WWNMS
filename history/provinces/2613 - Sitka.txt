@@ -1,6 +1,6 @@
 # No previous file for Sitka
 culture = byelorussian
-religion = totemism
+religion = orthodox
 capital = "Sitka"
 trade_goods = unknown
 base_tax = 1

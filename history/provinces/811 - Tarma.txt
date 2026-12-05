@@ -2,7 +2,7 @@
 owner = LIT
 controller = LIT
 culture = lithuanian
-religion = inti
+religion = coptic
 capital = "Jauja"
 trade_goods = wool
 base_tax = 2

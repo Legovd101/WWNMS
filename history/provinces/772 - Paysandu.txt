@@ -1,7 +1,7 @@
 # - Paysandu
 culture = georgian
 discovered_by = south_american
-religion = animism
+religion = coptic
 capital = "Paysandu"
 trade_goods = unknown
 base_tax = 1

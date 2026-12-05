@@ -1,6 +1,6 @@
 # No previous file for Chinko
 culture = khmer
-religion = totemism
+religion = animism
 capital = "Chinko"
 trade_goods = unknown
 base_tax = 3

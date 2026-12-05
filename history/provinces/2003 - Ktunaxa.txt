@@ -1,6 +1,6 @@
 #2003 - Ktunaxa
 culture = russian
-religion = totemism
+religion = orthodox
 capital = "Ktunaxa"
 trade_goods = unknown
 base_tax = 1

@@ -1,6 +1,6 @@
 #979 - Aleut
 culture = byelorussian
-religion = totemism
+religion = zoroastrian
 capital = "Aleut"
 trade_goods = unknown
 base_tax = 1

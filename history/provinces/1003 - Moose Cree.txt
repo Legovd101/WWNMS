@@ -1,6 +1,6 @@
 #1003 - Moose Cree
 culture = rajput
-religion = totemism
+religion = hinduism
 capital = "Moose Cree"
 trade_goods = unknown
 base_tax = 1

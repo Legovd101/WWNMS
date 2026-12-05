@@ -1,7 +1,7 @@
 #786 - Carmen
 culture = dagestani
 discovered_by = south_american
-religion = animism
+religion = coptic
 capital = "Carmen"
 trade_goods = unknown
 base_tax = 1

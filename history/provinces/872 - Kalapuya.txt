@@ -1,6 +1,6 @@
 #872 - Kalapuya
 culture = ruthenian
-religion = totemism
+religion = orthodox
 capital = "Siuslaw"
 trade_goods = unknown
 base_tax = 2

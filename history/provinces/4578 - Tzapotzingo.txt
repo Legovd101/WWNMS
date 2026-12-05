@@ -1,6 +1,6 @@
 # No previous file for Tzapotzingo
 culture = vindhyan
-religion = nahuatl
+religion = catholic
 owner = DLH
 controller = DLH
 is_city = yes

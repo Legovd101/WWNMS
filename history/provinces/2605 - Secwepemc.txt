@@ -1,6 +1,6 @@
 # No previous file for Secwepemc
 culture = novgorodian
-religion = totemism
+religion = orthodox
 capital = "Secwepemc"
 trade_goods = unknown
 base_tax = 1

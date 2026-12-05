@@ -1,6 +1,6 @@
 #946 - Wyandot
 culture = mon
-religion = totemism
+religion = animism
 capital = "Wyandot"
 trade_goods = unknown
 base_tax = 1

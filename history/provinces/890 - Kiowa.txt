@@ -1,6 +1,6 @@
 #890 - Kiowa
 culture = moroccan#Old plains people
-religion = totemism
+religion = catholic
 capital = "Kiowa"
 trade_goods = unknown
 base_tax = 1

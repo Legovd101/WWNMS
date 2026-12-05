@@ -1,6 +1,6 @@
 # No previous file for Quinnipiac
 culture = yorumba
-religion = totemism
+religion = shamanism
 capital = "Quinnipiac"
 trade_goods = unknown
 base_tax = 2

@@ -1,6 +1,6 @@
 # 2019 - Nimiipu
 culture = ryazanian
-religion = totemism
+religion = orthodox
 capital = "Nimiipu"
 trade_goods = unknown
 base_tax = 1

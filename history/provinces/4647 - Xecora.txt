@@ -1,6 +1,6 @@
 # No previous file for Xecora
 culture = vindhyan
-religion = animism
+religion = catholic
 capital = "Xecora"
 trade_goods = unknown
 base_tax = 1

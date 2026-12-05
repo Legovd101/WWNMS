@@ -1,6 +1,6 @@
 #2017 - Nehiyawewin
 culture = novgorodian
-religion = totemism
+religion = orthodox
 capital = "Nehiyawewin"
 trade_goods = unknown
 base_tax = 1

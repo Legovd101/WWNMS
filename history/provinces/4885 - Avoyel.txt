@@ -1,6 +1,6 @@
 # No previous file for Avoyel
 culture = gunwinyguan
-religion = totemism
+religion = dreamtime
 capital = "Avoyel"
 trade_goods = unknown
 base_tax = 3

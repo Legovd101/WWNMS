@@ -2,7 +2,7 @@
 owner = GUJ
 controller = GUJ
 culture = malvi
-religion = totemism
+religion = hinduism
 capital = "Attignawantan"
 trade_goods = fur
 base_tax = 2

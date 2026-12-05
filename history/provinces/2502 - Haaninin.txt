@@ -1,6 +1,6 @@
 # No previous file for Haaninin
 culture = russian
-religion = totemism
+religion = orthodox
 capital = "Haaninin"
 trade_goods = fur
 base_tax = 1

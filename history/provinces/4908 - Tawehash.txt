@@ -1,6 +1,6 @@
 # No previous file for Tawehash
 culture = tunisian
-religion = totemism
+religion = catholic
 capital = "Tawehash"
 trade_goods = unknown
 base_tax = 3

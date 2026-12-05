@@ -1,6 +1,6 @@
 # No previous file for Ohlone
 culture = romagnan
-religion = totemism
+religion = catholic
 capital = "Ohlone"
 trade_goods = unknown
 base_tax = 4

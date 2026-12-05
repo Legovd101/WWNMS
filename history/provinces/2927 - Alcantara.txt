@@ -1,7 +1,7 @@
 # - Alcantara
 culture = pahari
 discovered_by = south_american
-religion = animism
+religion = nestorian
 capital = "Alcantara"
 trade_goods = unknown
 base_tax = 1

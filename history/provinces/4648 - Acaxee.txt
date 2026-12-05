@@ -1,6 +1,6 @@
 # No previous file for Acaxee
 culture = vindhyan
-religion = animism
+religion = catholic
 capital = "Acaxee"
 trade_goods = unknown
 base_tax = 1

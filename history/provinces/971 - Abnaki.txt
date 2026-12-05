@@ -2,7 +2,7 @@
 owner = BEN
 controller = BEN
 culture = nupe
-religion = totemism
+religion = shamanism
 capital = "Abnaki"
 trade_goods = naval_supplies
 base_tax = 1

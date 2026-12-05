@@ -1,6 +1,6 @@
 # No previous file for Kuttawa
 culture = kulin
-religion = totemism
+religion = dreamtime
 capital = "Kuttawa"
 trade_goods = unknown
 base_tax = 3

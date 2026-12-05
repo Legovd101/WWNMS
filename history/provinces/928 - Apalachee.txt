@@ -1,6 +1,6 @@
 #928 - Apalachee
 culture = paman
-religion = totemism
+religion = dreamtime
 capital = "Apalachee"
 trade_goods = unknown
 base_tax = 2

@@ -1,6 +1,6 @@
 #500 - St. Vincent
 culture = wallonian
-religion = animism
+religion = catholic
 capital = "St. Vincent"
 trade_goods = unknown
 base_tax = 4

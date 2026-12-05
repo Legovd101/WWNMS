@@ -2,7 +2,7 @@
 culture = hungarian
 discovered_by = south_american
 discovered_by = MCA
-religion = animism
+religion = catholic
 capital = "Panama"
 trade_goods = unknown
 base_tax = 1

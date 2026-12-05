@@ -1,7 +1,7 @@
 #753 - Rio Grande
 culture = sinhala
 discovered_by = south_american
-religion = animism
+religion = nestorian
 capital = "Rio Grande"
 trade_goods = unknown
 base_tax = 3

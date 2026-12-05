@@ -1,6 +1,6 @@
 # No previous file for Laguneros
 culture = sicilian
-religion = animism
+religion = catholic
 capital = "Laguneros"
 trade_goods = unknown
 base_tax = 1

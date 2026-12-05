@@ -2,7 +2,7 @@
 owner = GMI
 controller = GMI
 culture = yura
-religion = totemism
+religion = dreamtime
 capital = "Cherokee"
 trade_goods = naval_supplies
 base_tax = 2

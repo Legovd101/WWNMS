@@ -2,7 +2,7 @@
 owner = DLH
 controller = DLH
 culture = kanauji
-religion = nahuatl
+religion = catholic
 capital = "Totopec"
 trade_goods = grain
 base_tax = 3

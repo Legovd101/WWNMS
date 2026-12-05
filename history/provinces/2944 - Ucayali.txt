@@ -2,7 +2,7 @@
 culture = latvian
 discovered_by = south_american
 discovered_by = andean
-religion = inti
+religion = coptic
 capital = "Ucayali"
 trade_goods = unknown
 base_tax = 1

@@ -1,6 +1,6 @@
 # No previous file for Yadkin
 culture = nyoongah
-religion = totemism
+religion = dreamtime
 capital = "Yadkin"
 trade_goods = unknown
 base_tax = 2

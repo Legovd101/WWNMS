@@ -1,6 +1,6 @@
 # No previous file for Kilatika
 culture = khmer
-religion = totemism
+religion = animism
 capital = "Kilatika"
 trade_goods = unknown
 base_tax = 1

@@ -1,6 +1,6 @@
 #865 - Cochimi
 culture = dalmatian
-religion = animism
+religion = catholic
 capital = "Cochimi"
 trade_goods = unknown
 base_tax = 1

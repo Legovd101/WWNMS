@@ -1,6 +1,6 @@
 #934 - Shawnee
 culture = kulin
-religion = totemism
+religion = dreamtime
 capital = "Tsoyaha"
 trade_goods = grain
 base_tax = 1

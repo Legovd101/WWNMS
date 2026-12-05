@@ -1,6 +1,6 @@
 # No previous file for Tachi
 culture = romagnan
-religion = totemism
+religion = catholic
 capital = "Tachi"
 trade_goods = unknown
 base_tax = 1

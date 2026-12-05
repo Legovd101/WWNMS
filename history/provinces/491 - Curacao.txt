@@ -1,6 +1,6 @@
 #491 - Curacao
 culture = aquitaine
-religion = animism
+religion = catholic
 capital = "Curacao"
 trade_goods = unknown
 base_tax = 3

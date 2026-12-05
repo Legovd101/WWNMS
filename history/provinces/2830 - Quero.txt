@@ -2,7 +2,7 @@
 owner = LIT
 controller = LIT
 culture = pruthenian
-religion = inti
+religion = coptic
 capital = "Quero"
 trade_goods = wool
 base_tax = 1

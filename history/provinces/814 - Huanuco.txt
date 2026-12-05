@@ -2,7 +2,7 @@
 owner = LIT
 controller = LIT
 culture = latvian
-religion = inti
+religion = coptic
 capital = "Huanuco"
 trade_goods = grain
 base_tax = 2

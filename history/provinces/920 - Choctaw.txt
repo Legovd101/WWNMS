@@ -2,7 +2,7 @@
 owner = GMI
 controller = GMI
 culture = gunwinyguan
-religion = totemism
+religion = dreamtime
 capital = "Choctaw"
 trade_goods = cotton
 base_tax = 2

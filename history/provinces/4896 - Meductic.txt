@@ -1,6 +1,6 @@
 # No previous file for Meductic
 culture = gujarati
-religion = totemism
+religion = hinduism
 capital = "Meductic"
 trade_goods = unknown
 base_tax = 2

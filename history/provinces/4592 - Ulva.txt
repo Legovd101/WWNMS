@@ -1,6 +1,6 @@
 # No previous file for Ulva
 culture = hungarian
-religion = animism
+religion = catholic
 capital = "Ulva"
 trade_goods = unknown
 base_tax = 1

@@ -1,6 +1,6 @@
 # No previous file for Xicaque
 culture = transylvanian
-religion = animism
+religion = catholic
 capital = "Xicaque"
 trade_goods = unknown
 base_tax = 1

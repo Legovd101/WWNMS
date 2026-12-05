@@ -1,6 +1,6 @@
 #976 - Tlingit
 culture = byelorussian
-religion = totemism
+religion = orthodox
 capital = "Tlingit"
 trade_goods = unknown
 base_tax = 1

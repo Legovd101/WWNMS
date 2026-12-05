@@ -1,6 +1,6 @@
 # No previous file for Waxhaw
 culture = nyoongah
-religion = totemism
+religion = dreamtime
 capital = "Waxhaw"
 trade_goods = unknown
 base_tax = 1

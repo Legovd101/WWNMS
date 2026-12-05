@@ -1,7 +1,7 @@
 #765 - Minas Gerais
 culture = japanese
 discovered_by = south_american
-religion = animism
+religion = shinto
 capital = "Sabará"
 trade_goods = unknown
 base_tax = 2

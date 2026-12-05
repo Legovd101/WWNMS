@@ -1,6 +1,6 @@
 # No previous file for Kalapuya
 culture = ruthenian
-religion = totemism
+religion = orthodox
 capital = "Kalapuya"
 trade_goods = unknown
 base_tax = 1

@@ -1,6 +1,6 @@
 #855 - Huichol
 culture = vindhyan
-religion = nahuatl
+religion = catholic
 capital = "Huichol"
 trade_goods = unknown
 base_tax = 2

@@ -1,6 +1,6 @@
 #489 - Tortuga
 culture = occitain
-religion = animism
+religion = catholic
 capital = "Tortuga"
 trade_goods = unknown
 base_tax = 2

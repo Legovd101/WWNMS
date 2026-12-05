@@ -1,6 +1,6 @@
 #929 - Muskogee
 culture = paman
-religion = totemism
+religion = dreamtime
 capital = "Guale"
 trade_goods = unknown
 base_tax = 2

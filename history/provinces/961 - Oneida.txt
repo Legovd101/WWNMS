@@ -2,7 +2,7 @@
 owner = BEN
 controller = BEN
 culture = mossi
-religion = totemism
+religion = shamanism
 capital = "Oneida"
 trade_goods = fur
 base_tax = 2

@@ -1,7 +1,7 @@
 #768 - Guayra
 culture = japanese
 discovered_by = south_american
-religion = animism
+religion = shinto
 capital = "Guayra"
 trade_goods = unknown
 base_tax = 1

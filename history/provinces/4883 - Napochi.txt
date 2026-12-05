@@ -1,6 +1,6 @@
 # No previous file for Napochi
 culture = aboriginal
-religion = totemism
+religion = dreamtime
 capital = "Napochi"
 trade_goods = unknown
 base_tax = 3

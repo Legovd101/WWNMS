@@ -2,7 +2,7 @@
 owner = ITA
 controller = ITA
 culture = umbrian
-religion = totemism
+religion = catholic
 capital = "Cochiti"
 trade_goods = salt
 base_tax = 2

@@ -1,7 +1,7 @@
 #754 - Itamaraca
 culture = oriya
 discovered_by = south_american
-religion = animism
+religion = nestorian
 capital = "Filipeia"
 trade_goods = unknown
 base_tax = 2

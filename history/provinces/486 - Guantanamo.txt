@@ -1,6 +1,6 @@
 #486 - Guantanamo		
 culture = burgundian
-religion = animism
+religion = catholic
 capital = "Guantanamo"
 trade_goods = unknown
 base_tax = 2

@@ -1,6 +1,6 @@
 # No previous file for Camaguey
 culture = burgundian
-religion = animism
+religion = catholic
 capital = "Camaguey"
 trade_goods = unknown
 base_tax = 2

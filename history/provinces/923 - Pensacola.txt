@@ -1,6 +1,6 @@
 #923 - Pensacola
 culture = gamilaraay
-religion = totemism
+religion = dreamtime
 capital = "Pensacola"
 trade_goods = unknown
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = FRA
 controller = FRA
 culture = normand
-religion = mesoamerican_religion
+religion = catholic
 capital = "Sotuta"
 trade_goods = fish
 base_tax = 4

@@ -2,7 +2,7 @@
 owner = GMI
 controller = GMI
 culture = aboriginal
-religion = totemism
+religion = dreamtime
 capital = "Chiaha"
 trade_goods = fur
 base_tax = 2

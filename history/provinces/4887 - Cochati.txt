@@ -1,6 +1,6 @@
 # No previous file for Cochati
 culture = tunisian
-religion = totemism
+religion = catholic
 capital = "Cochati"
 trade_goods = unknown
 base_tax = 3
