@@ -1,6 +1,6 @@
 #651 - Sulu
 culture = filipino
-religion = animism
+religion = shamanism
 capital = "Jolo"
 trade_goods = unknown
 base_tax = 4

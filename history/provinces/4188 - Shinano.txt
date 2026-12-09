@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = aztek
-religion = shinto
+religion = nahuatl
 capital = "Nagano"
 trade_goods = livestock
 base_tax = 2

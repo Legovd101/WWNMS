@@ -2,7 +2,7 @@
 owner = MAL
 controller = MAL
 culture = bambara
-religion = animism
+religion = shamanism
 capital = "Ternate"
 trade_goods = cloves
 base_tax = 5

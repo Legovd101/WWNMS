@@ -1,7 +1,7 @@
 owner = MAY
 controller = MAY
 culture = putun
-religion = shamanism#Fetishism
+religion = mesoamerican_religion#Fetishism
 capital = "Kazembe Luapula"
 trade_goods = copper
 base_tax = 3

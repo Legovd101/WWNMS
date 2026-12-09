@@ -2,7 +2,7 @@
 owner = KON
 controller = KON
 culture = kongolese
-religion = catholic
+religion = jewish
 capital = "Beja"
 trade_goods = livestock
 base_tax = 3

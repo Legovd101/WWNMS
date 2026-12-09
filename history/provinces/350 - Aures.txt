@@ -2,7 +2,7 @@
 owner = SYO
 controller = SYO
 culture = sawabantu
-religion = jewish
+religion = sunni
 capital = "Laghwat"
 trade_goods = livestock
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = papuan
-religion = vajrayana
+religion = sunni
 capital = "Korla"
 trade_goods = grain
 base_tax = 1

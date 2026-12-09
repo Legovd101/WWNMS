@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = bilala
-religion = buddhism
+religion = sunni
 capital = "Mergui"
 trade_goods = chinaware
 base_tax = 4

@@ -1,6 +1,6 @@
 #2713 - Gorontalo
 culture = bambara
-religion = animism
+religion = shamanism
 capital = "Gorontalo"
 trade_goods = unknown
 base_tax = 2

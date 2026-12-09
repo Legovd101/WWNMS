@@ -2,7 +2,7 @@
 owner = KON
 controller = KON
 culture = luba
-religion = sunni
+religion = jewish
 capital = "Sidi Ifni"
 trade_goods = fish
 base_tax = 1

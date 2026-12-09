@@ -1,6 +1,6 @@
 # No previous file for Missiquoi
 culture = mossi
-religion = animism
+religion = shamanism
 capital = "Missisquoi"
 trade_goods = unknown
 base_tax = 2

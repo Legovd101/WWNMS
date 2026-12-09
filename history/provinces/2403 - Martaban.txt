@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = hausa
-religion = buddhism
+religion = sunni
 capital = "Moulmein"
 trade_goods = chinaware
 base_tax = 3

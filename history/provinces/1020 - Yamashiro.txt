@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = aztek
-religion = shinto
+religion = nahuatl
 capital = "Kyoto"
 trade_goods = silk
 base_tax = 6

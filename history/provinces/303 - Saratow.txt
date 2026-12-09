@@ -2,7 +2,7 @@
 owner = GBR
 controller = GBR
 culture = welsh
-religion = sunni
+religion = buddhism
 base_tax = 4
 base_production = 4
 trade_goods = livestock

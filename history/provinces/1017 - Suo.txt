@@ -2,7 +2,7 @@
 owner = ZIM
 controller = ZIM
 culture = bemba
-religion = shinto
+religion = nahuatl
 capital = "Yamaguchi"
 trade_goods = silk
 base_tax = 4

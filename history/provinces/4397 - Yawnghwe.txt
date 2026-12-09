@@ -2,7 +2,7 @@
 owner = BLA
 controller = BLA
 culture = cheyenne
-religion = buddhism
+religion = sunni
 capital = "Yawnghwe"
 trade_goods = cotton
 base_tax = 2

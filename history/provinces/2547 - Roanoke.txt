@@ -1,6 +1,6 @@
 # No previous file for Roanoke
 culture = aka
-religion = animism
+religion = shamanism
 capital = "Nanticoke"
 trade_goods = unknown
 base_tax = 2

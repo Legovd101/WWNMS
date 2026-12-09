@@ -1,7 +1,7 @@
 owner = KBO
 controller = KBO
 culture = fulani
-religion = buddhism
+religion = sunni
 capital = "Bangkok"
 trade_goods = grain
 base_tax = 3

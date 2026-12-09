@@ -2,7 +2,7 @@
 owner = BLA
 controller = BLA
 culture = plains_cree
-religion = buddhism
+religion = sunni
 capital = "Lamphun"
 trade_goods = grain
 base_tax = 4

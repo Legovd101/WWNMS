@@ -2,7 +2,7 @@
 owner = BLA
 controller = BLA
 culture = arapaho
-religion = buddhism
+religion = sunni
 capital = "Yamethin"
 trade_goods = ivory
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = BLA
 controller = BLA
 culture = blackfoot
-religion = buddhism
+religion = sunni
 capital = "Dagon"
 trade_goods = grain
 base_tax = 5

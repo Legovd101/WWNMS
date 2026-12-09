@@ -1,7 +1,7 @@
 owner = KBO
 controller = KBO
 culture = tunjur
-religion = animism
+religion = sunni
 capital = "Champasak"
 trade_goods = tea
 base_tax = 4

@@ -1,6 +1,6 @@
 #2714 - Palu
 culture = bambara
-religion = animism
+religion = shamanism
 capital = "Palu"
 trade_goods = unknown
 base_tax = 3

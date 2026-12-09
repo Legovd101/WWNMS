@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = al_misr_arabic
-religion = confucianism
+religion = sunni
 capital = "Nanyang"
 trade_goods = gems#Duyo Jade
 base_tax = 4

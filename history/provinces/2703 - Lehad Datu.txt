@@ -2,7 +2,7 @@
 owner = MAL
 controller = MAL
 culture = bozo
-religion = animism
+religion = shamanism
 capital = "Lehad Datu"
 trade_goods = spices
 base_tax = 3

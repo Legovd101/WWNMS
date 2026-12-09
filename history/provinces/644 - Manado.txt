@@ -1,6 +1,6 @@
 #644 - Manado
 culture = bambara
-religion = animism
+religion = shamanism
 capital = "Manado"
 trade_goods = unknown
 base_tax = 4

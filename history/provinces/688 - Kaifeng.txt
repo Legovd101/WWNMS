@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = al_misr_arabic
-religion = confucianism
+religion = sunni
 capital = "Kaifeng"
 trade_goods = chinaware
 base_tax = 8

@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = fulani
-religion = buddhism
+religion = sunni
 capital = "Ayutthaya"
 trade_goods = ivory
 base_tax = 8

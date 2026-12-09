@@ -2,7 +2,7 @@
 owner = GBR
 controller = GBR
 culture = scottish
-religion = sunni
+religion = buddhism
 capital = "Borisoglebsk"
 trade_goods = livestock
 base_tax = 2

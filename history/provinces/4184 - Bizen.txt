@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = totonac
-religion = shinto
+religion = nahuatl
 capital = "Okayama"
 trade_goods = iron
 base_tax = 3

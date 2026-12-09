@@ -1,6 +1,6 @@
 #2010 - Connecticut
 culture = yorumba
-religion = animism
+religion = shamanism
 capital = "Connecticut"
 trade_goods = fish
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = BLA
 controller = BLA
 culture = arapaho
-religion = buddhism
+religion = sunni
 capital = "Ava"
 trade_goods = gems#Burmese Emerald/Myanmar Jade
 base_tax = 6

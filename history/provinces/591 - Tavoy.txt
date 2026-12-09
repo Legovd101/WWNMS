@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = bilala
-religion = buddhism
+religion = sunni
 capital = "Tavoy"
 trade_goods = naval_supplies
 base_tax = 4

@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = senegambian
-religion = buddhism
+religion = sunni
 capital = "Chaktomuk"
 trade_goods = iron
 base_tax = 5

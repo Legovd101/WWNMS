@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = hausa
-religion = buddhism
+religion = sunni
 capital = "Phitsanulok"
 trade_goods = livestock
 base_tax = 4

@@ -1,6 +1,6 @@
 #648 - Halmahera
 culture = bambara
-religion = animism
+religion = shamanism
 capital = "Halmahera"
 trade_goods = unknown
 base_tax = 2

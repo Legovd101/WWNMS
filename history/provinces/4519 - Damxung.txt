@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = polynesian
-religion = vajrayana
+religion = tapuism
 capital = "Damxung"
 trade_goods = wool
 base_tax = 1

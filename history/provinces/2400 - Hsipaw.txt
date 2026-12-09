@@ -2,7 +2,7 @@
 owner = BLA
 controller = BLA
 culture = bungi
-religion = buddhism
+religion = sunni
 capital = "Hsipaw"
 trade_goods = grain
 base_tax = 3

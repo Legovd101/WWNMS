@@ -1,6 +1,6 @@
 #653 - Lanao
 culture = songhai
-religion = animism
+religion = shamanism
 capital = "Marawi"
 trade_goods = spices
 is_city = yes

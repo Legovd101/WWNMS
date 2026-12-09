@@ -1,6 +1,6 @@
 #4351 - Buglas
 culture = dyola
-religion = animism
+religion = shamanism
 capital = "Silay"
 trade_goods = sugar
 base_tax = 2

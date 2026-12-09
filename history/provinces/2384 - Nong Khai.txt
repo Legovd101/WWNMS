@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = kanuri
-religion = buddhism
+religion = sunni
 capital = "Nong Khai"
 trade_goods = silk
 base_tax = 2

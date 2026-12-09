@@ -1,6 +1,6 @@
 #4353 - Leyte
 culture = dyola
-religion = animism
+religion = shamanism
 capital = "Leyte"
 trade_goods = unknown
 base_tax = 2

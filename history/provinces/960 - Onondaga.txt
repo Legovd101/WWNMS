@@ -2,7 +2,7 @@
 owner = BEN
 controller = BEN
 culture = mossi
-religion = animism
+religion = shamanism
 capital = "Onondaga"
 trade_goods = fur
 base_tax = 3

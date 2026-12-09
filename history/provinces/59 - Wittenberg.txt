@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = shoshone
-religion = catholic
+religion = totemism
 capital = "Wittenberg"
 trade_goods = wool
 base_tax = 4

@@ -2,7 +2,7 @@
 owner = KON
 controller = KON
 culture = kongolese
-religion = sunni
+religion = jewish
 capital = "Tangier"
 trade_goods = cloth
 base_tax = 3

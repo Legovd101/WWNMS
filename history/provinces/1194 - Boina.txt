@@ -2,7 +2,7 @@
 owner = DAN
 controller = DAN
 culture = danish#Malagasy
-religion = shamanism#Fetishism
+religion = norse_pagan_reformed#Fetishism
 capital = "Besalampy"
 trade_goods = fish
 base_tax = 2

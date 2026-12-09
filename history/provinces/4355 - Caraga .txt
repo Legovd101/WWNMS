@@ -1,6 +1,6 @@
 #4355 - Caraga
 culture = songhai
-religion = animism
+religion = shamanism
 capital = "Caraga"
 trade_goods = unknown
 base_tax = 1

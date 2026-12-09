@@ -2,7 +2,7 @@
 owner = BLA
 controller = BLA
 culture = blackfoot
-religion = buddhism
+religion = sunni
 capital = "Toungoo"
 trade_goods = chinaware
 base_tax = 5

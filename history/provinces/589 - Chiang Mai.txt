@@ -2,7 +2,7 @@
 owner = BLA
 controller = BLA
 culture = plains_cree
-religion = buddhism
+religion = sunni
 capital = "Chiang Mai"
 trade_goods = ivory
 base_tax = 7

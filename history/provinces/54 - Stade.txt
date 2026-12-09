@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = shoshone
-religion = catholic
+religion = totemism
 capital = "Stade"
 trade_goods = fish
 base_tax = 2

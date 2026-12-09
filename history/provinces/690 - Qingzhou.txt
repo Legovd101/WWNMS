@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = turkish
-religion = confucianism
+religion = ibadi
 capital = "Qingzhou"
 trade_goods = iron
 base_tax = 5

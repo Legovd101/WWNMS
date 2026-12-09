@@ -2,7 +2,7 @@
 owner = GBR
 controller = GBR
 culture = scottish
-religion = sunni
+religion = buddhism
 capital = "Sarai"
 trade_goods = wool
 base_tax = 6

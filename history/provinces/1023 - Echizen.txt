@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = aztek
-religion = shinto
+religion = nahuatl
 capital = "Takefu"
 trade_goods = paper
 base_tax = 3

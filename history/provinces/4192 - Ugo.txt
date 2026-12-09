@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = purepecha
-religion = shinto
+religion = nahuatl
 capital = "Akita"
 trade_goods = fish
 base_tax = 2

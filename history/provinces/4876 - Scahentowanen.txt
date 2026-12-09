@@ -1,6 +1,6 @@
 # No previous file for Scahentowanen
 culture = fon
-religion = animism
+religion = shamanism
 capital = "Scahentowanen"
 trade_goods = unknown
 base_tax = 2

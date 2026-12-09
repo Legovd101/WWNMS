@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = polynesian
-religion = vajrayana
+religion = tapuism
 capital = "Markam"
 trade_goods = livestock
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = shoshone
-religion = catholic
+religion = totemism
 capital = "Erfurt"
 trade_goods = dyes#Woad, also a center for glassmaking
 base_tax = 5

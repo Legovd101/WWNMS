@@ -1,6 +1,6 @@
 #2702 - Butuan
 culture = songhai
-religion = animism
+religion = shamanism
 capital = "Butuan"
 trade_goods = gems
 base_tax = 2

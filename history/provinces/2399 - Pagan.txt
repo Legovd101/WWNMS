@@ -2,7 +2,7 @@
 owner = BLA
 controller = BLA
 culture = arapaho
-religion = buddhism
+religion = sunni
 capital = "Pagan"
 trade_goods = tropical_wood
 base_tax = 4

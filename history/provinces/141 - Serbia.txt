@@ -2,7 +2,7 @@
 owner = MPC
 controller = MPC
 culture = huarpe
-religion = orthodox
+religion = buddhism
 capital = "Smederevo"
 trade_goods = grain
 base_tax = 3

@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = melanesian
-religion = vajrayana
+religion = sunni
 capital = "Taozhou"
 trade_goods = chinaware
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = al_misr_arabic
-religion = confucianism
+religion = sunni
 capital = "Xuzhou"
 trade_goods = iron
 base_tax = 6

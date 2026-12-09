@@ -2,7 +2,7 @@
 owner = BLA
 controller = BLA
 culture = bungi
-religion = animism
+religion = sunni
 capital = "Kale"
 trade_goods = ivory
 base_tax = 3

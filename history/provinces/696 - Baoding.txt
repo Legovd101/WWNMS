@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = turkish
-religion = confucianism
+religion = sunni
 capital = "Baoding"
 trade_goods = chinaware
 base_tax = 3

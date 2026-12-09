@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = maori
-religion = confucianism
+religion = sunni
 capital = "Tianshui"
 trade_goods = grain
 base_tax = 2

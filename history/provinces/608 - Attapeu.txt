@@ -1,7 +1,7 @@
 owner = KBO
 controller = KBO
 culture = tunjur
-religion = animism
+religion = sunni
 capital = "Attapeu"
 trade_goods = ivory
 base_tax = 2

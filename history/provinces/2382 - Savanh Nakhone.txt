@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = kanuri
-religion = animism
+religion = sunni
 capital = "Luang Namtha"
 trade_goods = copper
 base_tax = 3

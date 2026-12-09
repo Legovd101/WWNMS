@@ -1,6 +1,6 @@
 # No previous file for Mohetan
 culture = dagomba
-religion = animism
+religion = shamanism
 capital = "Mohetan"
 trade_goods = unknown
 base_tax = 3

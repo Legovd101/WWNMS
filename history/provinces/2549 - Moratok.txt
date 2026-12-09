@@ -3,7 +3,7 @@ latent_trade_goods = {
 	coal 
 }
 culture = aka
-religion = animism
+religion = shamanism
 capital = "Moratok"
 trade_goods = unknown
 base_tax = 1

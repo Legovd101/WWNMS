@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = senegambian
-religion = hinduism
+religion = sunni
 capital = "Panduranga"
 trade_goods = fish
 base_tax = 4

@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = shoshone
-religion = catholic
+religion = totemism
 capital = "Lüneburg"
 trade_goods = salt
 base_tax = 3

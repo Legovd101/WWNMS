@@ -2,7 +2,7 @@
 owner = DAN
 controller = DAN
 culture = danish#Malagasy
-religion = shamanism#Fetishism
+religion = norse_pagan_reformed#Fetishism
 capital = "Ambilobe"
 trade_goods = slaves
 base_tax = 1

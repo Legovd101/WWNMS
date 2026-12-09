@@ -2,7 +2,7 @@
 owner = ZIM
 controller = ZIM
 culture = khoisan#Was really Ryukuan
-religion = animism
+religion = nahuatl
 capital = "Shuri"
 trade_goods = chinaware
 base_tax = 2

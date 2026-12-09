@@ -2,7 +2,7 @@
 owner = MPC
 controller = MPC
 culture = mapuche
-religion = orthodox
+religion = manichean
 capital = "Krujë"
 trade_goods = wool
 base_tax = 2

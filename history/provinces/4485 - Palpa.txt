@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = polynesian
-religion = hinduism
+religion = shiite
 capital = "Palpa"
 trade_goods = naval_supplies
 base_tax = 2

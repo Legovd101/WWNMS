@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = senegambian
-religion = buddhism
+religion = sunni
 capital = "Kampot"
 trade_goods = grain
 base_tax = 4

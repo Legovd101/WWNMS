@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = aztek
-religion = shinto
+religion = nahuatl
 capital = "Kiyosu"
 trade_goods = dyes
 base_tax = 4

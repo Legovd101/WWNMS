@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = kanuri
-religion = buddhism
+religion = sunni
 capital = "Muang Khoun"
 trade_goods = grain
 base_tax = 2

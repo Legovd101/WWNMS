@@ -1,7 +1,7 @@
 owner = KBO
 controller = KBO
 culture = kanuri
-religion = buddhism
+religion = sunni
 capital = "Sip Et"
 trade_goods = ivory
 base_tax = 2

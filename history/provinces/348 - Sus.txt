@@ -2,7 +2,7 @@
 owner = KON
 controller = KON
 culture = luba
-religion = sunni
+religion = jewish
 capital = "Taroudant"
 trade_goods = sugar
 base_tax = 5

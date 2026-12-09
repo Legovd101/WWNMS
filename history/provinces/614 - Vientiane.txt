@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = hausa
-religion = buddhism
+religion = sunni
 capital = "Vientiane"
 trade_goods = grain
 base_tax = 5

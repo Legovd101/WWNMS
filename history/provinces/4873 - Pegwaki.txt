@@ -1,6 +1,6 @@
 # No previous file for Pegwaki
 culture = nupe
-religion = animism
+religion = shamanism
 capital = "Pegwaki"
 trade_goods = unknown
 base_tax = 2

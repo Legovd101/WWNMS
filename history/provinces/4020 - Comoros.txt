@@ -1,6 +1,6 @@
 #4020 - Comoros
 culture = danish#Malagasy
-religion = sunni
+religion = norse_pagan_reformed
 capital = "Ndzuwani"
 native_size = 40
 trade_goods = unknown

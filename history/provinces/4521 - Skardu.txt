@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = papuan
-religion = vajrayana
+religion = tapuism
 capital = "Skardu"
 trade_goods = wool
 base_tax = 1

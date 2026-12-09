@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = polynesian
-religion = hinduism
+religion = shiite
 capital = "Kathmandu"
 trade_goods = incense
 base_tax = 3

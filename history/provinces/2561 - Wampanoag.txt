@@ -1,6 +1,6 @@
 # No previous file for Wampanoag
 culture = yorumba
-religion = animism
+religion = shamanism
 capital = "Wampanoag"
 trade_goods = unknown
 base_tax = 3

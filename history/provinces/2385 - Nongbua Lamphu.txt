@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = tuareg
-religion = buddhism
+religion = sunni
 capital = "Nongbua Lamphu"
 trade_goods = grain
 base_tax = 2

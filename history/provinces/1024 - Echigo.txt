@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = purepecha
-religion = shinto
+religion = nahuatl
 capital = "Naoetsu"
 trade_goods = grain
 base_tax = 4

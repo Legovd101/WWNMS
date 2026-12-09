@@ -2,7 +2,7 @@
 owner = GRE
 controller = GRE
 culture = greek
-religion = sunni
+religion = hellenic_pagan
 capital = "Indragiri"
 trade_goods = copper
 base_tax = 2

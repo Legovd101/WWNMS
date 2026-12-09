@@ -2,7 +2,7 @@
 owner = ZIM
 controller = ZIM
 culture = makua
-religion = shinto
+religion = nahuatl
 capital = "Obi"
 trade_goods = livestock
 base_tax = 3

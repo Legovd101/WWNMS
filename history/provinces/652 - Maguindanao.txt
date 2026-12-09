@@ -1,6 +1,6 @@
 #652 - Maguindanao
 culture = songhai
-religion = animism
+religion = shamanism
 capital = "Maguindanao"
 trade_goods = spices
 is_city = yes

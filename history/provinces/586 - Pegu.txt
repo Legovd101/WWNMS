@@ -2,7 +2,7 @@
 owner = BLA
 controller = BLA
 culture = blackfoot
-religion = buddhism
+religion = sunni
 capital = "Pegu"
 trade_goods = spices
 base_tax = 5

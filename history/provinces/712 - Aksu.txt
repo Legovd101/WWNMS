@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = papuan
-religion = sunni
+religion = shiite
 capital = "Aksu"
 trade_goods = cotton
 base_tax = 2

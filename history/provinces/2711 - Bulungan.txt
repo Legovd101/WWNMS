@@ -2,7 +2,7 @@
 owner = MAL
 controller = MAL
 culture = bozo
-religion = animism
+religion = shamanism
 capital = "Bulungan"
 trade_goods = tropical_wood
 base_tax = 2

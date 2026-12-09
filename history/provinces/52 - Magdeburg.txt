@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = shoshone
-religion = catholic
+religion = totemism
 base_tax = 4
 base_production = 4
 trade_goods = cloth

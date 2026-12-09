@@ -1,7 +1,7 @@
 owner = KBO
 controller = KBO
 culture = senegambian
-religion = hinduism
+religion = sunni
 capital = "Raung Dapey"
 trade_goods = grain
 base_tax = 2

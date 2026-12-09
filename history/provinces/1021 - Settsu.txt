@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = totonac
-religion = shinto
+religion = nahuatl
 capital = "Naniwa"
 trade_goods = chinaware
 base_tax = 6

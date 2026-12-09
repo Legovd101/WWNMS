@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = shoshone
-religion = catholic
+religion = totemism
 trade_goods = cloth
 capital = "Münster"
 base_tax = 4

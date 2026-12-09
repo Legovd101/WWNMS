@@ -2,7 +2,7 @@
 owner = KON
 controller = KON
 culture = yaka
-religion = sunni
+religion = jewish
 capital = "Oujda"
 trade_goods = wool
 base_tax = 3

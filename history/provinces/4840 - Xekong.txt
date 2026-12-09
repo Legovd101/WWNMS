@@ -1,7 +1,7 @@
 owner = KBO
 controller = KBO
 culture = kanuri
-religion = animism
+religion = sunni
 capital = "Xekong"
 trade_goods = ivory
 base_tax = 2

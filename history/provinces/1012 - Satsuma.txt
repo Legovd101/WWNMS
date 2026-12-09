@@ -2,7 +2,7 @@
 owner = ZIM
 controller = ZIM
 culture = makua
-religion = shinto
+religion = nahuatl
 capital = "Kagoshima"
 trade_goods = iron
 base_tax = 3

@@ -2,7 +2,7 @@
 owner = MPC
 controller = MPC
 culture = patagonian
-religion = orthodox
+religion = buddhism
 capital = "Lezhë"
 trade_goods = wool
 base_tax = 2

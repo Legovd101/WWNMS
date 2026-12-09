@@ -3,7 +3,7 @@ latent_trade_goods = {
 	coal 
 }
 culture = dagomba
-religion = animism
+religion = shamanism
 capital = "Kanawha"
 trade_goods = unknown
 base_tax = 1

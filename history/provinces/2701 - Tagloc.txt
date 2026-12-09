@@ -1,6 +1,6 @@
 #2701 - Tagloc
 culture = songhai
-religion = animism
+religion = shamanism
 capital = "Tagloc"
 trade_goods = unknown
 base_tax = 2

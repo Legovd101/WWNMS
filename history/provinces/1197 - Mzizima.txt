@@ -2,7 +2,7 @@
 owner = SWE
 controller = SWE
 culture = swedish
-religion = shamanism#Fetishism
+religion = norse_pagan_reformed#Fetishism
 capital = "Mzizima"
 is_city = yes
 base_manpower = 1

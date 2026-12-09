@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = bilala
-religion = buddhism
+religion = sunni
 capital = "Chaiya"
 trade_goods = fish
 base_tax = 2

@@ -1,6 +1,6 @@
 # No previous file for Adirondack
 culture = mossi
-religion = animism
+religion = shamanism
 capital = "Adirondack"
 trade_goods = unknown
 base_tax = 1

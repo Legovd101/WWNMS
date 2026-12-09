@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = al_misr_arabic
-religion = confucianism
+religion = sunni
 capital = "Fengyang"
 trade_goods = silk
 base_tax = 2

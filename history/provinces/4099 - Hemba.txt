@@ -1,7 +1,7 @@
 owner = MAY
 controller = MAY
 culture = putun
-religion = shamanism#Fetishism
+religion = mesoamerican_religion#Fetishism
 capital = "Hemba"
 trade_goods = iron
 base_tax = 2

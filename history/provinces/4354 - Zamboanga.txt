@@ -1,6 +1,6 @@
 #4354 - Zamboanga
 culture = songhai
-religion = animism
+religion = shamanism
 capital = "Zamboanga"
 trade_goods = unknown
 base_tax = 2

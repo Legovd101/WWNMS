@@ -1,6 +1,6 @@
 #4356 - Taytay
 culture = dyola
-religion = animism
+religion = shamanism
 capital = "Taytay"
 trade_goods = unknown
 base_tax = 2

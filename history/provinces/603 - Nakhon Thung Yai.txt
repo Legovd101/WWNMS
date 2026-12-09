@@ -2,7 +2,7 @@
 owner = KBO
 controller = KBO
 culture = fulani
-religion = buddhism
+religion = sunni
 capital = "Nakhon Thung Yai"
 trade_goods = gems#Rubies etc
 base_tax = 4

@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = matlatzinca
-religion = shinto
+religion = nahuatl
 capital = "Kamakura"
 trade_goods = iron
 base_tax = 3

@@ -2,7 +2,7 @@
 owner = VIJ
 controller = VIJ
 culture = malayalam
-religion = catholic
+religion = jain
 base_tax = 1
 base_production = 1
 trade_goods = copper

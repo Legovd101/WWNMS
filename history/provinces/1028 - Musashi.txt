@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = matlatzinca
-religion = shinto
+religion = nahuatl
 capital = "Kawagoe"
 trade_goods = fish
 base_tax = 6

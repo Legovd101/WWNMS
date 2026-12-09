@@ -2,7 +2,7 @@
 owner = ZNI
 controller = ZNI
 culture = piman
-religion = catholic
+religion = totemism
 capital = "Gniezno"
 trade_goods = cloth
 base_tax = 3

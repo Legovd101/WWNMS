@@ -2,7 +2,7 @@
 owner = BLA
 controller = BLA
 culture = cheyenne
-religion = animism
+religion = sunni
 capital = "Mawkmai"
 trade_goods = grain
 base_tax = 2
