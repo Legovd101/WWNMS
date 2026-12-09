@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 culture = powhatan
-religion = sunni
+religion = totemism
 capital = "Almaty"
 trade_goods = cloth
 base_tax = 2

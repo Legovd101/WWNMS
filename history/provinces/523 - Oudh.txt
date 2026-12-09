@@ -2,7 +2,7 @@
 owner = CUA
 controller = CUA
 culture = ge
-religion = hinduism
+religion = zun_pagan
 capital = "Lucknow"
 trade_goods = glass#Center for the production of "Mughal Glass"
 base_tax = 4

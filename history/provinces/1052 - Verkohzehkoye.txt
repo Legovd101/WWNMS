@@ -1,6 +1,6 @@
 #1052 - Verkohzehkoye
 culture = navajo
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Stanovoy"
 trade_goods = unknown
 base_tax = 1

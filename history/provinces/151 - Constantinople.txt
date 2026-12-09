@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = carib
-religion = orthodox
+religion = buddhism
 capital = "Constantinople"
 trade_goods = glass
 base_tax = 8

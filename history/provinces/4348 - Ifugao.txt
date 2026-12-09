@@ -1,6 +1,6 @@
 #4348 - Ifugao
 culture = soninke
-religion = animism
+religion = ibadi
 capital = "Ifugao"
 trade_goods = unknown
 base_tax = 1

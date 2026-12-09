@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = arawak
-religion = sunni
+religion = buddhism
 capital = "Manisa"
 trade_goods = cotton
 base_tax = 3

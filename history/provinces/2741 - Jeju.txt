@@ -2,7 +2,7 @@
 owner = ZIM
 controller = ZIM
 culture = khoisan
-religion = confucianism
+religion = ibadi
 capital = "Jeju"
 trade_goods = fish
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = TPA
 controller = TPA
 culture = tupinamba
-religion = sunni
+religion = animism
 capital = "Mashina"
 is_city = yes
 base_manpower = 1

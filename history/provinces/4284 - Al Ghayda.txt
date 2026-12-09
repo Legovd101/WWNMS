@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = lower_saxon
-religion = sunni
+religion = germanic_pagan
 capital = "Al Ghaydah"
 trade_goods = fish
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = MAY
 controller = MAY
 culture = chontales
-religion = shamanism#Fetishism
+religion = mesoamerican_religion#Fetishism
 capital = "Nkore"
 trade_goods = grain
 base_tax = 3

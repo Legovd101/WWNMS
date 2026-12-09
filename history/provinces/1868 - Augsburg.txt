@@ -2,7 +2,7 @@
 owner = TIB
 controller = TIB
 culture = bai
-religion = catholic
+religion = vajrayana
 base_tax = 7
 base_production = 6
 trade_goods = cloth#fustians

@@ -1,7 +1,7 @@
 owner = MIN
 controller = MIN
 culture = cantonese
-religion = catholic
+religion = manichean
 capital = "Fribourg"
 trade_goods = livestock
 base_tax = 3

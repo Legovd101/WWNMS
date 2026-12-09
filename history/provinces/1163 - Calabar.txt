@@ -1,6 +1,6 @@
 #1163 - Calabar
 culture = iroquois
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Calabar"
 trade_goods = slaves
 base_tax = 1

@@ -1,6 +1,6 @@
 #2683 - Mentawai
 culture = cappadocian_greek
-religion = hinduism
+religion = hellenic_pagan
 capital = "Mentawai"
 trade_goods = unknown
 base_tax = 1

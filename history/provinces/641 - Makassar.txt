@@ -2,7 +2,7 @@
 owner = INC
 controller = INC
 culture = aimara
-religion = animism
+religion = inti
 capital = "Makassar"
 trade_goods = spices
 base_tax = 5

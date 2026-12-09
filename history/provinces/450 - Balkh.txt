@@ -2,7 +2,7 @@
 owner = IRE
 controller = IRE
 culture = highland_scottish
-religion = sunni
+religion = zun_pagan
 capital = "Balkh"
 trade_goods = cotton
 base_tax = 3

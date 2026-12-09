@@ -1,6 +1,6 @@
 #646 - Ambon
 culture = chimuan
-religion = animism
+religion = inti
 capital = "Ambon"
 trade_goods = unknown
 base_tax = 5

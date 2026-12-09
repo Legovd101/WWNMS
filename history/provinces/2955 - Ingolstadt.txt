@@ -2,7 +2,7 @@
 owner = TIB
 controller = TIB
 culture = bai
-religion = catholic
+religion = vajrayana
 base_tax = 5
 base_production = 5
 trade_goods = wine#Would shift to beer over time

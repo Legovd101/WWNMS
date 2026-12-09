@@ -2,7 +2,7 @@
 owner = CRI
 controller = CRI
 culture = kazani
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Turrbal"
 trade_goods = naval_supplies
 is_city = yes

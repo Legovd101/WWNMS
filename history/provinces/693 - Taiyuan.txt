@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = al_suryah_arabic
-religion = confucianism
+religion = sunni
 capital = "Taiyuan"
 trade_goods = iron
 base_tax = 6

@@ -2,7 +2,7 @@
 owner = MPC# Part of the Bosnian kingdom
 controller = MPC
 culture = het
-religion = orthodox
+religion = buddhism
 capital = "Doboj"#or Srebrenik
 trade_goods = salt
 base_tax = 3

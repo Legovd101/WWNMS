@@ -1,7 +1,7 @@
 owner = BPR
 controller = BPR
 culture = chin
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Mai Munene"
 trade_goods = spices
 base_tax = 2

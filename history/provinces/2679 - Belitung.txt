@@ -1,6 +1,6 @@
 #2679 - Belitung
 culture = greek
-religion = hinduism
+religion = hellenic_pagan
 capital = "Belitung"
 trade_goods = unknown
 base_tax = 3

@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = carib
-religion = sunni
+religion = buddhism
 capital = "Biga"
 trade_goods = naval_supplies
 base_tax = 4

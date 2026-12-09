@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = uzbehk
-religion = confucianism
+religion = ibadi
 capital = "Wuchang"
 trade_goods = salt
 base_tax = 8

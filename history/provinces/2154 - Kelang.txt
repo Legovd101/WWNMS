@@ -1,6 +1,6 @@
 # 2154 - Kelang
 culture = khoisan
-religion = animism
+religion = ibadi
 capital = "Kelang"
 trade_goods = unknown
 base_tax = 2

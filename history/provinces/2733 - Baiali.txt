@@ -1,6 +1,6 @@
 #2733 - Baiali
 culture = kazani
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Baiali"
 trade_goods = unknown
 base_tax = 3

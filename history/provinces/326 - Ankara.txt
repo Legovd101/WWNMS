@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = guajiro
-religion = sunni
+religion = buddhism
 capital = "Ankara"
 trade_goods = cloth
 base_tax = 3

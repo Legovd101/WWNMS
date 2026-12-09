@@ -2,7 +2,7 @@
 owner = MPC
 controller = MPC
 culture = mapuche
-religion = orthodox
+religion = manichean
 capital = "Thessaloniki"
 trade_goods = cloth
 base_tax = 4

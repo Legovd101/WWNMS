@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = cham
-religion = orthodox
+religion = manichean
 capital = "Severin"
 trade_goods = livestock
 base_tax = 3

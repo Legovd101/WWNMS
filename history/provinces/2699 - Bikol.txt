@@ -1,6 +1,6 @@
 #2699 - Bikol
 culture = soninke
-religion = animism
+religion = ibadi
 capital = "Bikol"
 trade_goods = unknown
 base_tax = 2

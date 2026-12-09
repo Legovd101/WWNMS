@@ -1,6 +1,6 @@
 #4687 - Imakia
 culture = massachusset
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Imakia"
 trade_goods = unknown
 base_tax = 1

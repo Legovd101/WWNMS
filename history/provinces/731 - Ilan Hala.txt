@@ -2,7 +2,7 @@
 owner = PER
 controller = PER
 culture = luri
-religion = tengri_pagan_reformed
+religion = sunni
 capital = "Ilan Hala"
 trade_goods = naval_supplies
 base_tax = 3

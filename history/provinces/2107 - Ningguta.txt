@@ -1,7 +1,7 @@
 owner = PER
 controller = PER
 culture = baluchi
-religion = confucianism
+religion = sunni
 capital = "Ningguta"
 trade_goods = iron
 base_tax = 3

@@ -2,7 +2,7 @@
 owner = EGY
 controller = EGY
 culture = old_egyptian
-religion = orthodox
+religion = atenism
 capital = "Trikala"
 trade_goods = wool
 base_tax = 5

@@ -1,6 +1,6 @@
 # 2155 - Middag
 culture = khoisan
-religion = animism
+religion = ibadi
 capital = "Middag"
 trade_goods = unknown
 base_tax = 2

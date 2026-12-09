@@ -2,7 +2,7 @@
 owner = CCM
 controller = CCM
 culture = tecos
-religion = catholic
+religion = animism
 base_tax = 1
 base_production = 1
 trade_goods = fur

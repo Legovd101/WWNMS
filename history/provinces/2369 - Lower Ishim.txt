@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 culture = mahican
-religion = sunni
+religion = totemism
 capital = "Zhanibek"
 trade_goods = iron
 base_tax = 1

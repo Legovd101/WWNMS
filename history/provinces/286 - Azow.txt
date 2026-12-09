@@ -2,7 +2,7 @@
 owner = GBR
 controller = GBR
 culture = english
-religion = sunni
+religion = buddhism
 base_tax = 3
 base_production = 3
 trade_goods = slaves

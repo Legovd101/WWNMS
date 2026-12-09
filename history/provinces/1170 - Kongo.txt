@@ -2,7 +2,7 @@
 owner = BPR
 controller = BPR
 culture = burmese
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "M'banza Kongo"
 trade_goods = iron
 base_tax = 6

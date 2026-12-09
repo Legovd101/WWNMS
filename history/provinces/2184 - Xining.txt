@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = melanesian
-religion = vajrayana
+religion = sunni
 capital = "Xining"
 trade_goods = salt
 base_tax = 3

@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = flemish
-religion = shamanism#Fetishism
+religion = germanic_pagan#Fetishism
 capital = "Gambela"
 is_city = yes
 base_manpower = 1

@@ -2,7 +2,7 @@
 owner = CUA
 controller = CUA
 culture = charruan
-religion = hinduism
+religion = zun_pagan
 capital = "Amber"
 trade_goods = copper
 base_tax = 3

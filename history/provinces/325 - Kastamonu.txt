@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = bantu
-religion = sunni
+religion = buddhism
 capital = "Kastamonu"
 trade_goods = copper
 base_tax = 3

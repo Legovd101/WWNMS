@@ -2,7 +2,7 @@
 owner = SPA
 controller = SPA
 culture = leonese
-religion = sunni
+religion = iberian_pagan
 capital = "Bukhara"
 trade_goods = salt
 base_tax = 5

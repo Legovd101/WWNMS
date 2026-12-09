@@ -1,6 +1,6 @@
 #2720 - Lae
 culture = nogaybak
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Lae"
 trade_goods = unknown
 base_tax = 1

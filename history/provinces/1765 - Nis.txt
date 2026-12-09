@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = maipurean
-religion = orthodox
+religion = buddhism
 capital = "Sofia"
 trade_goods = iron
 base_tax = 4

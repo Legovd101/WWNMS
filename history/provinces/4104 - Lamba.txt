@@ -1,5 +1,5 @@
 culture = putun
-religion = shamanism#Fetishism
+religion = mesoamerican_religion#Fetishism
 trade_goods = unknown
 capital = "Lamba"
 base_tax = 1

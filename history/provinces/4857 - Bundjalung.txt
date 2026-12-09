@@ -3,7 +3,7 @@ latent_trade_goods = {
 	coal 
 }
 culture = kazani
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Bundjalung"
 trade_goods = unknown
 base_manpower = 1

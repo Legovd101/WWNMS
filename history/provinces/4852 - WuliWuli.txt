@@ -1,6 +1,6 @@
 #4852 - Wuli Wuli
 culture = kazani
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Wuli"
 trade_goods = unknown
 base_manpower = 1

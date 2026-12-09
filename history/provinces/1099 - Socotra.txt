@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = gothic_ger
-religion = coptic
+religion = germanic_pagan
 capital = "Suqutra"
 trade_goods = fish
 base_tax = 1

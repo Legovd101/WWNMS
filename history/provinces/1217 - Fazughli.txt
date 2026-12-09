@@ -1,6 +1,6 @@
 #1217 - Fazughli
 culture = flemish#Shilluk
-religion = shamanism#Fetishism
+religion = germanic_pagan#Fetishism
 capital = "Alays"
 native_size = 80
 native_ferocity = 4

@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = khazak
-religion = mahayana
+religion = shiite
 capital = "Cao Bang"
 trade_goods = grain
 base_tax = 2

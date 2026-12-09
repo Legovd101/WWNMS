@@ -2,7 +2,7 @@
 owner = SAL
 controller = SAL
 culture = salish
-religion = catholic
+religion = totemism
 base_tax = 5
 base_production = 5
 trade_goods = grain

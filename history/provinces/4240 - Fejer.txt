@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = madagascan
-religion = catholic
+religion = vajrayana
 capital = "Fehérvár"
 trade_goods = livestock
 base_tax = 3

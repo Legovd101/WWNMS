@@ -2,7 +2,7 @@
 owner = IRE
 controller = IRE
 culture = irish
-religion = hinduism
+religion = zun_pagan
 capital = "Barmer"
 trade_goods = livestock
 add_rajputs_or_marathas_or_nobles_effect = yes

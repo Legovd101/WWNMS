@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = khazak
-religion = mahayana
+religion = shiite
 capital = "Dong Kinh"
 trade_goods = chinaware
 base_tax = 9

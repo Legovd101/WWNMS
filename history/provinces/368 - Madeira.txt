@@ -1,6 +1,6 @@
 #368 - Madeira
 culture = jukun
-religion = animism
+religion = jewish
 capital = "Funchal"
 trade_goods = unknown
 base_tax = 4

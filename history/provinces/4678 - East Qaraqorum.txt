@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = mahri_culture
-religion = tengri_pagan_reformed
+religion = sunni
 capital = "Qaraqorum"
 trade_goods = cloth
 base_tax = 3

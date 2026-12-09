@@ -1,6 +1,6 @@
 #1220 - Dar Ja'al
 culture = pommeranian
-religion = sunni
+religion = germanic_pagan
 capital = "Bayuda"
 owner = GER
 controller = GER

@@ -2,7 +2,7 @@
 owner = SPA
 controller = SPA
 culture = andalucian
-religion = sunni
+religion = iberian_pagan
 capital = "Khiva"
 trade_goods = wool
 base_tax = 3

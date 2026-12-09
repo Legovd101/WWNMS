@@ -2,7 +2,7 @@
 owner = IRE
 controller = IRE
 culture = highland_scottish
-religion = sunni
+religion = zun_pagan
 capital = "Jalalabad"
 trade_goods = livestock
 base_tax = 4

@@ -2,7 +2,7 @@
 owner = ZIM
 controller = ZIM
 culture = nguni
-religion = confucianism
+religion = ibadi
 capital = "Hanseong"
 trade_goods = paper
 base_tax = 9

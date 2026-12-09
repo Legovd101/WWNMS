@@ -1,7 +1,7 @@
 #1115 - Brakna
 culture = slovak
 capital = "Aligh"
-religion = shamanism#Fetishism
+religion = slavic_pagan#Fetishism
 trade_goods = unknown
 base_tax = 1
 base_production = 1

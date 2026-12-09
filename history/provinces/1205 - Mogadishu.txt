@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = baltic_german
-religion = sunni
+religion = germanic_pagan
 capital = "Maqdishu"
 is_city = yes
 base_manpower = 2

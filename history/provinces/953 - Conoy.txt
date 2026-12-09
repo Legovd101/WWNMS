@@ -1,6 +1,6 @@
 #953 - Conoy
 culture = aka
-religion = shamanism
+religion = animism
 capital = "Conoy"
 trade_goods = unknown
 base_tax = 2

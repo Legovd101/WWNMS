@@ -1,6 +1,6 @@
 #2735 - Gunditjmara
 culture = astrakhani
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Gunditjmara"
 trade_goods = unknown
 base_manpower = 1

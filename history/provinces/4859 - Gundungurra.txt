@@ -1,6 +1,6 @@
 #4859 - Gundungurra
 culture = bashkir
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Gundungurra"
 trade_goods = unknown
 base_manpower = 2

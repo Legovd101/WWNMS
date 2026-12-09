@@ -2,7 +2,7 @@
 owner = AYU
 controller = AYU
 culture = shan
-religion = sunni
+religion = animism
 capital = "Sofala"
 is_city = yes
 base_manpower = 2

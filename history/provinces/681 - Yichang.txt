@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = kirgiz
-religion = confucianism
+religion = sunni
 capital = "Yichang"
 trade_goods = tea
 base_tax = 3

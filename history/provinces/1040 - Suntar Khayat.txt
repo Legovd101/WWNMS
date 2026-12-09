@@ -1,6 +1,6 @@
 #1040 - Suntar Khayat
 culture = persian
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Suntar Khayata"
 trade_goods = unknown
 base_tax = 1

@@ -1,6 +1,6 @@
 #2722 - Daru
 culture = nogaybak
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Daru"
 trade_goods = unknown
 base_tax = 1

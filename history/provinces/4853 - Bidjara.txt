@@ -1,6 +1,6 @@
 #4853 - Bidjara
 culture = kazani
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Bidjara"
 trade_goods = unknown
 base_manpower = 1

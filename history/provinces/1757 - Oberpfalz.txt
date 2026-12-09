@@ -2,7 +2,7 @@
 owner = TIB
 controller = TIB
 culture = tibetan
-religion = catholic
+religion = vajrayana
 base_tax = 3
 base_production = 3
 trade_goods = iron

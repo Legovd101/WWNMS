@@ -2,7 +2,7 @@
 owner = PER
 controller = PER
 culture = baluchi
-religion = confucianism
+religion = sunni
 capital = "Huncun"
 trade_goods = naval_supplies
 base_tax = 5

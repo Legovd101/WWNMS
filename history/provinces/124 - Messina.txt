@@ -2,7 +2,7 @@
 owner = SIC
 controller = SIC
 culture = phoenician
-religion = catholic
+religion = buddhism
 base_tax = 6
 base_production = 6
 trade_goods = fish

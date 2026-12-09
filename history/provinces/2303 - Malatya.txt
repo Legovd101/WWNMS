@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = swahili
-religion = shiite
+religion = buddhism
 capital = "Malatiya"
 trade_goods = cloth
 base_tax = 2

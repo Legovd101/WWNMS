@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = pommeranian
-religion = sunni#To represent tenous hold over the province.
+religion = germanic_pagan#To represent tenous hold over the province.
 capital = "Qasr Ibrim"
 is_city = yes
 base_manpower = 2

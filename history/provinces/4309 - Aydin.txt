@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = arawak
-religion = sunni
+religion = buddhism
 capital = "Aydin"
 trade_goods = salt#Major Ottoman Salt Work
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = RWA
 controller = RWA
 culture = masaba
-religion = hinduism
+religion = zun_pagan
 capital = "Sholhapur"
 trade_goods = cotton
 base_tax = 3

@@ -2,7 +2,7 @@
 owner = PER
 controller = PER
 culture = khorasani
-religion = tengri_pagan_reformed
+religion = sunni
 capital = "Tuwan"
 trade_goods = livestock
 base_tax = 1

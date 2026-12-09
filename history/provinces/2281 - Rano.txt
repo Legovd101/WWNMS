@@ -2,7 +2,7 @@
 owner = SEN
 controller = SEN
 culture = huron
-religion = sunni
+religion = animism
 capital = "Rano"
 trade_goods = dyes
 base_tax = 2

@@ -1,6 +1,6 @@
 #4863 - Nyaki
 culture = mishary
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Nyaki"
 trade_goods = unknown
 base_manpower = 1

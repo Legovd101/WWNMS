@@ -1,6 +1,6 @@
 #2443 - Kansk
 culture = apache
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Kansk"
 trade_goods = unknown
 base_tax = 1

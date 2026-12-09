@@ -1,5 +1,5 @@
 culture = karen
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 trade_goods = unknown
 capital = "Kaonde"
 base_tax = 1

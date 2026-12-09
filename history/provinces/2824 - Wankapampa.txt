@@ -2,7 +2,7 @@
 owner = PRM
 controller = PRM
 culture = ostyaki
-religion = inti
+religion = suomi_pagan
 capital = "Wankapampa"
 trade_goods = wool
 base_tax = 3

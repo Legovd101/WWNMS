@@ -1,5 +1,5 @@
 culture = pontic_greek
-religion = hinduism
+religion = hellenic_pagan
 capital = "Paser"
 trade_goods = unknown
 base_tax = 3

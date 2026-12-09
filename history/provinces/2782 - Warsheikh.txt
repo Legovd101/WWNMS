@@ -2,7 +2,7 @@
 owner = GUA
 controller = GUA
 culture = chacoan
-religion = sunni
+religion = animism
 capital = "Warsheikh"
 is_city = yes
 base_manpower = 1

@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = maori
-religion = confucianism
+religion = sunni
 capital = "Hanzhong"
 trade_goods = iron
 base_tax = 4

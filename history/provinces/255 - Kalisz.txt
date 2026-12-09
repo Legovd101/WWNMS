@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = sundanese
-religion = catholic
+religion = vajrayana
 capital = "Kalisz"
 trade_goods = cloth
 base_tax = 3

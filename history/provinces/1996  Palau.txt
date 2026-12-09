@@ -1,6 +1,6 @@
 #1996 - Palau
 culture = siberian
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Ngerulmud"
 trade_goods = unknown
 base_tax = 1

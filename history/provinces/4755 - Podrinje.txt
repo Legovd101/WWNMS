@@ -2,7 +2,7 @@
 owner = MPC# Part of the Bosnian kingdom
 controller = MPC
 culture = het
-religion = orthodox
+religion = manichean
 capital = "Visegrad"
 trade_goods = salt
 base_tax = 2

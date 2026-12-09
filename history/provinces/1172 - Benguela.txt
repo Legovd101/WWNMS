@@ -1,6 +1,6 @@
 #1172 - Benguela
 culture = burmese
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Benguela"
 trade_goods = unknown
 base_tax = 4

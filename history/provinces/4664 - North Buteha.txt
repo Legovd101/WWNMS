@@ -1,7 +1,7 @@
 owner = NAH
 controller = NAH
 culture = navajo
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Oroqen"
 trade_goods = livestock
 base_tax = 1

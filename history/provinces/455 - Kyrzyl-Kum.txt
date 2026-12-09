@@ -2,7 +2,7 @@
 owner = SPA
 controller = SPA
 culture = andalucian
-religion = sunni
+religion = iberian_pagan
 capital = "Kyzyl Kum"
 trade_goods = livestock
 base_tax = 1

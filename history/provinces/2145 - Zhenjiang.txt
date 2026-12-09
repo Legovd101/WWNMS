@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = uyghur
-religion = confucianism
+religion = sunni
 capital = "Zhenjiang"
 trade_goods = naval_supplies
 base_tax = 5

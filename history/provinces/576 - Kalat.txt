@@ -2,7 +2,7 @@
 owner = SPA
 controller = SPA
 culture = portugese
-religion = sunni
+religion = zun_pagan
 capital = "Kalat"
 trade_goods = dyes
 base_tax = 3

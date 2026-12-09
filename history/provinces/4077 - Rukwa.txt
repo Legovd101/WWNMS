@@ -1,6 +1,6 @@
 #4077 - Rukwa
 culture = yucatec
-religion = shamanism#Fetishism
+religion = mesoamerican_religion#Fetishism
 trade_goods = unknown
 base_tax = 2
 base_production = 2

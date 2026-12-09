@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = flemish
-religion = coptic
+religion = germanic_pagan
 capital = "Assosa"
 is_city = yes
 base_manpower = 2

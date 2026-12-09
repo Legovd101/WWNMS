@@ -1,6 +1,6 @@
 # 4691 - As
 culture = lipan
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "As"
 trade_goods = unknown
 base_tax = 1

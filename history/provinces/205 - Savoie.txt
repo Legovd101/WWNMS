@@ -2,7 +2,8 @@
 owner = MIN
 controller = MIN
 culture = cantonese
-religion = catholic
+religion = manichean
+hre = yes
 base_tax = 6
 base_production = 6
 trade_goods = cloth

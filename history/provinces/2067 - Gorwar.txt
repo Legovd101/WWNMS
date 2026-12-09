@@ -2,7 +2,7 @@
 owner = NTZ
 controller = NTZ
 culture = choctaw
-religion = hinduism
+religion = zun_pagan
 capital = "Jalor"
 trade_goods = cotton
 base_tax = 3

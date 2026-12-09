@@ -2,7 +2,7 @@
 owner = NTZ
 controller = NTZ
 culture = catawba
-religion = hinduism
+religion = zun_pagan
 capital = "Rajkot"
 trade_goods = dyes
 base_tax = 2

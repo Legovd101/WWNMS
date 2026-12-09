@@ -2,7 +2,7 @@
 owner = MAY
 controller = MAY
 culture = wastek
-religion = shamanism#Fetishism
+religion = mesoamerican_religion#Fetishism
 capital = "Nkoma"
 trade_goods = iron
 base_tax = 3

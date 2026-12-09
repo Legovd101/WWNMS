@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = nusa_tenggara
-religion = catholic
+religion = vajrayana
 capital = "Spiš"
 trade_goods = copper
 base_tax = 3

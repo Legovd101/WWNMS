@@ -2,7 +2,7 @@
 owner = TIB
 controller = TIB
 culture = miao
-religion = catholic
+religion = vajrayana
 base_tax = 7
 base_production = 7
 trade_goods = paper

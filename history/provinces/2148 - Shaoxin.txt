@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = turkmeni
-religion = confucianism
+religion = sunni
 capital = "Shaoxin"
 trade_goods = paper
 base_tax = 6

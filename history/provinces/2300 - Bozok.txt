@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = guajiro
-religion = sunni
+religion = buddhism
 capital = "Yozgat"
 trade_goods = grain
 base_tax = 3

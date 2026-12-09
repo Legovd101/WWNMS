@@ -1,6 +1,6 @@
 #1174 - Angra Pequena
 culture = zhuang
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Walvis Bay"
 trade_goods = unknown
 base_tax = 1

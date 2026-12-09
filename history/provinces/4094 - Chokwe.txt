@@ -1,7 +1,7 @@
 owner = BPR
 controller = BPR
 culture = karen
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Chokwe"
 trade_goods = ivory
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = CYA
 controller = CYA
 culture = jivaro
-religion = hinduism
+religion = zun_pagan
 capital = "Sonpur"
 trade_goods = naval_supplies
 base_tax = 2

@@ -1,6 +1,6 @@
 #1032 - Kurils
 culture = kurdish
-religion = animism
+religion = zoroastrian
 capital = "Kuril"
 trade_goods = fish
 base_tax = 1

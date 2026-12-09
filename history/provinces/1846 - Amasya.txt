@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = bantu
-religion = sunni
+religion = buddhism
 capital = "Amasya"
 trade_goods = paper#and iron
 base_tax = 4

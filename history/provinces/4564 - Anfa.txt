@@ -2,7 +2,7 @@
 owner = KON
 controller = KON
 culture = jukun
-religion = sunni
+religion = jewish
 capital = "Anfa"
 trade_goods = grain
 base_tax = 3

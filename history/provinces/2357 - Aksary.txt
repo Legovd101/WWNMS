@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 culture = maliseet
-religion = sunni
+religion = totemism
 capital = "Aksary"
 trade_goods = naval_supplies
 base_tax = 1

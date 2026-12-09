@@ -2,7 +2,7 @@
 owner = IRE
 controller = IRE
 culture = irish
-religion = sunni
+religion = zun_pagan
 capital = "Thatta"
 trade_goods = cloth
 base_tax = 4

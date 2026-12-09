@@ -2,7 +2,7 @@
 owner = SCA
 controller = SCA
 culture = norwegian
-religion = sunni
+religion = norse_pagan_reformed
 capital = "Kismayo"
 trade_goods = fish
 is_city = yes

@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = hejazi_culture
-religion = confucianism
+religion = sunni
 capital = "Ningxia"
 trade_goods = salt
 base_tax = 3

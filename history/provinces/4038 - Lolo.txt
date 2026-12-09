@@ -2,7 +2,7 @@
 owner = AYU
 controller = AYU
 culture = shan
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Lolo"
 is_city = yes
 base_manpower = 1

@@ -2,7 +2,7 @@
 owner = NTZ
 controller = NTZ
 culture = natchez
-religion = hinduism
+religion = zun_pagan
 capital = "Idar"
 trade_goods = cloth
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = CYA
 controller = CYA
 culture = chachapoyan
-religion = hinduism
+religion = zun_pagan
 capital = "Illichpur"
 trade_goods = copper
 base_tax = 2

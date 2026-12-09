@@ -2,7 +2,7 @@
 owner = MAL
 controller = MAL
 culture = mali
-religion = mahayana
+religion = shiite
 capital = "Ha Tinh"
 trade_goods = fish
 base_tax = 5

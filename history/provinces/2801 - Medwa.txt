@@ -1,6 +1,6 @@
 #2801 - Medwa
 culture = swabian
-religion = shamanism#Fetishism
+religion = germanic_pagan#Fetishism
 capital = "Medowa"
 add_core = DAR
 native_size = 50

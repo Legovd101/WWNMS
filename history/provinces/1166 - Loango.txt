@@ -2,7 +2,7 @@
 owner = BPR
 controller = BPR
 culture = arakanese
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Loango"
 trade_goods = gems
 base_tax = 3

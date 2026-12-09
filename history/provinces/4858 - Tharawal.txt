@@ -1,6 +1,6 @@
 #4858 - Tharawal
 culture = bashkir
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Tharawal"
 trade_goods = unknown
 base_manpower = 1

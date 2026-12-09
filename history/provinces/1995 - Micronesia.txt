@@ -1,6 +1,6 @@
 #1995 - Micronesia
 culture = siberian
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Palikir"
 trade_goods = unknown
 base_tax = 1

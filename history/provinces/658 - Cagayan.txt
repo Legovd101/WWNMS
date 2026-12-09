@@ -1,6 +1,6 @@
 #658 - Cagayan
 culture = soninke
-religion = animism
+religion = ibadi
 capital = "Cagayan"
 trade_goods = unknown
 base_tax = 2

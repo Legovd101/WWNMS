@@ -2,8 +2,8 @@
 owner = GBR
 controller = GBR
 capital = "Bolgar"
-culture = cornish
-religion = sunni
+culture = english
+religion = mahayana
 trade_goods = iron
 base_tax = 1
 base_production = 1

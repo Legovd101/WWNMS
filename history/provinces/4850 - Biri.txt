@@ -1,6 +1,6 @@
 #4850 - Biri
 culture = kazani
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Biri"
 base_manpower = 1
 base_tax = 3

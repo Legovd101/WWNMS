@@ -2,7 +2,7 @@
 owner = PER
 controller = PER
 culture = kurdish
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Nangha'er"
 trade_goods = fish
 base_tax = 1

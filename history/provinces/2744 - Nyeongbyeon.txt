@@ -2,7 +2,7 @@
 owner = ZIM
 controller = ZIM
 culture = nyasa
-religion = confucianism
+religion = sunni
 capital = "Yeongbyeon"
 trade_goods = naval_supplies
 base_tax = 2

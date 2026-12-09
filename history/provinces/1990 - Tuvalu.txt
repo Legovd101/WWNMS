@@ -1,6 +1,6 @@
 #1990 - Tuvalu
 culture = siberian
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Funafuti"
 trade_goods = unknown
 base_tax = 1

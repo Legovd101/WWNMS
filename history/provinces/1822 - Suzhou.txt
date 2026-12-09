@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = uyghur
-religion = confucianism
+religion = sunni
 capital = "Suzhou"
 trade_goods = silk
 base_tax = 9

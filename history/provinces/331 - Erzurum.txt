@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = takama
-religion = coptic
+religion = buddhism
 capital = "Erzurum"
 trade_goods = livestock
 base_tax = 4

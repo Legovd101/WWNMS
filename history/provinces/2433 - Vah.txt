@@ -2,7 +2,7 @@
 owner = NAH
 controller = NAH
 culture = lipan
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Vah"
 trade_goods = fur
 base_tax = 2

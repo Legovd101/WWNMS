@@ -1,6 +1,6 @@
 #1151 - Bonny
 culture = iroquois
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Bonny"
 trade_goods = slaves
 base_tax = 1

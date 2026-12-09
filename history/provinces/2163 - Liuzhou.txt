@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = oirats
-religion = confucianism
+religion = shiite
 capital = "Liuzhou"
 trade_goods = salt
 base_tax = 3

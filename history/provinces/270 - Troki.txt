@@ -1,7 +1,7 @@
 #270 Troki
 owner = SOM
 controller = SOM
-religion = "catholic"
+religion = "animism"
 culture = harari
 capital = "Trakai"
 trade_goods = livestock

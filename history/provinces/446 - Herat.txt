@@ -2,7 +2,7 @@
 owner = SPA
 controller = SPA
 culture = galician
-religion = sunni
+religion = zun_pagan
 capital = "Herat"
 trade_goods = paper
 base_tax = 5

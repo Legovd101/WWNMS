@@ -2,7 +2,7 @@
 owner = GRE
 controller = GRE
 culture = griko
-religion = buddhism
+religion = hellenic_pagan
 capital = "Kotte"
 trade_goods = spices#Cinnamon
 base_tax = 3

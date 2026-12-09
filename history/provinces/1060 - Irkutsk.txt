@@ -1,6 +1,6 @@
 #1060 - Irkutsk
 culture = apache
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Irkutsk"
 trade_goods = unknown
 base_tax = 1

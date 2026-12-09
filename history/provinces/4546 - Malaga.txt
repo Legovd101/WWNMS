@@ -2,7 +2,7 @@
 owner = KON# Mustapha Sa'd King of Granada
 controller = KON
 culture = kongolese
-religion = sunni
+religion = jewish
 base_tax = 3
 base_production = 3
 trade_goods = salt

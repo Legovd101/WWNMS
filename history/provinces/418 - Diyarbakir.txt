@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = swahili
-religion = sunni
+religion = buddhism
 capital = "Diyar Bekir"
 trade_goods = livestock
 base_tax = 3

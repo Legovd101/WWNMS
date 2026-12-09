@@ -2,8 +2,8 @@
 owner = SEN
 controller = SEN
 is_city = yes
-culture = iroquois
-religion = shamanism#Fetishism
+culture = huron
+religion = animism#Fetishism
 capital = "Lafia"
 native_size = 40
 base_manpower = 1

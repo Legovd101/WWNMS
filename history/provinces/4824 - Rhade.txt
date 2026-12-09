@@ -2,7 +2,7 @@
 owner = MAL
 controller = MAL
 culture = mali
-religion = animism
+religion = shiite
 capital = "Rhade"
 trade_goods = copper
 base_tax = 2

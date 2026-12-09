@@ -1,7 +1,7 @@
 # - Coro
 culture = uralic
 discovered_by = south_american
-religion = animism
+religion = suomi_pagan
 capital = "Coro"
 trade_goods = unknown
 base_tax = 1

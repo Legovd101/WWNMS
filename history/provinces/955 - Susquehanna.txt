@@ -1,6 +1,6 @@
 #955 - Susquehanna
 culture = fon
-religion = shamanism
+religion = animism
 capital = "Susquehanna"
 trade_goods = unknown
 base_tax = 2

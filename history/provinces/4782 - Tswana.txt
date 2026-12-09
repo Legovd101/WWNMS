@@ -1,6 +1,6 @@
 #9001 - Twsana
 culture = zhuang
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Vryburg"
 trade_goods = unknown
 base_tax = 1

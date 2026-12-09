@@ -2,7 +2,7 @@
 owner = BPR
 controller = BPR
 culture = burmese
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Lovata"
 trade_goods = slaves
 base_tax = 2

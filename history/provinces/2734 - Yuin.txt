@@ -1,6 +1,6 @@
 #2734 - Yuin
 culture = bashkir
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Yuin"
 trade_goods = unknown
 base_manpower = 2

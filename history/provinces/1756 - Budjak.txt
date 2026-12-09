@@ -2,7 +2,7 @@
 owner = CHD
 controller = CHD
 culture = garjati
-religion = orthodox
+religion = buddhism
 base_tax = 5
 base_production = 4
 capital = "Kilia"

@@ -2,7 +2,7 @@
 culture = ostyaki
 discovered_by = south_american
 discovered_by = andean
-religion = inti
+religion = suomi_pagan
 capital = "Popayan"
 trade_goods = unknown
 base_tax = 2

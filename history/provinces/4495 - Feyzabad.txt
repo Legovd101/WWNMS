@@ -2,7 +2,7 @@
 owner = CUA
 controller = CUA
 culture = ge
-religion = hinduism
+religion = zun_pagan
 capital = "Feyzabad"
 trade_goods = cloth
 base_tax = 3

@@ -1,6 +1,6 @@
 #1221 - Kordofan
 culture = swabian
-religion = shamanism#Fetishism
+religion = germanic_pagan#Fetishism
 capital = "Al-Ubayyid"
 native_size = 50
 native_ferocity = 4

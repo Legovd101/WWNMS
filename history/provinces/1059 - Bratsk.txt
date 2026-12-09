@@ -1,6 +1,6 @@
 #1059 - East Tunguska
 culture = apache
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Kezemskoe"
 trade_goods = unknown
 base_tax = 1

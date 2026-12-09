@@ -1,5 +1,5 @@
 culture = nupe
-religion = shamanism
+religion = animism
 capital = "Kennebec"
 trade_goods = unknown
 base_tax = 4

@@ -2,7 +2,7 @@
 owner = CRI
 controller = CRI
 culture = siberian
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Labasa"
 is_city = yes
 trade_goods = fish

@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = frisian
-religion = sunni
+religion = germanic_pagan
 capital = "As Shihr"
 trade_goods = incense
 base_tax = 2

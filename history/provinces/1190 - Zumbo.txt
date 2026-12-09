@@ -2,7 +2,7 @@
 owner = AYU
 controller = AYU
 culture = lao
-religion = shamanism
+religion = animism
 is_city = yes
 capital = "Chikova"
 trade_goods = ivory

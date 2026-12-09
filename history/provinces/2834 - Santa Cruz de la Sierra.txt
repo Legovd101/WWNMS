@@ -1,6 +1,6 @@
 # - Santa Cruz de la Sierra
 culture = buryat
-religion = animism
+religion = wakan
 capital = "Santa Cruz de la Sierra"
 trade_goods = unknown
 base_tax = 3

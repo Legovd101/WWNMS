@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = flemish
-religion = sunni
+religion = germanic_pagan
 capital = "Al-Qadarif"
 base_manpower = 1
 base_tax = 1

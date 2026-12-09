@@ -2,7 +2,7 @@
 owner = MIS
 controller = MIS
 culture = cara
-religion = coptic
+religion = buddhism
 capital = "Khankendi"
 trade_goods = livestock
 base_tax = 3

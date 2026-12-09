@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = maipurean
-religion = orthodox
+religion = buddhism
 capital = "Silistra"
 trade_goods = fish
 base_tax = 2

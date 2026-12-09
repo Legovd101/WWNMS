@@ -1,6 +1,6 @@
 #1042 - Kamnuskoye
 culture = persian
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Sakha"
 trade_goods = unknown
 base_tax = 1

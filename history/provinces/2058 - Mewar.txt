@@ -2,7 +2,7 @@
 owner = NTZ
 controller = NTZ
 culture = creek
-religion = hinduism
+religion = zun_pagan
 capital = "Kotharia"
 trade_goods = gold#trade_goods = coper #Zink and Silver mines
 base_tax = 3

@@ -1,6 +1,6 @@
 #4350 - Mindoro
 culture = dyola
-religion = mahayana
+religion = ibadi
 capital = "Caminawit"
 trade_goods = gems
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = PER
 controller = PER
 culture = baluchi
-religion = tengri_pagan_reformed
+religion = sunni
 capital = "Furdan"
 trade_goods = naval_supplies
 base_tax = 5

@@ -2,7 +2,7 @@
 owner = CAO
 controller = CAO
 culture = miami
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Ife Ile"
 is_city = yes
 base_manpower = 2

@@ -1,7 +1,7 @@
 owner = MAL
 controller = MAL
 culture = mali
-religion = hinduism
+religion = shiite
 capital = "Amaravati"
 trade_goods = incense
 base_tax = 4

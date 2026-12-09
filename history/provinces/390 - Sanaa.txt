@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = lower_saxon
-religion = shiite
+religion = germanic_pagan
 capital = "Sana'a"
 trade_goods = wool
 base_tax = 4

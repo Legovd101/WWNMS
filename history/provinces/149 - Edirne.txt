@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = maipurean
-religion = orthodox
+religion = buddhism
 capital = "Edirne"
 trade_goods = cloth
 base_tax = 6

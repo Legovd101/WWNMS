@@ -2,7 +2,7 @@
 owner = DAN
 controller = DAN
 culture = danish
-religion = shamanism#Fetishism
+religion = norse_pagan_reformed#Fetishism
 capital = "Makua"
 is_city = yes
 base_manpower = 1

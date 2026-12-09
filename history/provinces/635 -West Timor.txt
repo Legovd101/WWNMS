@@ -1,6 +1,6 @@
 #635 - West Timor
 culture = diaguita
-religion = animism
+religion = inti
 capital = "Lifau"
 trade_goods = unknown
 base_tax = 3

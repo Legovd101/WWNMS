@@ -1,5 +1,5 @@
 culture = anishinabe
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Dunkwa"
 trade_goods = coffee#Kola nuts
 base_tax = 2

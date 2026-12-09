@@ -2,7 +2,7 @@
 owner = IRE
 controller = IRE
 culture = irish
-religion = sunni
+religion = zun_pagan
 capital = "Khairpur"
 trade_goods = livestock
 base_tax = 2

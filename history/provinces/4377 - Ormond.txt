@@ -2,7 +2,7 @@
 owner = VIJ
 controller = VIJ
 culture = tamil
-religion = catholic
+religion = manichean
 base_tax = 3
 base_production = 3
 trade_goods = livestock

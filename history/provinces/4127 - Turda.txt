@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = malayan
-religion = orthodox
+religion = manichean
 capital = "Turda"
 trade_goods = salt# Famous salt mines
 base_tax = 2

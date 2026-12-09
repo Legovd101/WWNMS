@@ -2,7 +2,7 @@
 owner = CUA
 controller = CUA
 culture = ge
-religion = hinduism
+religion = zun_pagan
 capital = "Sambhal"
 trade_goods = cotton#Calicoes
 base_tax = 3

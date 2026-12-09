@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = nusa_tenggara
-religion = catholic
+religion = vajrayana
 capital = "Hont"
 trade_goods = gold#Schemnitz / Banská Štiavnica
 base_tax = 3

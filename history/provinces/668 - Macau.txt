@@ -2,7 +2,7 @@
 owner = KHA
 controller = KHA
 culture = mongol
-religion = confucianism
+religion = shiite
 capital = "Macau"
 trade_goods = fish
 base_tax = 3

@@ -2,7 +2,7 @@
 owner = AYU
 controller = AYU
 culture = central_thai
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Alasora"
 trade_goods = grain
 base_tax = 3

@@ -1,6 +1,6 @@
 #2430 - Baykha
 culture = apache
-religion = tengri_pagan_reformed#Sami Shamanism
+religion = totemism#Sami Shamanism
 capital = "Troitskiy"
 trade_goods = unknown
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = GER
 controller = GER
 culture = franconian
-religion = coptic
+religion = germanic_pagan
 capital = "Mendefera"
 is_city = yes
 base_manpower = 2

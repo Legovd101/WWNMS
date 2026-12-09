@@ -3,7 +3,7 @@ latent_trade_goods = {
 	coal 
 }
 culture = fon
-religion = shamanism
+religion = animism
 capital = "Munsee"
 trade_goods = unknown
 base_tax = 2

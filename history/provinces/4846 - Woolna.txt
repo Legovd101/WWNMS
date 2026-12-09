@@ -2,7 +2,7 @@
 owner = CRI
 controller = CRI
 culture = mishary
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Woolna"
 is_city = yes
 trade_goods = tobacco#Nicotiana suaveolens plants were exchanged from the Top End to the Makassar

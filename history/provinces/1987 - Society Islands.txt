@@ -1,6 +1,6 @@
 #1997 - Society Islands
 culture = siberian
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Papeete"
 trade_goods = unknown
 base_tax = 1

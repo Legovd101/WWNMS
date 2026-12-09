@@ -1,7 +1,7 @@
 #1056 - Barguzinsky
 discovered_by = nomad_group
 culture = navajo
-religion = tengri_pagan_reformed
+religion = totemism
 capital = "Barguzin"
 trade_goods = unknown
 base_tax = 3

@@ -1,6 +1,6 @@
 #4864 - Yuat
 culture = mishary
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Yuat"
 trade_goods = unknown
 base_manpower = 1

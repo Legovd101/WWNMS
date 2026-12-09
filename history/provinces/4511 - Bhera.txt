@@ -2,7 +2,7 @@
 owner = IRE
 controller = IRE
 culture = highland_scottish
-religion = hinduism
+religion = zun_pagan
 capital = "Bhera"
 trade_goods = salt
 base_tax = 3

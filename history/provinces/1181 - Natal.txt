@@ -1,6 +1,6 @@
 #1181 - Natal
 culture = zhuang
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Magulu"
 native_size = 50
 trade_goods = unknown

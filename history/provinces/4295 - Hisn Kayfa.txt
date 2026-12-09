@@ -2,7 +2,7 @@
 owner = SMI
 controller = SMI
 culture = kurdish
-religion = sunni
+religion = buddhism
 capital = "Hisn Kayfa"
 trade_goods = wool
 base_tax = 2

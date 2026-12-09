@@ -2,7 +2,7 @@
 owner = CRI
 controller = CRI
 culture = nogaybak
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Tiwi"
 is_city = yes
 trade_goods = fish

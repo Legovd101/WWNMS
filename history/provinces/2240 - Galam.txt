@@ -1,6 +1,6 @@
 # No previous file for Galam
 culture = sorbian
-religion = shamanism#Fetishism
+religion = slavic_pagan#Fetishism
 capital = "Galam"
 trade_goods = unknown
 base_tax = 3

@@ -1,6 +1,6 @@
 #1991 - Gilbert Islands
 culture = siberian
-religion = animism
+religion = tengri_pagan_reformed
 capital = "Tarawa"
 trade_goods = unknown
 base_tax = 1

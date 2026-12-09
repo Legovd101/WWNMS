@@ -2,7 +2,7 @@
 owner = CYA
 controller = CYA
 culture = jivaro
-religion = hinduism
+religion = zun_pagan
 capital = "Raipur"
 trade_goods = grain
 base_tax = 3

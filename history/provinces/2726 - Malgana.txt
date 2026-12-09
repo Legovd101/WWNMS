@@ -2,7 +2,7 @@
 owner = CRI
 controller = CRI
 culture = mishary
-religion = dreamtime
+religion = tengri_pagan_reformed
 capital = "Malgana"
 is_city = yes
 trade_goods = naval_supplies

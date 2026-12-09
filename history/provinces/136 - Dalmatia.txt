@@ -2,7 +2,7 @@
 owner = MPC
 controller = MPC
 culture = patagonian
-religion = catholic
+religion = buddhism
 capital = "Split"
 trade_goods = wool
 base_tax = 4

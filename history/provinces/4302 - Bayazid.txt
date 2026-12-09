@@ -2,7 +2,7 @@
 owner = ZAN#Zahids
 controller = ZAN
 culture = takama
-religion = coptic
+religion = buddhism
 capital = "Bayazid"
 trade_goods = wool
 base_tax = 2

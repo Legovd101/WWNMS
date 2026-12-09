@@ -2,7 +2,7 @@
 owner = CHD
 controller = CHD
 culture = garjati
-religion = sunni
+religion = mahayana
 base_tax = 1
 base_production = 1
 trade_goods = wine

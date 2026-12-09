@@ -2,7 +2,7 @@
 owner = SOM
 controller = SOM
 culture = sidamo
-religion = orthodox
+religion = animism
 base_tax = 5
 base_production = 5
 trade_goods = grain

@@ -2,7 +2,7 @@
 owner = NTZ
 controller = NTZ
 culture = yuchi
-religion = hinduism
+religion = zun_pagan
 capital = "Garha"
 trade_goods = grain
 base_tax = 3

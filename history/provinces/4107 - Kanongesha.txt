@@ -1,7 +1,7 @@
 owner = BPR
 controller = BPR
 culture = karen
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Kanongesha"
 trade_goods = copper
 base_tax = 1

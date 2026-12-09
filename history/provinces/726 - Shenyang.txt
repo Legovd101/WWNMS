@@ -2,7 +2,7 @@
 owner = ZIM
 controller = ZIM
 culture = shona
-religion = confucianism
+religion = sunni
 capital = "Shenyang"
 trade_goods = gems#Youyan Jade
 base_tax = 5

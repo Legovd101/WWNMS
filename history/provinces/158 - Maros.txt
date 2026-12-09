@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = malayan#Szeklers
-religion = catholic
+religion = manichean
 capital = "Targu Mures"
 trade_goods = wool
 base_tax = 3

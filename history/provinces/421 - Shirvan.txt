@@ -2,7 +2,7 @@
 owner = ZAN
 controller = ZAN
 culture = madagasque
-religion = sunni
+religion = buddhism
 capital = "Baku"
 trade_goods = silk#And Salt and Petroleum
 base_tax = 3

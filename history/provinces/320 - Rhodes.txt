@@ -2,7 +2,7 @@
 owner = EGY# Knights of St. John Hospitaler of Jerusalem
 controller = EGY
 culture = old_egyptian
-religion = orthodox
+religion = atenism
 capital = "Rhodes"
 trade_goods = fish
 base_tax = 4

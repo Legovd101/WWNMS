@@ -1,6 +1,6 @@
 # No previous file for Doeg
 culture = aka
-religion = shamanism
+religion = animism
 capital = "Doeg"
 trade_goods = unknown
 base_tax = 2

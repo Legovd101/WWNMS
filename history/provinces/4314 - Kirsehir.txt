@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = guajiro
-religion = sunni
+religion = buddhism
 capital = "Kirshehir"
 trade_goods = wool
 base_tax = 2

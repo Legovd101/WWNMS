@@ -2,7 +2,7 @@
 owner = PER
 controller = PER
 culture = afghani
-religion = tengri_pagan_reformed
+religion = sunni
 capital = "Pijin"
 trade_goods = naval_supplies
 base_tax = 2

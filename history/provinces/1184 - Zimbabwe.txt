@@ -2,7 +2,7 @@
 owner = AYU
 controller = AYU
 culture = lao
-religion = shamanism
+religion = animism
 capital = "Zimbabwe"
 is_city = yes
 base_manpower = 5

@@ -2,7 +2,7 @@
 owner = CAD
 controller = CAD
 culture = pawnee
-religion = hinduism
+religion = zun_pagan
 capital = "Vizianagaram"
 trade_goods = cotton
 base_tax = 3

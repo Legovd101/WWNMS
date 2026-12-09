@@ -2,7 +2,7 @@
 owner = BPR
 controller = BPR
 culture = chin
-religion = shamanism#Fetishism
+religion = animism#Fetishism
 capital = "Anziku"
 trade_goods = copper
 base_tax = 2

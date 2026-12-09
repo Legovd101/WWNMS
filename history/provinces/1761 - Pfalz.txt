@@ -1,7 +1,7 @@
 #1761 - Pfalz
 capital = "Worms"
 culture = chihan
-religion = catholic
+religion = confucianism
 trade_goods = wine
 owner = MIN
 base_tax = 4

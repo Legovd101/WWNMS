@@ -2,7 +2,7 @@
 owner = MSA
 controller = MSA
 culture = bornean
-religion = orthodox
+religion = buddhism
 capital = "Giurgiu"
 trade_goods = livestock
 base_tax = 3

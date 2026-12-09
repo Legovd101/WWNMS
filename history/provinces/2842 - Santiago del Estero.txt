@@ -2,7 +2,7 @@
 culture = nakota
 discovered_by = south_american
 discovered_by = CCQ
-religion = animism
+religion = wakan
 capital = "Santiago del Estero"
 trade_goods = unknown
 base_tax = 2

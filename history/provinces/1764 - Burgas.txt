@@ -2,7 +2,7 @@
 owner = CAB
 controller = CAB
 culture = maipurean
-religion = orthodox
+religion = buddhism
 capital = "Burgas"
 trade_goods = salt
 base_tax = 2

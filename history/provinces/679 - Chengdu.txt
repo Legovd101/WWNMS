@@ -2,7 +2,7 @@
 owner = HAW
 controller = HAW
 culture = maori
-religion = confucianism
+religion = shiite
 capital = "Chengdu"
 trade_goods = silk
 base_tax = 9

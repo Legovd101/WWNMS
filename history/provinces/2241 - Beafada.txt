@@ -1,5 +1,5 @@
 culture = schlesian
-religion = shamanism#Fetishism
+religion = slavic_pagan#Fetishism
 capital = "Beafada"
 trade_goods = slaves
 base_tax = 1

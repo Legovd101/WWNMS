@@ -1,6 +1,6 @@
 #1041 - Gizhiga
 culture = persian
-religion = tengri_pagan_reformed
+religion = zoroastrian
 capital = "Gizhiga"
 trade_goods = unknown
 base_tax = 1

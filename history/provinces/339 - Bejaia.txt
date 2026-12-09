@@ -2,7 +2,7 @@
 owner = KON
 controller = KON
 culture = sawabantu
-religion = sunni
+religion = jewish
 capital = "Bejaia"
 trade_goods = iron
 base_tax = 3

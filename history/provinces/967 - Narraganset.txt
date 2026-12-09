@@ -1,6 +1,6 @@
 #967 - Narraganset
 culture = yorumba
-religion = shamanism
+religion = animism
 capital = "Narraganset"
 trade_goods = unknown
 base_tax = 3

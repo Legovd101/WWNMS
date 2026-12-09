@@ -2,7 +2,7 @@
 owner = MIK
 controller = MIK
 culture = mikmaq
-religion = sunni
+religion = totemism
 capital = "Alimuly"
 trade_goods = livestock
 base_tax = 2

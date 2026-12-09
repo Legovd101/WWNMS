@@ -1,6 +1,6 @@
 #2684 - Nias
 culture = cappadocian_greek
-religion = hinduism
+religion = hellenic_pagan
 capital = "Nias"
 trade_goods = unknown
 base_tax = 1

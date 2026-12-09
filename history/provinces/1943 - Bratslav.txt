@@ -2,7 +2,7 @@
 owner = CHD
 controller = CHD
 culture = garjati
-religion = orthodox
+religion = mahayana
 base_tax = 2
 base_production = 3
 trade_goods = livestock

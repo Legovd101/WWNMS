@@ -2,7 +2,7 @@
 owner = ARB
 controller = ARB
 culture = gulf_arabic
-religion = confucianism
+religion = sunni
 capital = "Datong"
 trade_goods = iron
 base_tax = 4
