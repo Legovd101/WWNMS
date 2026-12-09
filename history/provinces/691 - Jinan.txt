@@ -1,8 +1,8 @@
 #691 - Jinan
 owner = ARB
 controller = ARB
-culture = al_misr_arabic
-religion = sunni
+culture = turkish
+religion = confucianism
 capital = "Jinan"
 trade_goods = cloth
 base_tax = 5

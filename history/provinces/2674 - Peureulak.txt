@@ -1,8 +1,8 @@
 #2674 - Peureulak
 owner = GRE
 controller = GRE
-culture = cappadocian_greek
-religion = hellenic_pagan
+culture = greek
+religion = sunni
 capital = "Peureulak"
 trade_goods = spices
 base_tax = 4

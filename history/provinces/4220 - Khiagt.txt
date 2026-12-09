@@ -1,8 +1,8 @@
 # 4220 - Khiagt
 owner = ARB
 controller = ARB
-culture = turkish
-religion = sunni
+culture = mahri_culture
+religion = tengri_pagan_reformed
 capital = "Khiagt"
 trade_goods = fur
 base_tax = 2

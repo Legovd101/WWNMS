@@ -1,5 +1,5 @@
 #891 - Jicarilla
-culture = maltese#Old plains people
+culture = moroccan#Old plains people
 religion = catholic
 capital = "Jicarilla"
 trade_goods = unknown

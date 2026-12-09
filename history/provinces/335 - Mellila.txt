@@ -1,8 +1,8 @@
 #335 - Melilla
 owner = KON
 controller = KON
-culture = jukun
-religion = jewish
+culture = yaka
+religion = sunni
 capital = "Melilla"
 trade_goods = fish
 base_tax = 3

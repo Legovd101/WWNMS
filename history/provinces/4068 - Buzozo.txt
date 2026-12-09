@@ -1,8 +1,8 @@
 #Bafuriru
 owner = MAY
 controller = MAY
-culture = mayan
-religion = mesoamerican_religion#Fetishism
+culture = wastek
+religion = shamanism#Fetishism
 capital = "Bafuriru"
 trade_goods = grain
 base_tax = 2

@@ -1,5 +1,5 @@
 # No previous file for Teloloapan
-culture = avadhi
+culture = kashmiri
 owner = DLH
 controller = DLH
 is_city = yes
@@ -15,3 +15,4 @@ native_ferocity = 1
 native_hostileness = 2
 discovered_by = mesoamerican
 add_core = DLH
+hre = yes

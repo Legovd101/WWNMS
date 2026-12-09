@@ -1,7 +1,7 @@
 #428 - Rey
 owner = SPA
 controller = SPA
-culture = catalan
+culture = aragonese
 religion = shiite
 capital = "Teheran"
 trade_goods = silk

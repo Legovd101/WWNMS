@@ -4,13 +4,11 @@ technology_group = sub_saharan
 unlock_cult = yemoja_cult
 unlock_cult = roog_cult
 unlock_cult = nyame_cult
-religion = shamanism #Fetishism
+religion = shamanism#Fetishism
 primary_culture = yorumba
-capital = 1147	# Oredo
-
-
-1397.1.1 = {
-	monarch = {
+capital = 965# Oredo
+1397.1.1 = { 
+	monarch = { 
 		name = "Orobiru"
 		dynasty = "Abomey"
 		adm = 1
@@ -18,9 +16,8 @@ capital = 1147	# Oredo
 		mil = 2
 	}
 }
-
-1399.1.1 = {
-	heir = {
+1399.1.1 = { 
+	heir = { 
 		name = "Uwaifiokun"
 		monarch_name = "Uwaifiokun"
 		dynasty = "Abomey"
@@ -32,9 +29,8 @@ capital = 1147	# Oredo
 		mil = 0
 	}
 }
-
-1434.1.1 = {
-	monarch = {
+1434.1.1 = { 
+	monarch = { 
 		name = "Uwaifiokun"
 		dynasty = "Abomey"
 		adm = 2
@@ -42,9 +38,8 @@ capital = 1147	# Oredo
 		mil = 0
 	}
 }
-
-1434.1.1 = {
-	heir = {
+1434.1.1 = { 
+	heir = { 
 		name = "Ewuare"
 		monarch_name = "Ewuare"
 		dynasty = "Abomey"
@@ -56,9 +51,8 @@ capital = 1147	# Oredo
 		mil = 2
 	}
 }
-
-1440.1.1 = {
-	monarch = {
+1440.1.1 = { 
+	monarch = { 
 		name = "Ewuare"
 		dynasty = "Abomey"
 		adm = 5
@@ -66,11 +60,10 @@ capital = 1147	# Oredo
 		mil = 2
 	}
 }
-
-1440.1.1 = {
-	heir = {
+1440.1.1 = { 
+	heir = { 
 		name = "Ezoti"
-		monarch_name ="Ezoiti"
+		monarch_name = "Ezoiti"
 		dynasty = "Abomey"
 		birth_date = 1420.1.1
 		death_Date = 1476.1.1
@@ -80,9 +73,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1473.1.1 = {
-	monarch = {
+1473.1.1 = { 
+	monarch = { 
 		name = "Ezoti"
 		dynasty = "Abomey"
 		adm = 1
@@ -90,9 +82,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1473.1.1 = {
-	heir = {
+1473.1.1 = { 
+	heir = { 
 		name = "Olua"
 		monarch_name = "Olua"
 		birth_date = 1453.1.1
@@ -103,9 +94,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1476.1.1 = {
-	monarch = {
+1476.1.1 = { 
+	monarch = { 
 		name = "Olua"
 		dynasty = "Abomey"
 		adm = 0
@@ -113,9 +103,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1476.1.1 = {
-	heir = {
+1476.1.1 = { 
+	heir = { 
 		name = "Ozolua"
 		monarch_name = "Ozolua"
 		dynasty = "Abomey"
@@ -127,9 +116,8 @@ capital = 1147	# Oredo
 		mil = 4
 	}
 }
-
-1481.1.1 = {
-	monarch = {
+1481.1.1 = { 
+	monarch = { 
 		name = "Ozolua"
 		dynasty = "Abomey"
 		adm = 2
@@ -137,9 +125,8 @@ capital = 1147	# Oredo
 		mil = 4
 	}
 }
-
-1481.1.1 = {
-	heir = {
+1481.1.1 = { 
+	heir = { 
 		name = "Esigie"
 		monarch_name = "Esigie"
 		dynasty = "Abomey"
@@ -151,9 +138,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1504.1.1 = {
-	monarch = {
+1504.1.1 = { 
+	monarch = { 
 		name = "Esigie"
 		dynasty = "Abomey"
 		adm = 3
@@ -161,9 +147,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1504.1.1 = {
-	heir = {
+1504.1.1 = { 
+	heir = { 
 		name = "Orhogbua"
 		monarch_name = "Orhogbua"
 		dynasty = "Abomey"
@@ -175,9 +160,8 @@ capital = 1147	# Oredo
 		mil = 3
 	}
 }
-
-1550.1.1 = {
-	monarch = {
+1550.1.1 = { 
+	monarch = { 
 		name = "Orhogbua"
 		dynasty = "Abomey"
 		adm = 2
@@ -185,9 +169,8 @@ capital = 1147	# Oredo
 		mil = 3
 	}
 }
-
-1550.1.1 = {
-	heir = {
+1550.1.1 = { 
+	heir = { 
 		name = "Ehengbuda"
 		monarch_name = "Ehengbuda"
 		dynasty = "Abomey"
@@ -199,9 +182,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1578.1.1 = {
-	monarch = {
+1578.1.1 = { 
+	monarch = { 
 		name = "Ehengbuda"
 		dynasty = "Abomey"
 		adm = 1
@@ -209,9 +191,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1578.1.1 = {
-	heir = {
+1578.1.1 = { 
+	heir = { 
 		name = "Ohuan"
 		monarch_name = "Ohuan"
 		dynasty = "Abomey"
@@ -223,9 +204,8 @@ capital = 1147	# Oredo
 		mil = 3
 	}
 }
-
-1608.1.1 = {
-	monarch = {
+1608.1.1 = { 
+	monarch = { 
 		name = "Ohuan"
 		dynasty = "Abomey"
 		adm = 1
@@ -233,9 +213,8 @@ capital = 1147	# Oredo
 		mil = 3
 	}
 }
-
-1608.1.1 = {
-	heir = {
+1608.1.1 = { 
+	heir = { 
 		name = "Ahenzae"
 		monarch_name = "Ahenzae"
 		dynasty = "Abomey"
@@ -247,9 +226,8 @@ capital = 1147	# Oredo
 		mil = 2
 	}
 }
-
-1640.1.1 = {
-	monarch = {
+1640.1.1 = { 
+	monarch = { 
 		name = "Ahenzae"
 		dynasty = "Abomey"
 		adm = 2
@@ -257,9 +235,8 @@ capital = 1147	# Oredo
 		mil = 2
 	}
 }
-
-1640.1.1 = {
-	heir = {
+1640.1.1 = { 
+	heir = { 
 		name = "Akenzae"
 		monarch_name = "Akenzae"
 		dynasty = "Abomey"
@@ -271,9 +248,8 @@ capital = 1147	# Oredo
 		mil = 4
 	}
 }
-
-1661.1.1 = {
-	monarch = {
+1661.1.1 = { 
+	monarch = { 
 		name = "Akenzae"
 		dynasty = "Abomey"
 		adm = 2
@@ -281,9 +257,8 @@ capital = 1147	# Oredo
 		mil = 4
 	}
 }
-
-1661.1.1 = {
-	heir = {
+1661.1.1 = { 
+	heir = { 
 		name = "Akengboi"
 		monarch_name = "Akengboi"
 		dynasty = "Abomey"
@@ -295,9 +270,8 @@ capital = 1147	# Oredo
 		mil = 2
 	}
 }
-
-1669.1.1 = {
-	monarch = {
+1669.1.1 = { 
+	monarch = { 
 		name = "Akengboi"
 		dynasty = "Abomey"
 		adm = 1
@@ -305,9 +279,8 @@ capital = 1147	# Oredo
 		mil = 2
 	}
 }
-
-1669.1.1 = {
-	heir = {
+1669.1.1 = { 
+	heir = { 
 		name = "Akenkpaye"
 		monarch_name = "Akenkpaye"
 		dynasty = "Abomey"
@@ -319,9 +292,8 @@ capital = 1147	# Oredo
 		mil = 0
 	}
 }
-
-1675.1.1 = {
-	monarch = {
+1675.1.1 = { 
+	monarch = { 
 		name = "Akenkpaye"
 		dynasty = "Abomey"
 		adm = 4
@@ -329,9 +301,8 @@ capital = 1147	# Oredo
 		mil = 0
 	}
 }
-
-1675.1.1 = {
-	heir = {
+1675.1.1 = { 
+	heir = { 
 		name = "Akengbedo"
 		monarch_name = "Akengbedo"
 		dynasty = "Abomey"
@@ -343,9 +314,8 @@ capital = 1147	# Oredo
 		mil = 2
 	}
 }
-
-1684.1.1 = {
-	monarch = {
+1684.1.1 = { 
+	monarch = { 
 		name = "Akengbedo"
 		dynasty = "Abomey"
 		adm = 2
@@ -353,11 +323,10 @@ capital = 1147	# Oredo
 		mil = 2
 	}
 }
-
-1684.1.1 = {
-	heir = {
+1684.1.1 = { 
+	heir = { 
 		name = "Oreoghene"
-		monarch_name =" Oreoghene"
+		monarch_name = "Oreoghene"
 		dynasty = "Abomey"
 		birth_date = 1680.1.1
 		death_Date = 1700.1.1
@@ -367,9 +336,8 @@ capital = 1147	# Oredo
 		mil = 3
 	}
 }
-
-1689.1.1 = {
-	monarch = {
+1689.1.1 = { 
+	monarch = { 
 		name = "Oreoghene"
 		dynasty = "Abomey"
 		adm = 3
@@ -377,9 +345,8 @@ capital = 1147	# Oredo
 		mil = 3
 	}
 }
-
-1689.1.1 = {
-	heir = {
+1689.1.1 = { 
+	heir = { 
 		name = "Ewauakpe"
 		monarch_name = "Ewauakpe"
 		dynasty = "Abomey"
@@ -391,9 +358,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1700.1.1 = {
-	monarch = {
+1700.1.1 = { 
+	monarch = { 
 		name = "Ewuakpe"
 		dynasty = "Abomey"
 		adm = 0
@@ -401,9 +367,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1700.1.1 = {
-	heir = {
+1700.1.1 = { 
+	heir = { 
 		name = "Ozuere"
 		monarch_name = "Ozuere"
 		dynasty = "Abomey"
@@ -415,9 +380,8 @@ capital = 1147	# Oredo
 		mil = 0
 	}
 }
-
-1712.1.1 = {
-	monarch = {
+1712.1.1 = { 
+	monarch = { 
 		name = "Ozuere"
 		dynasty = "Abomey"
 		adm = 1
@@ -425,9 +389,8 @@ capital = 1147	# Oredo
 		mil = 0
 	}
 }
-
-1712.1.1 = {
-	heir = {
+1712.1.1 = { 
+	heir = { 
 		name = "Akenzua"
 		monarch_name = "Akenzua I"
 		dynasty = "Abomey"
@@ -439,9 +402,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1713.1.1 = {
-	monarch = {
+1713.1.1 = { 
+	monarch = { 
 		name = "Akenzua I"
 		dynasty = "Abomey"
 		adm = 3
@@ -449,9 +411,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1713.1.1 = {
-	heir = {
+1713.1.1 = { 
+	heir = { 
 		name = "Eresonyen"
 		monarch_name = "Eresonyen"
 		dynasty = "Abomey"
@@ -463,9 +424,8 @@ capital = 1147	# Oredo
 		mil = 5
 	}
 }
-
-1735.1.1 = {
-	monarch = {
+1735.1.1 = { 
+	monarch = { 
 		name = "Eresonyen"
 		dynasty = "Abomey"
 		adm = 1
@@ -473,9 +433,8 @@ capital = 1147	# Oredo
 		mil = 5
 	}
 }
-
-1735.1.1 = {
-	heir = {
+1735.1.1 = { 
+	heir = { 
 		name = "Akengbuda"
 		monarch_name = "Akengbuda"
 		dynasty = "Abomey"
@@ -487,9 +446,8 @@ capital = 1147	# Oredo
 		mil = 3
 	}
 }
-
-1750.1.1 = {
-	monarch = {
+1750.1.1 = { 
+	monarch = { 
 		name = "Akengbuda"
 		dynasty = "Abomey"
 		adm = 4
@@ -497,9 +455,8 @@ capital = 1147	# Oredo
 		mil = 3
 	}
 }
-
-1750.1.1 = {
-	heir = {
+1750.1.1 = { 
+	heir = { 
 		name = "Obanosa"
 		monarch_name = "Obanosa"
 		dynasty = "Abomey"
@@ -511,9 +468,8 @@ capital = 1147	# Oredo
 		mil = 0
 	}
 }
-
-1804.1.1 = {
-	monarch = {
+1804.1.1 = { 
+	monarch = { 
 		name = "Obanosa"
 		dynasty = "Abomey"
 		adm = 1
@@ -521,9 +477,8 @@ capital = 1147	# Oredo
 		mil = 0
 	}
 }
-
-1804.1.1 = {
-	heir = {
+1804.1.1 = { 
+	heir = { 
 		name = "Ogbebo"
 		monarch_name = "Ogbebo"
 		dynasty = "Abomey"
@@ -535,9 +490,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1816.1.1 = {
-	monarch = {
+1816.1.1 = { 
+	monarch = { 
 		name = "Ogbebo"
 		dynasty = "Abomey"
 		adm = 0
@@ -545,9 +499,8 @@ capital = 1147	# Oredo
 		mil = 1
 	}
 }
-
-1816.1.1 = {
-	heir = {
+1816.1.1 = { 
+	heir = { 
 		name = "Osemwede"
 		monarch_name = "Osemwede"
 		dynasty = "Abomey"
@@ -559,9 +512,8 @@ capital = 1147	# Oredo
 		mil = 4
 	}
 }
-
-1818.1.1 = {
-	monarch = {
+1818.1.1 = { 
+	monarch = { 
 		name = "Osemwede"
 		dynasty = "Abomey"
 		adm = 4
@@ -569,3 +521,4 @@ capital = 1147	# Oredo
 		mil = 4
 	}
 }
+government_rank = 1

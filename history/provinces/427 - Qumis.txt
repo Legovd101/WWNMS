@@ -1,7 +1,7 @@
 #427 - Qumis
 owner = SPA
 controller = SPA
-culture = catalan
+culture = aragonese
 religion = sunni
 capital = "Damghan"
 trade_goods = wool

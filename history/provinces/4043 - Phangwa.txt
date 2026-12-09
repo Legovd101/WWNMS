@@ -1,6 +1,6 @@
 #4043 - Phangwa
-culture = danish
-religion = norse_pagan_reformed#Fetishism
+culture = finnish
+religion = shamanism#Fetishism
 trade_goods = unknown
 base_tax = 1
 base_production = 1
@@ -11,6 +11,6 @@ native_hostileness = 9
 capital = "Phangwa"
 discovered_by = central_african
 is_city = no
-add_core = SCA
-owner = SCA
-controller = SCA
+owner = FIN
+controller = FIN
+add_core = FIN

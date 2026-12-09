@@ -4,7 +4,6 @@ controller = MAK
 culture = nubian
 religion = buddhism
 capital = "Bastia"
-hre = yes
 base_tax = 3
 base_production = 3
 trade_goods = naval_supplies

@@ -1,8 +1,8 @@
 #1816 - Beijing
 owner = ARB
 controller = ARB
-culture = al_misr_arabic
-religion = sunni
+culture = turkish
+religion = confucianism
 capital = "Beijing"
 trade_goods = grain
 base_tax = 13

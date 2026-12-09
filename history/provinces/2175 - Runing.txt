@@ -1,8 +1,8 @@
 # 2175 - Runing
 owner = ARB
 controller = ARB
-culture = aramaic
-religion = ibadi
+culture = al_misr_arabic
+religion = confucianism
 capital = "Runing"
 trade_goods = cloth
 base_tax = 3

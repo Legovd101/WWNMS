@@ -1,8 +1,8 @@
 #705 - Dangla
 owner = HAW
 controller = HAW
-culture = papuan
-religion = tapuism
+culture = polynesian
+religion = vajrayana
 capital = "Gyegu"
 trade_goods = wool
 base_tax = 1

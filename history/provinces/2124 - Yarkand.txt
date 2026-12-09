@@ -1,8 +1,8 @@
 # 2124 - Yarkand
 owner = HAW
 controller = HAW
-culture = polynesian
-religion = shiite
+culture = papuan
+religion = sunni
 capital = "Yarkant"
 trade_goods = wool
 base_tax = 3

@@ -1,8 +1,8 @@
 #346 - Tafilalt
-owner = KLD
-controller = KLD
-culture = jukun
-religion = jewish
+owner = KON
+controller = KON
+culture = luba
+religion = sunni
 capital = "Tafilalt"
 trade_goods = gold
 base_tax = 4

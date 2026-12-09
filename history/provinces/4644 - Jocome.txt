@@ -1,5 +1,5 @@
 # No previous file for Jocome
-culture = lombard
+culture = umbrian
 religion = catholic
 capital = "Jocome"
 trade_goods = unknown
@@ -10,7 +10,8 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 5
 discovered_by = mesoamerican
-is_city = no
-add_core = ITA
-owner = ITA
-controller = ITA
+is_city = yes
+owner = DAL
+controller = DAL
+hre = yes
+add_core = DAL

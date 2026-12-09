@@ -4,10 +4,9 @@ primary_culture = nubian
 religion = coptic
 technology_group = east_african
 unit_type = sub_saharan
-capital = 1234	# Daw
-
-1440.1.1 = {
-	monarch = {
+capital = 116# Daw
+1440.1.1 = { 
+	monarch = { 
 		name = "Siti"
 		dynasty = "Dotawo"
 		adm = 4
@@ -15,9 +14,8 @@ capital = 1234	# Daw
 		mil = 3
 	}
 }
-
-1484.1.1 = {
-	monarch = {
+1484.1.1 = { 
+	monarch = { 
 		name = "Ioel"
 		dynasty = "Dotawo"
 		adm = 3
@@ -25,3 +23,4 @@ capital = 1234	# Daw
 		mil = 3
 	}
 }
+government_rank = 1

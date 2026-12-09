@@ -4,7 +4,6 @@ culture = cantonese
 religion = manichean
 capital = "Geneva"
 trade_goods = cloth
-hre = yes
 base_tax = 6
 base_production = 4
 base_manpower = 3

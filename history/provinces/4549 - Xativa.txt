@@ -2,8 +2,8 @@
 owner = YAK#Martí I of Aragon
 controller = YAK
 add_core = VAL
-culture = yaka
-religion = jewish
+culture = mbundu
+religion = catholic
 base_tax = 4
 base_production = 4
 trade_goods = paper

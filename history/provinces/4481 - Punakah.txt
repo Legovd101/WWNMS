@@ -1,8 +1,8 @@
 #4481 - Punakah
 owner = HAW
 controller = HAW
-culture = papuan
-religion = shiite
+culture = polynesian
+religion = vajrayana
 capital = "Punakha"
 trade_goods = wool
 base_tax = 1

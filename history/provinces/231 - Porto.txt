@@ -1,8 +1,8 @@
 #231 - Porto
-owner = LUB
-controller = LUB
-culture = chokwe
-religion = jewish
+owner = KON
+controller = KON
+culture = kuba
+religion = catholic
 capital = "Porto"
 trade_goods = wine
 base_tax = 7

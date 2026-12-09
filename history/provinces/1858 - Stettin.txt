@@ -4,7 +4,6 @@ controller = ZNI
 culture = piman
 religion = totemism
 trade_goods = naval_supplies
-hre = yes
 base_tax = 5
 base_production = 4
 base_manpower = 3

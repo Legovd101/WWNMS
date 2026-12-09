@@ -1,5 +1,5 @@
 #975 - Tsimshian
-culture = ruthenian
+culture = byelorussian
 religion = orthodox
 capital = "Tsimshian"
 trade_goods = unknown

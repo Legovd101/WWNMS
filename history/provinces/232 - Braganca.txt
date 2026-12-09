@@ -1,8 +1,8 @@
 #232 - Bragança
-owner = LUB
-controller = LUB
-culture = chokwe
-religion = jewish
+owner = KON
+controller = KON
+culture = kuba
+religion = catholic
 capital = "Bragança"
 trade_goods = wine
 base_tax = 5

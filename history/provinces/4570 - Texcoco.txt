@@ -1,7 +1,7 @@
 # No previous file for Texcoco
 owner = DLH
 controller = DLH
-culture = kashmiri
+culture = kanauji
 religion = catholic
 capital = "Texcoco"
 trade_goods = gold
@@ -14,3 +14,4 @@ discovered_by = MAY
 discovered_by = ZAP
 discovered_by = mesoamerican
 add_core = DLH
+hre = yes

@@ -2,8 +2,8 @@
 owner = LUB#Juan II of Castille
 controller = LUB
 add_core = LON
-culture = luba
-religion = jewish
+culture = chokwe
+religion = catholic
 base_tax = 4
 base_production = 4
 trade_goods = livestock

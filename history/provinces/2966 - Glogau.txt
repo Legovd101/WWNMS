@@ -1,11 +1,10 @@
 #2966 - Glogau 
 owner = ZNI
 controller = ZNI
-culture = pueblo
-religion = totemism
+culture = piman
+religion = catholic
 capital = "Glogau"
 trade_goods = iron
-hre = yes
 base_tax = 3
 base_production = 4
 is_city = yes

@@ -1,8 +1,8 @@
 #4482 - Sikkim
 owner = HAW
 controller = HAW
-culture = papuan
-religion = shiite
+culture = polynesian
+religion = vajrayana
 capital = "Yuksom"
 trade_goods = wool
 base_tax = 1

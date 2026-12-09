@@ -1,8 +1,8 @@
 #690 - Shandong Bandao
 owner = ARB
 controller = ARB
-culture = al_misr_arabic
-religion = ibadi
+culture = turkish
+religion = confucianism
 capital = "Qingzhou"
 trade_goods = iron
 base_tax = 5

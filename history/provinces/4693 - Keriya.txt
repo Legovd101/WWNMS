@@ -1,8 +1,8 @@
 # 4693 - Keriya
 owner = HAW
 controller = HAW
-culture = polynesian
-religion = tapuism
+culture = papuan
+religion = sunni
 capital = "Keriya"
 trade_goods = wool
 base_tax = 2

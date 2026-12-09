@@ -1,7 +1,7 @@
 #4490 - Ghazipur
 owner = SER
 controller = SER
-culture = bosnian
+culture = bulgarian
 religion = "hinduism"
 capital = "Ghazipur"
 trade_goods = cloth

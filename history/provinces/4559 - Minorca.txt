@@ -2,8 +2,8 @@
 owner = YAK# Alfons V of Aragon
 controller = YAK
 add_core = MJO
-culture = yaka
-religion = jewish
+culture = mbundu
+religion = catholic
 base_tax = 1
 base_production = 1
 trade_goods = fish

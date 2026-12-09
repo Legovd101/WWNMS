@@ -3,7 +3,6 @@ owner = MIN
 controller = MIN
 is_city = yes
 capital = "Antwerp"
-hre = yes
 culture = xibei
 religion = confucianism
 base_tax = 8

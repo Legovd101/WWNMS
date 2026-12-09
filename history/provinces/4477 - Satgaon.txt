@@ -1,7 +1,7 @@
 #4477 - Satgaon
 owner = SER
 controller = SER
-culture = croatian
+culture = bosnian
 religion = hinduism
 capital = "Satgaon"
 trade_goods = spices

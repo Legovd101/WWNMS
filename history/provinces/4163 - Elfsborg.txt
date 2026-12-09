@@ -1,8 +1,8 @@
 #Elfsborgs Län
 owner = SAL
 controller = SAL
-culture = yokuts
-religion = totemism
+culture = chinook
+religion = catholic
 base_tax = 2
 base_production = 1
 trade_goods = grain

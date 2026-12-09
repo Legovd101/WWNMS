@@ -1,5 +1,5 @@
 #928 - Apalachee
-culture = paman
+culture = gamilaraay
 religion = dreamtime
 capital = "Apalachee"
 trade_goods = unknown

@@ -1,7 +1,7 @@
 #4184 - Bizen
 owner = AZT
 controller = AZT
-culture = matlatzinca
+culture = totonac
 religion = shinto
 capital = "Okayama"
 trade_goods = iron

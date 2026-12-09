@@ -1,8 +1,8 @@
 #2685 - Gayo
 owner = GRE
 controller = GRE
-culture = cappadocian_greek
-religion = hellenic_pagan
+culture = greek
+religion = sunni
 capital = "Gayo"
 trade_goods = tropical_wood
 base_tax = 3

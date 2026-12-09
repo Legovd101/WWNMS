@@ -1,7 +1,7 @@
 #2216 - Semnan
 owner = SPA
 controller = SPA
-culture = catalan
+culture = aragonese
 religion = sunni
 capital = "Semnan"
 trade_goods = gems#Turquoise

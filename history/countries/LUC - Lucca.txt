@@ -5,11 +5,10 @@ mercantilism = 25
 primary_culture = tuscan
 religion = catholic
 technology_group = western
-capital = 2980 # Lucca
+capital = 4634# Lucca
 add_army_professionalism = 0.05
-
-1444.11.11 = {
-	monarch = {
+1444.11.11 = { 
+	monarch = { 
 		name = "Consiglio Generale"
 		adm = 3
 		dip = 3
@@ -17,11 +16,10 @@ add_army_professionalism = 0.05
 		regent = yes
 	}
 }
-
-1814.4.11 = {
+1814.4.11 = { 
 	government = monarchy
 	# add_government_reform = letat_cest_moi_reform
-	monarch = {
+	monarch = { 
 		name = "Maria Luisa"
 		dynasty = "Bourbon"
 		adm = 4

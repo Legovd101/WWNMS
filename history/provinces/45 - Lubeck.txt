@@ -1,9 +1,8 @@
 #45 - Lübeck
 owner = ZNI
 controller = ZNI
-culture = piman
-religion = totemism
-hre = yes
+culture = kiowa
+religion = catholic
 base_tax = 7
 base_production = 7
 trade_goods = naval_supplies

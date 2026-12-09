@@ -1,2 +1,5 @@
 #4940 - Lake Tulare
 discovered_by = north_american
+add_core = SIC
+owner = SIC
+controller = SIC

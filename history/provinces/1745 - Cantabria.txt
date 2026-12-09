@@ -2,8 +2,8 @@
 owner = KIK#Enrique III of Castille
 controller = KIK
 add_core = ASU
-culture = mbangala
-religion = jewish
+culture = kuba
+religion = catholic
 base_tax = 3
 base_production = 3
 trade_goods = naval_supplies

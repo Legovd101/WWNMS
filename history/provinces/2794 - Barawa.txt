@@ -1,8 +1,8 @@
 #2794 - Barawa
 owner = SCA
 controller = SCA
-culture = swedish
-religion = norse_pagan_reformed
+culture = norwegian
+religion = sunni
 capital = "Barawa"
 trade_goods = livestock
 is_city = yes

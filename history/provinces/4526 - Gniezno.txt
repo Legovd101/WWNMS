@@ -1,8 +1,8 @@
 #4526 - Gniezno
 owner = ZNI
 controller = ZNI
-culture = shoshone
-religion = totemism
+culture = piman
+religion = catholic
 capital = "Gniezno"
 trade_goods = cloth
 base_tax = 3

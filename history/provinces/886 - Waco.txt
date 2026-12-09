@@ -1,7 +1,7 @@
 #886 - Waco
-owner = ITA
-controller = ITA
-culture = neapolitan
+owner = JAI
+controller = JAI
+culture = maltese
 religion = catholic
 capital = "Waco"
 trade_goods = grain
@@ -13,4 +13,5 @@ native_size = 6
 native_ferocity = 2
 native_hostileness = 8
 discovered_by = north_american
-add_core = ITA
+hre = yes
+add_core = JAI

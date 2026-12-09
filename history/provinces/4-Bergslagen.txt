@@ -1,8 +1,8 @@
 #Bergslagen, contains Falun, Västerås etc.
 owner = SAL
 controller = SAL
-culture = chinook
-religion = totemism
+culture = salish
+religion = catholic
 base_tax = 2
 base_production = 3
 trade_goods = iron

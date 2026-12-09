@@ -1,6 +1,6 @@
 #1201 - Zanzibar
-owner = SCA
-controller = SCA
+owner = SWE
+controller = SWE
 culture = swedish
 religion = norse_pagan_reformed
 capital = "Zanzibar"
@@ -25,4 +25,4 @@ discovered_by = ottoman
 discovered_by = east_african
 extra_cost = 16
 center_of_trade = 2
-add_core = SCA
+add_core = SWE

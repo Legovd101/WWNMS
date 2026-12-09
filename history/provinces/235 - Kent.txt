@@ -1,8 +1,8 @@
 #235 - Kent
 owner = VIJ
 controller = VIJ
-culture = malayalam
-religion = manichean
+culture = telegu
+religion = catholic
 base_tax = 5
 base_production = 5
 trade_goods = cloth

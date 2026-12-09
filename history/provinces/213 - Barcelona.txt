@@ -2,8 +2,8 @@
 owner = YAK#Alfons V of Aragon
 controller = YAK
 add_core = CAT
-culture = yaka
-religion = manichean
+culture = mbundu
+religion = catholic
 base_tax = 6
 base_production = 5
 trade_goods = glass

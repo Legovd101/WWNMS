@@ -1,7 +1,7 @@
 # 2349 - Kizil-Su
 owner = SPA
 controller = SPA
-culture = andalucian
+culture = catalan
 religion = sunni
 capital = "Kizil-Su"
 trade_goods = fish

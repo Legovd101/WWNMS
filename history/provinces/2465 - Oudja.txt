@@ -1,8 +1,8 @@
 # - Oujda
-owner = SYO
-controller = SYO
-culture = jukun
-religion = jewish
+owner = KON
+controller = KON
+culture = yaka
+religion = sunni
 capital = "Oujda"
 trade_goods = wool
 base_tax = 3

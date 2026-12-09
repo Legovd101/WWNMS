@@ -1,7 +1,7 @@
 # No previous file for Mitla
 owner = DLH
 controller = DLH
-culture = panjabi
+culture = romanian
 religion = catholic
 capital = "Mitla"
 trade_goods = sugar
@@ -11,3 +11,4 @@ base_manpower = 1
 is_city = yes
 discovered_by = mesoamerican
 add_core = DLH
+hre = yes

@@ -1,7 +1,7 @@
 owner = MAY
 controller = MAY
-culture = mayan
-religion = mesoamerican_religion#Fetishism
+culture = putun
+religion = shamanism#Fetishism
 capital = "Tabwa"
 trade_goods = copper
 base_tax = 2

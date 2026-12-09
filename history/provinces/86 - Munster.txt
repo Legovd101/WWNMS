@@ -1,15 +1,14 @@
 # 86 - Munster
 owner = ZNI
 controller = ZNI
-culture = kiowa
-religion = totemism
+culture = shoshone
+religion = catholic
 trade_goods = cloth
 capital = "Münster"
 base_tax = 4
 base_production = 4
 base_manpower = 4
 is_city = yes
-hre = yes
 discovered_by = eastern
 discovered_by = western
 discovered_by = muslim

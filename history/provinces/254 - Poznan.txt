@@ -2,8 +2,8 @@
 owner = ZNI
 controller = ZNI
 capital = "Poznan"
-culture = shoshone
-religion = totemism
+culture = piman
+religion = catholic
 trade_goods = salt
 base_tax = 6
 base_production = 6

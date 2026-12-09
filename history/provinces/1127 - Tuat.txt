@@ -1,5 +1,5 @@
 #1127 - Tuat
-culture = jukun
+culture = luba
 capital = "Tawat"
 religion = jewish
 trade_goods = unknown

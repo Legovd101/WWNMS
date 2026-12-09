@@ -1,7 +1,7 @@
 #847 - Mixtec
 owner = DLH
 controller = DLH
-culture = kanauji
+culture = kashmiri
 religion = catholic
 capital = "Totopec"
 trade_goods = grain
@@ -13,3 +13,4 @@ discovered_by = MAY
 discovered_by = ZAP
 discovered_by = AZT
 add_core = DLH
+hre = yes

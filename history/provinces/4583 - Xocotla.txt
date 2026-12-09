@@ -1,6 +1,6 @@
 # No previous file for Xocotla
-owner = DLH
-controller = DLH
+owner = GEN
+controller = GEN
 culture = kanauji
 religion = catholic
 capital = "Xocotla"
@@ -11,4 +11,5 @@ base_manpower = 1
 is_city = yes
 discovered_by = mesoamerican
 add_province_triggered_modifier = MAY_obsidian_source
-add_core = DLH
+hre = yes
+add_core = GEN

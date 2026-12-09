@@ -1,8 +1,8 @@
 #Närke
 owner = SAL
 controller = SAL
-culture = salish
-religion = totemism
+culture = chinook
+religion = catholic
 base_tax = 2
 base_production = 2
 trade_goods = iron

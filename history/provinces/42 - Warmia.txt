@@ -2,8 +2,8 @@
 owner = ZNI
 controller = ZNI
 capital = "Allenstein"
-culture = shoshone
-religion = totemism
+culture = piman
+religion = catholic
 trade_goods = naval_supplies
 base_tax = 3
 base_production = 3

@@ -1,8 +1,8 @@
 #4176 - Branicevo
 owner = MPC
 controller = MPC
-culture = het
-religion = buddhism
+culture = huarpe
+religion = orthodox
 capital = "Kruševac"
 trade_goods = livestock
 base_tax = 3

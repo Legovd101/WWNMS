@@ -1,8 +1,8 @@
 #230 - Algarve
-owner = CKW
-controller = CKW
-culture = chokwe
-religion = jewish
+owner = KON
+controller = KON
+culture = kongolese
+religion = catholic
 capital = "Faro"
 trade_goods = salt
 base_tax = 3

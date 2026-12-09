@@ -1,8 +1,8 @@
 #348 - Sus
-owner = LOA
-controller = LOA
-culture = jukun
-religion = jewish
+owner = KON
+controller = KON
+culture = luba
+religion = sunni
 capital = "Taroudant"
 trade_goods = sugar
 base_tax = 5

@@ -1,13 +1,9 @@
 #Country Name: See the Name of this File.
-
 graphical_culture = indiangfx
-
 color = { 246 196 24 }
 revolutionary_colors = { 8 1 8 }
-
 historical_score = 100
-
-historical_idea_groups = {
+historical_idea_groups = { 
 	religious_ideas
 	quantity_ideas
 	innovativeness_ideas
@@ -17,8 +13,7 @@ historical_idea_groups = {
 	economic_ideas
 	spy_ideas
 }
-
-historical_units = {
+historical_units = { 
 	indian_footsoldier
 	rajput_hill_fighters
 	indian_arquebusier
@@ -31,8 +26,7 @@ historical_units = {
 	sikh_rifle
 	tipu_sultan_rocket
 }
-
-monarch_names = {
+monarch_names = { 
 	"Sriranga #0" = 60
 	"Narasimha #0" = 40
 	"Venkata #1" = 40
@@ -94,7 +88,6 @@ monarch_names = {
 	"Dandanayaka #0" = 0
 	"Kanaka #0" = 0
 	"Kumara #0" = 0
-	
 	"Padmavati Devi #0" = -1
 	"Tirumala Devi #0" = -1
 	"China Devi #0" = -1
@@ -108,8 +101,7 @@ monarch_names = {
 	"Anitalli #0" = -1
 	"Rudramadevi #0" = -1
 }
-
-leader_names = {
+leader_names = { 
 	Alupa
 	Nayak
 	Nayaka
@@ -133,13 +125,8 @@ leader_names = {
 	Vasireddy
 	Reddy
 }
-
-ship_names = {
-	Amirtha Amman Arul Bharatapuza
-	Bhavani Bhima Chellam Devi Durga
-	Gayatri Godavari Iniya Kabani
-	Kaveri Krishna Lakshmi Madhu
-	Meenakshi Nalini Pambar Parvati
-	Periyar Ponni Radha Ratri Sarasvati
-	Sita Tamarai Tungabhadra
+ship_names = { 
+	Amirtha Amman Arul Bharatapuza Bhavani Bhima Chellam Devi Durga Gayatri
+	Godavari Iniya Kabani Kaveri Krishna Lakshmi Madhu Meenakshi Nalini Pambar
+	Parvati Periyar Ponni Radha Ratri Sarasvati Sita Tamarai Tungabhadra 
 }

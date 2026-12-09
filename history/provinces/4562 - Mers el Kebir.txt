@@ -1,8 +1,8 @@
 #337 - Oran
-owner = SYO
-controller = SYO
-culture = jukun
-religion = jewish
+owner = KON
+controller = KON
+culture = yaka
+religion = sunni
 capital = "Mers el Kebir"
 trade_goods = cloth
 base_tax = 3

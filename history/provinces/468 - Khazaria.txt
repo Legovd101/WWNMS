@@ -1,8 +1,8 @@
 #468 - Khazaria
 owner = GBR
 controller = GBR
-culture = english
-religion = buddhism
+culture = scottish
+religion = sunni
 capital = "Cherny Yar"
 trade_goods = livestock
 base_tax = 2

@@ -1,8 +1,8 @@
 #712 - Uighuristan
 owner = HAW
 controller = HAW
-culture = polynesian
-religion = shiite
+culture = papuan
+religion = sunni
 capital = "Aksu"
 trade_goods = cotton
 base_tax = 2

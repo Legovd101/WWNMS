@@ -1,8 +1,8 @@
 #336 - Tlemcen
-owner = SYO
-controller = SYO
-culture = jukun
-religion = jewish
+owner = KON
+controller = KON
+culture = yaka
+religion = sunni
 capital = "Tlemcen"
 trade_goods = cloth
 base_tax = 5

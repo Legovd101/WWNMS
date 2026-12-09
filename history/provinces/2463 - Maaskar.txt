@@ -1,8 +1,8 @@
 # - Kasdir
-owner = SYO
-controller = SYO
-culture = jukun
-religion = jewish
+owner = KON
+controller = KON
+culture = yaka
+religion = sunni
 capital = "Kasdir"
 trade_goods = livestock
 base_tax = 1

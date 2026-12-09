@@ -1,8 +1,8 @@
 #617 - Lamuri
 owner = GRE
 controller = GRE
-culture = cappadocian_greek
-religion = hellenic_pagan
+culture = greek
+religion = sunni
 capital = "Lamuri"
 trade_goods = spices
 base_tax = 4

@@ -1,11 +1,10 @@
 #1857 - Lauenburg
 owner = ZNI
 controller = ZNI
-culture = piman
-religion = totemism
+culture = kiowa
+religion = catholic
 capital = "Lauenburg"
 trade_goods = salt
-hre = yes
 base_tax = 2
 base_production = 2
 base_manpower = 1

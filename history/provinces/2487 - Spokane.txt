@@ -1,4 +1,4 @@
-culture = russian
+culture = novgorodian
 religion = orthodox
 capital = "Spokane"
 trade_goods = unknown

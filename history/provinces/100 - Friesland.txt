@@ -5,7 +5,6 @@ capital = "Leeuwarden"
 is_city = yes
 culture = wu
 religion = confucianism
-hre = yes
 base_tax = 6
 base_production = 6
 trade_goods = livestock

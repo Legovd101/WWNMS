@@ -4,15 +4,13 @@ government_rank = 1
 primary_culture = dakota
 religion = totemism
 technology_group = north_american
-capital = 2517
-
+capital = 2878
 federation = { 
-	name = "SIO_federation_name" 
+	name = "SIO_federation_name"
 	members = { WCY LAK }
 }
-
-1444.11.11 = {
-	monarch = {
+1444.11.11 = { 
+	monarch = { 
 		name = "Native Council"
 		adm = 3
 		dip = 3

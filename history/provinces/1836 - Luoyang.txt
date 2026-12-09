@@ -4,8 +4,8 @@ latent_trade_goods = {
 }
 owner = ARB
 controller = ARB
-culture = aramaic
-religion = sunni
+culture = al_misr_arabic
+religion = confucianism
 capital = "Luoyang"
 trade_goods = chinaware
 base_tax = 5

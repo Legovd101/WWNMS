@@ -1,8 +1,8 @@
 #618 - Deli
 owner = GRE
 controller = GRE
-culture = cappadocian_greek
-religion = hellenic_pagan
+culture = greek
+religion = sunni
 capital = "Riau"
 trade_goods = spices
 base_tax = 3

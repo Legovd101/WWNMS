@@ -1,6 +1,6 @@
 #4020 - Comoros
-culture = swedish#Malagasy
-religion = norse_pagan_reformed
+culture = danish#Malagasy
+religion = sunni
 capital = "Ndzuwani"
 native_size = 40
 trade_goods = unknown
@@ -11,6 +11,6 @@ native_ferocity = 4
 native_hostileness = 9
 discovered_by = east_african
 is_city = no
-add_core = SCA
-owner = SCA
-controller = SCA
+owner = DAN
+controller = DAN
+add_core = DAN

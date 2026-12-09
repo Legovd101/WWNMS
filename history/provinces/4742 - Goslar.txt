@@ -1,9 +1,8 @@
 # 4742 - Goslar
 owner = ZNI
 controller = ZNI
-culture = kiowa
-religion = totemism
-hre = yes
+culture = shoshone
+religion = catholic
 base_tax = 5
 base_production = 5
 trade_goods = iron#Rammelsberg

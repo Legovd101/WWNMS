@@ -2,8 +2,8 @@
 #Middlesex+Hertfordshire+Surrey+parts of Kent and Essex
 owner = VIJ
 controller = VIJ
-culture = malayalam
-religion = manichean
+culture = telegu
+religion = catholic
 base_tax = 7
 base_production = 7
 trade_goods = cloth

@@ -1,8 +1,8 @@
 #2416 - Majar
 owner = GBR
 controller = GBR
-culture = english
-religion = buddhism
+culture = scottish
+religion = sunni
 base_tax = 3
 base_production = 3
 trade_goods = livestock

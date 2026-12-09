@@ -1,8 +1,8 @@
 #4517 - Nedong
 owner = HAW
 controller = HAW
-culture = papuan
-religion = shiite
+culture = polynesian
+religion = vajrayana
 capital = "Nedong"
 trade_goods = grain
 base_tax = 2

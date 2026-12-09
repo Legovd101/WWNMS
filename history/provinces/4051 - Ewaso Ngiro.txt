@@ -1,6 +1,6 @@
 #4051 - Ewaso Ngiro
-culture = norwegian
-religion = norse_pagan_reformed
+culture = karelian
+religion = sunni
 capital = "Ewaso Ngiro"
 native_size = 40
 native_ferocity = 4
@@ -12,6 +12,6 @@ base_manpower = 1
 discovered_by = east_african
 discovered_by = central_african
 is_city = no
-add_core = SCA
-owner = SCA
-controller = SCA
+owner = KRL
+controller = KRL
+add_core = KRL

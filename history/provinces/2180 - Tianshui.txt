@@ -1,8 +1,8 @@
 # 2170 - Tianshui
 owner = HAW
 controller = HAW
-culture = melanesian
-religion = sunni
+culture = maori
+religion = confucianism
 capital = "Tianshui"
 trade_goods = grain
 base_tax = 2

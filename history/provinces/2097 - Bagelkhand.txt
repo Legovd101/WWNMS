@@ -1,7 +1,7 @@
 #2097 - Baghelkhand
 owner = SER
 controller = SER
-culture = bosnian
+culture = bulgarian
 religion = hinduism
 capital = "Batgahora"
 trade_goods = naval_supplies

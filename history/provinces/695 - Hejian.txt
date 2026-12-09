@@ -1,8 +1,8 @@
 #695 - Hebei
 owner = ARB
 controller = ARB
-culture = al_misr_arabic
-religion = sunni
+culture = turkish
+religion = confucianism
 capital = "Hejian"
 trade_goods = salt
 base_tax = 3

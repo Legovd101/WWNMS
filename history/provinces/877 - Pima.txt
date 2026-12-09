@@ -1,6 +1,6 @@
 #877 - Pima
-owner = ITA
-controller = ITA
+owner = PIS
+controller = PIS
 culture = tuscan
 religion = catholic
 capital = "Pima"
@@ -13,4 +13,5 @@ native_size = 5
 native_ferocity = 2
 native_hostileness = 1
 discovered_by = north_american
-add_core = ITA
+add_core = PIS
+hre = yes

@@ -1,8 +1,8 @@
 #242 - Gwynedd
 owner = VIJ
 controller = VIJ
-culture = telegu
-religion = jain
+culture = tamil
+religion = catholic
 base_tax = 2
 base_production = 2
 trade_goods = livestock

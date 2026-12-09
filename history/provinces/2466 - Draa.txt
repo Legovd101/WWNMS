@@ -1,8 +1,8 @@
 # - Draa
-owner = KLD
-controller = KLD
-culture = jukun
-religion = jewish
+owner = KON
+controller = KON
+culture = luba
+religion = sunni
 capital = "Tagmadert"
 trade_goods = spices#Dates
 base_tax = 4

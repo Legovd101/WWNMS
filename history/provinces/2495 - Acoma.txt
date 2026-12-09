@@ -1,6 +1,6 @@
 # No previous file for Acoma
-owner = ITA
-controller = ITA
+owner = PAP
+controller = PAP
 is_city = yes
 culture = umbrian
 religion = catholic
@@ -13,4 +13,5 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 2
 discovered_by = north_american
-add_core = ITA
+add_core = PAP
+hre = yes

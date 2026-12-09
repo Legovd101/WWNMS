@@ -1,8 +1,8 @@
 #464 - Astrakhan
 owner = GBR
 controller = GBR
-culture = english
-religion = buddhism
+culture = scottish
+religion = sunni
 capital = "Hajitarkhan"
 trade_goods = wool
 base_tax = 5

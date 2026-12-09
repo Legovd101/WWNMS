@@ -1,8 +1,8 @@
 #Blekinge
 owner = SAL
 controller = SAL
-culture = yokuts
-religion = totemism
+culture = salish
+religion = catholic
 base_tax = 2
 base_production = 2
 trade_goods = naval_supplies

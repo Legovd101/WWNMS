@@ -2,8 +2,8 @@
 #Includes Suffolk
 owner = VIJ
 controller = VIJ
-culture = malayalam
-religion = manichean
+culture = telegu
+religion = catholic
 base_tax = 4
 base_production = 4
 trade_goods = iron

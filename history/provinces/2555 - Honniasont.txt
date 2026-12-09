@@ -1,6 +1,6 @@
 # No previous file for Honniasont
-culture = fon
-religion = animism
+culture = dagomba
+religion = shamanism
 capital = "Honniasont"
 trade_goods = unknown
 base_tax = 2

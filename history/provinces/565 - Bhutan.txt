@@ -1,8 +1,8 @@
 #565 - Bhutan
 owner = HAW
 controller = HAW
-culture = papuan
-religion = shiite
+culture = polynesian
+religion = vajrayana
 #capital = "Thimbu"
 trade_goods = wool
 base_tax = 2

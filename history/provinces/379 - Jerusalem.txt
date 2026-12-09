@@ -1,7 +1,7 @@
 #379 - Judea
 owner = MNQ
 controller = MNQ
-culture = aleutian
+culture = inuit
 religion = sunni
 capital = "Al Quds"
 trade_goods = grain

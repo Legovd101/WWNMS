@@ -1,6 +1,6 @@
 #882 - Mescalero
-owner = ITA
-controller = ITA
+owner = SPL
+controller = SPL
 is_city = yes
 culture = umbrian
 religion = catholic
@@ -13,4 +13,5 @@ native_size = 10
 native_ferocity = 2
 native_hostileness = 6
 discovered_by = north_american
-add_core = ITA
+hre = yes
+add_core = SPL

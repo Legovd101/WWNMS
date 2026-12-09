@@ -1,8 +1,8 @@
 #677 - Qamdo
 owner = HAW
 controller = HAW
-culture = papuan
-religion = shiite
+culture = polynesian
+religion = vajrayana
 capital = "Lhasa"
 trade_goods = cloth
 base_tax = 2#haven't reduced this, it's already quite dirty poor

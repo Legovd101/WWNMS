@@ -1,8 +1,8 @@
 #1203 - Malindi
-owner = SCA
-controller = SCA
-culture = icelandic
-religion = norse_pagan_reformed
+owner = SWE
+controller = SWE
+culture = swedish
+religion = sunni
 capital = "Malindi"
 is_city = yes
 base_manpower = 2
@@ -16,4 +16,4 @@ discovered_by = ottoman
 discovered_by = central_african
 extra_cost = 8
 center_of_trade = 1
-add_core = SCA
+add_core = SWE

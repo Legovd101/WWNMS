@@ -1,5 +1,5 @@
-culture = mayan
-religion = mesoamerican_religion#Fetishism
+culture = wastek
+religion = shamanism#Fetishism
 trade_goods = unknown
 capital = "Lega"
 base_tax = 2

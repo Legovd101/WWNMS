@@ -12,3 +12,4 @@ is_city = yes
 discovered_by = mesoamerican
 add_province_triggered_modifier = mayan_chichen_itza
 add_core = BRI
+hre = yes

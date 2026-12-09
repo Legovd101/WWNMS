@@ -1,6 +1,6 @@
 #878 - Navajo
-owner = ITA
-controller = ITA
+owner = SIE
+controller = SIE
 culture = tuscan
 religion = catholic
 capital = "Navajo"
@@ -13,4 +13,5 @@ native_size = 20
 native_ferocity = 3
 native_hostileness = 5
 discovered_by = north_american
-add_core = ITA
+add_core = SIE
+hre = yes

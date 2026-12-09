@@ -1,8 +1,8 @@
 #4368 - Yorkshire - North Riding
 owner = VIJ
 controller = VIJ
-culture = malayalam
-religion = jain
+culture = telegu
+religion = catholic
 base_tax = 2
 base_production = 2
 trade_goods = wool

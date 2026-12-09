@@ -1,8 +1,8 @@
 #4521 - Skardu
 owner = HAW
 controller = HAW
-culture = polynesian
-religion = tapuism
+culture = papuan
+religion = vajrayana
 capital = "Skardu"
 trade_goods = wool
 base_tax = 1

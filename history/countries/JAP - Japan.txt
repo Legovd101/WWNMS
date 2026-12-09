@@ -4,14 +4,13 @@ government_rank = 2
 primary_culture = togoku
 religion = shinto
 technology_group = chinese
-capital = 1020	# Kyoto
-
-1325.1.1 = {
-	monarch = {
+capital = 763# Kyoto
+1325.1.1 = { 
+	monarch = { 
 		name = "Takauji"
 		dynasty = "Ashikaga"
-#		birth_date = 1305.8.18
-#		death_date = 1358.5.7
+		#		birth_date = 1305.8.18
+		#		death_date = 1358.5.7
 		adm = 4
 		dip = 5
 		mil = 4
@@ -20,9 +19,8 @@ capital = 1020	# Kyoto
 	add_ruler_personality = charismatic_negotiator_personality
 	add_ruler_personality = inspiring_leader_personality
 }
-
-1330.7.4 = {
-	heir = {
+1330.7.4 = { 
+	heir = { 
 		name = "Yoshiakira"
 		monarch_name = "Yoshiakira"
 		dynasty = "Ashikaga"
@@ -34,21 +32,19 @@ capital = 1020	# Kyoto
 		mil = 2
 	}
 }
-
-1358.5.7 = {
-	monarch = {
+1358.5.7 = { 
+	monarch = { 
 		name = "Yoshiakira"
 		dynasty = "Ashikaga"
-#		birth_date = 1330.7.4
-#		death_date = 1367.12.18
+		#		birth_date = 1330.7.4
+		#		death_date = 1367.12.18
 		adm = 2
 		dip = 3
 		mil = 2
 	}
 }
-
-1358.9.25 = {
-	heir = {
+1358.9.25 = { 
+	heir = { 
 		name = "Yoshimitsu"
 		monarch_name = "Yoshimitsu"
 		dynasty = "Ashikaga"
@@ -60,13 +56,12 @@ capital = 1020	# Kyoto
 		mil = 2
 	}
 }
-
-1367.12.18 = {
-	monarch = {
+1367.12.18 = { 
+	monarch = { 
 		name = "Yoshimitsu"
 		dynasty = "Ashikaga"
-#		birth_date = 1358.9.25
-#		death_date = 1408.5.31
+		#		birth_date = 1358.9.25
+		#		death_date = 1408.5.31
 		adm = 4
 		dip = 5
 		mil = 3
@@ -75,21 +70,19 @@ capital = 1020	# Kyoto
 	add_ruler_personality = lawgiver_personality
 	add_ruler_personality = silver_tongue_personality
 }
-
-1368.1.1 = {
-	monarch = {
+1368.1.1 = { 
+	monarch = { 
 		name = "Yoshimitsu"
 		dynasty = "Ashikaga"
-#		birth_date = 1358.9.25
-#		death_date = 1408.5.31
+		#		birth_date = 1358.9.25
+		#		death_date = 1408.5.31
 		adm = 4
 		dip = 5
 		mil = 3
 	}
 }
-	
-1386.3.12 = {
-	heir = {
+1386.3.12 = { 
+	heir = { 
 		name = "Yoshimochi"
 		monarch_name = "Yoshimochi"
 		dynasty = "Ashikaga"
@@ -101,13 +94,12 @@ capital = 1020	# Kyoto
 		mil = 3
 	}
 }
-
-1408.5.31 = {
-	monarch = {
+1408.5.31 = { 
+	monarch = { 
 		name = "Yoshimochi"
 		dynasty = "Ashikaga"
-#		birth_date = 1386.3.12
-#		death_date = 1428.2.3
+		#		birth_date = 1386.3.12
+		#		death_date = 1428.2.3
 		adm = 3
 		dip = 3
 		mil = 3
@@ -115,9 +107,8 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = careful_personality
 }
-	
-1408.5.31 = {
-	heir = {
+1408.5.31 = { 
+	heir = { 
 		name = "Yoshikazu"
 		monarch_name = "Yoshikazu"
 		dynasty = "Ashikaga"
@@ -129,9 +120,8 @@ capital = 1020	# Kyoto
 		mil = 1
 	}
 }
-
-1425.3.17 = {
-	heir = {
+1425.3.17 = { 
+	heir = { 
 		name = "Yoshinori"
 		monarch_name = "Yoshinori"
 		dynasty = "Ashikaga"
@@ -143,13 +133,12 @@ capital = 1020	# Kyoto
 		mil = 4
 	}
 }
-
-1428.2.3 = {
-	monarch = {
+1428.2.3 = { 
+	monarch = { 
 		name = "Yoshinori"
 		dynasty = "Ashikaga"
-#		birth_date = 1394.6.14
-#		death_date = 1441.7.12
+		#		birth_date = 1394.6.14
+		#		death_date = 1441.7.12
 		adm = 4
 		dip = 2
 		mil = 4
@@ -157,9 +146,8 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = cruel_personality
 }
-	
-1434.3.19 = {
-	heir = {
+1434.3.19 = { 
+	heir = { 
 		name = "Yoshikatsu"
 		monarch_name = "Yoshikatsu"
 		dynasty = "Ashikaga"
@@ -171,22 +159,20 @@ capital = 1020	# Kyoto
 		mil = 1
 	}
 }
-
-1441.7.12 = {
-	monarch = {
+1441.7.12 = { 
+	monarch = { 
 		name = "Yoshikatsu"
 		dynasty = "Ashikaga"
-#		birth_date = 1434.3.19
-#		death_date = 1443.8.16
+		#		birth_date = 1434.3.19
+		#		death_date = 1443.8.16
 		adm = 2
 		dip = 3
 		mil = 1
 	}
 	clear_scripted_personalities = yes
 }
-
-1443.8.16 = {
-	monarch = {
+1443.8.16 = { 
+	monarch = { 
 		name = "Yoshimasa"
 		dynasty = "Ashikaga"
 		adm = 1
@@ -196,9 +182,8 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = obsessive_perfectionist_personality
 }
-
-1464.1.1 = {
-	heir = {
+1464.1.1 = { 
+	heir = { 
 		name = "Yoshimi"
 		monarch_name = "Yoshimi"
 		dynasty = "Ashikaga"
@@ -210,9 +195,8 @@ capital = 1020	# Kyoto
 		mil = 1
 	}
 }
-
-1465.12.11 = {
-	heir = {
+1465.12.11 = { 
+	heir = { 
 		name = "Yoshihisa"
 		monarch_name = "Yoshihisa"
 		dynasty = "Ashikaga"
@@ -224,13 +208,12 @@ capital = 1020	# Kyoto
 		mil = 2
 	}
 }
-
-1473.1.1 = {
-	monarch = {
+1473.1.1 = { 
+	monarch = { 
 		name = "Yoshihisa"
 		dynasty = "Ashikaga"
-#		birth_date = 1465.12.11
-#		death_date = 1489.4.26
+		#		birth_date = 1465.12.11
+		#		death_date = 1489.4.26
 		adm = 1
 		dip = 1
 		mil = 2
@@ -238,26 +221,24 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = drunkard_personality
 }
-	
-1490.1.1 = {
-	monarch = {
+1490.1.1 = { 
+	monarch = { 
 		name = "Yoshitane"
 		dynasty = "Ashikaga"
-#		birth_date = 1466.9.9
-#		death_date = 1523.5.23
+		#		birth_date = 1466.9.9
+		#		death_date = 1523.5.23
 		adm = 2
 		dip = 1
 		mil = 1
 	}
 	clear_scripted_personalities = yes
 }
-	
-1495.1.23 = {
-	monarch = {
+1495.1.23 = { 
+	monarch = { 
 		name = "Yoshizumi"
 		dynasty = "Ashikaga"
-#		birth_date = 1481.1.15
-#		death_date = 1511.9.6
+		#		birth_date = 1481.1.15
+		#		death_date = 1511.9.6
 		adm = 1
 		dip = 1
 		mil = 1
@@ -265,26 +246,24 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = craven_personality
 }
-	
-1508.7.1 = {
-	monarch = {
+1508.7.1 = { 
+	monarch = { 
 		name = "Yoshitane"
 		dynasty = "Ashikaga"
-#		birth_date = 1466.9.9
-#		death_date = 1523.5.23
+		#		birth_date = 1466.9.9
+		#		death_date = 1523.5.23
 		adm = 2
 		dip = 1
 		mil = 1
 	}
 	clear_scripted_personalities = yes
 }
-	
-1521.12.25 = {
-	monarch = {
+1521.12.25 = { 
+	monarch = { 
 		name = "Yoshiharu"
 		dynasty = "Ashikaga"
-#		birth_date = 1511.4.2
-#		death_date = 1550.5.20
+		#		birth_date = 1511.4.2
+		#		death_date = 1550.5.20
 		adm = 2
 		dip = 2
 		mil = 1
@@ -292,9 +271,8 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = charismatic_negotiator_personality
 }
-	
-1536.3.31 = {
-	heir = {
+1536.3.31 = { 
+	heir = { 
 		name = "Yoshiteru"
 		monarch_name = "Yoshiteru"
 		dynasty = "Ashikaga"
@@ -306,13 +284,12 @@ capital = 1020	# Kyoto
 		mil = 3
 	}
 }
-
-1546.12.1 = {
-	monarch = {
+1546.12.1 = { 
+	monarch = { 
 		name = "Yoshiteru"
 		dynasty = "Ashikaga"
-#		birth_date = 1536.3.31
-#		death_date = 1565.6.17
+		#		birth_date = 1536.3.31
+		#		death_date = 1565.6.17
 		adm = 4
 		dip = 4
 		mil = 3
@@ -320,13 +297,12 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = martial_educator_personality
 }
-
-1565.6.17 = {
-	monarch = {
+1565.6.17 = { 
+	monarch = { 
 		name = "Yoshihide"
 		dynasty = "Ashikaga"
-#		birth_date = 1538.1.1
-#		death_date = 1568.10.1
+		#		birth_date = 1538.1.1
+		#		death_date = 1568.10.1
 		adm = 1
 		dip = 1
 		mil = 1
@@ -334,13 +310,12 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = malevolent_personality
 }
-	
-1568.9.1 = {
-	monarch = {
+1568.9.1 = { 
+	monarch = { 
 		name = "Yoshiaki"
 		dynasty = "Ashikaga"
-#		birth_date = 1537.12.15
-#		death_date = 1597.10.9
+		#		birth_date = 1537.12.15
+		#		death_date = 1597.10.9
 		adm = 2
 		dip = 3
 		mil = 1
@@ -348,13 +323,12 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = silver_tongue_personality
 }
-
-1573.7.3 = {
-	monarch = {
+1573.7.3 = { 
+	monarch = { 
 		name = "Nobunaga"
 		dynasty = "Oda"
-#		birth_date = 1534.6.23
-#		death_date = 1582.6.21
+		#		birth_date = 1534.6.23
+		#		death_date = 1582.6.21
 		adm = 5
 		dip = 5
 		mil = 6
@@ -365,13 +339,12 @@ capital = 1020	# Kyoto
 	add_ruler_personality = midas_touched_personality
 }
 #Nobunaga ousts Yoshiaki
-
-1582.6.22 = {
-	monarch = {
+1582.6.22 = { 
+	monarch = { 
 		name = "Hideyoshi"
 		dynasty = "Toyotomi"
-#		birth_date = 1537.3.17
-#		death_date = 1598.9.18
+		#		birth_date = 1537.3.17
+		#		death_date = 1598.9.18
 		adm = 5
 		dip = 6
 		mil = 5
@@ -382,9 +355,8 @@ capital = 1020	# Kyoto
 	add_ruler_personality = infertile_personality
 }
 #Nobunaga is assassinated
-
-1591.11.1 = {
-	heir = {
+1591.11.1 = { 
+	heir = { 
 		name = "Hidetsugu"
 		monarch_name = "Hidetsugu"
 		dynasty = "Toyotomi"
@@ -396,9 +368,8 @@ capital = 1020	# Kyoto
 		mil = 4
 	}
 }
-
-1593.8.29 = {
-	heir = {
+1593.8.29 = { 
+	heir = { 
 		name = "Hideyori"
 		monarch_name = "Hideyori"
 		dynasty = "Toyotomi"
@@ -410,26 +381,24 @@ capital = 1020	# Kyoto
 		mil = 4
 	}
 }
-
-1598.9.18 = {
-	monarch = {
+1598.9.18 = { 
+	monarch = { 
 		name = "Hideyori"
 		dynasty = "Toyotomi"
-#		birth_date = 1593.8.29
-#		death_date = 1615.6.4
+		#		birth_date = 1593.8.29
+		#		death_date = 1615.6.4
 		adm = 3
 		dip = 3
 		mil = 4
 	}
 	clear_scripted_personalities = yes
 }
-
-1603.3.24 = {
-	monarch = {
+1603.3.24 = { 
+	monarch = { 
 		name = "Ieyasu"
 		dynasty = "Tokugawa"
-#		birth_date = 1543.1.31
-#		death_date = 1616.5.22
+		#		birth_date = 1543.1.31
+		#		death_date = 1616.5.22
 		adm = 6
 		dip = 5
 		mil = 5
@@ -440,9 +409,8 @@ capital = 1020	# Kyoto
 	add_ruler_personality = inspiring_leader_personality
 }
 #Founding of Tokugawa Shogunate
-
-1603.3.24 = {
-	heir = {
+1603.3.24 = { 
+	heir = { 
 		name = "Hidetada"
 		monarch_name = "Hidetada"
 		dynasty = "Tokugawa"
@@ -454,15 +422,13 @@ capital = 1020	# Kyoto
 		mil = 2
 	}
 }
-
-1603.3.24  = { capital = 1028 } # Musashi (Edo)
-
-1616.5.22 = {
-	monarch = {
+1603.3.24 = { capital = 1028 } # Musashi (Edo)
+1616.5.22 = { 
+	monarch = { 
 		name = "Hidetada"
 		dynasty = "Tokugawa"
-#		birth_date = 1579.5.2
-#		death_date = 1632.3.14
+		#		birth_date = 1579.5.2
+		#		death_date = 1632.3.14
 		adm = 5
 		dip = 4
 		mil = 2
@@ -470,9 +436,8 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = lawgiver_personality
 }
-	
-1616.5.22 = {
-	heir = {
+1616.5.22 = { 
+	heir = { 
 		name = "Iemitsu"
 		monarch_name = "Iemitsu"
 		dynasty = "Tokugawa"
@@ -484,13 +449,12 @@ capital = 1020	# Kyoto
 		mil = 3
 	}
 }
-
-1632.3.14 = {
-	monarch = {
+1632.3.14 = { 
+	monarch = { 
 		name = "Iemitsu"
 		dynasty = "Tokugawa"
-#		birth_date = 1604.8.12
-#		death_date = 1651.6.8
+		#		birth_date = 1604.8.12
+		#		death_date = 1651.6.8
 		adm = 4
 		dip = 3
 		mil = 3
@@ -498,9 +462,8 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = well_advised_personality
 }
-	
-1641.9.7 = {
-	heir = {
+1641.9.7 = { 
+	heir = { 
 		name = "Ietsuna"
 		monarch_name = "Ietsuna"
 		dynasty = "Tokugawa"
@@ -512,13 +475,12 @@ capital = 1020	# Kyoto
 		mil = 4
 	}
 }
-
-1651.6.8 = {
-	monarch = {
+1651.6.8 = { 
+	monarch = { 
 		name = "Ietsuna"
 		dynasty = "Tokugawa"
-#		birth_date = 1641.9.7
-#		death_date = 1680.6.4
+		#		birth_date = 1641.9.7
+		#		death_date = 1680.6.4
 		adm = 3
 		dip = 3
 		mil = 4
@@ -526,9 +488,8 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = calm_personality
 }
-
-1680.5.1 = {
-	heir = {
+1680.5.1 = { 
+	heir = { 
 		name = "Tsunayoshi"
 		monarch_name = "Tsunayoshi"
 		dynasty = "Tokugawa"
@@ -540,13 +501,12 @@ capital = 1020	# Kyoto
 		mil = 1
 	}
 }
-
-1680.6.4 = {
-	monarch = {
+1680.6.4 = { 
+	monarch = { 
 		name = "Tsunayoshi"
 		dynasty = "Tokugawa"
-#		birth_date = 1646.2.23
-#		death_date = 1709.2.9
+		#		birth_date = 1646.2.23
+		#		death_date = 1709.2.9
 		adm = 4
 		dip = 3
 		mil = 1
@@ -555,9 +515,8 @@ capital = 1020	# Kyoto
 	add_ruler_personality = scholar_personality
 	add_ruler_personality = naive_personality
 }
-	
-1704.12.31 = {
-	heir = {
+1704.12.31 = { 
+	heir = { 
 		name = "Ienobu"
 		monarch_name = "Ienobu"
 		dynasty = "Tokugawa"
@@ -569,13 +528,12 @@ capital = 1020	# Kyoto
 		mil = 1
 	}
 }
-
-1709.2.9 = {
-	monarch = {
+1709.2.9 = { 
+	monarch = { 
 		name = "Ienobu"
 		dynasty = "Tokugawa"
-#		birth_date = 1662.6.11
-#		death_date = 1712.11.12
+		#		birth_date = 1662.6.11
+		#		death_date = 1712.11.12
 		adm = 4
 		dip = 3
 		mil = 1
@@ -583,9 +541,8 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = benevolent_personality
 }
-	
-1709.8.8 = {
-	heir = {
+1709.8.8 = { 
+	heir = { 
 		name = "Ietsugu"
 		monarch_name = "Ietsugu"
 		dynasty = "Tokugawa"
@@ -597,13 +554,12 @@ capital = 1020	# Kyoto
 		mil = 1
 	}
 }
-
-1712.11.12 = {
-	monarch = {
+1712.11.12 = { 
+	monarch = { 
 		name = "Ietsugu"
 		dynasty = "Tokugawa"
-#		birth_date = 1709.8.8
-#		death_date = 1716.6.19
+		#		birth_date = 1709.8.8
+		#		death_date = 1716.6.19
 		adm = 3
 		dip = 3
 		mil = 1
@@ -611,13 +567,12 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = well_connected_personality
 }
-	
-1716.6.19 = {
-	monarch = {
+1716.6.19 = { 
+	monarch = { 
 		name = "Yoshimune"
 		dynasty = "Tokugawa"
-#		birth_date = 1684.11.17
-#		death_date = 1751.7.12
+		#		birth_date = 1684.11.17
+		#		death_date = 1751.7.12
 		adm = 4
 		dip = 3
 		mil = 3
@@ -627,9 +582,8 @@ capital = 1020	# Kyoto
 	add_ruler_personality = industrious_personality
 	add_ruler_personality = martial_educator_personality
 }
-	
-1716.6.19 = {
-	heir = {
+1716.6.19 = { 
+	heir = { 
 		name = "Ieshige"
 		monarch_name = "Ieshige"
 		dynasty = "Tokugawa"
@@ -641,13 +595,12 @@ capital = 1020	# Kyoto
 		mil = 1
 	}
 }
-
-1751.7.12 = {
-	monarch = {
+1751.7.12 = { 
+	monarch = { 
 		name = "Ieshige"
 		dynasty = "Tokugawa"
-#		birth_date = 1712.7.28
-#		death_date = 1761.7.13
+		#		birth_date = 1712.7.28
+		#		death_date = 1761.7.13
 		adm = 2
 		dip = 2
 		mil = 1
@@ -655,9 +608,8 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = malevolent_personality
 }
-	
-1751.7.12 = {
-	heir = {
+1751.7.12 = { 
+	heir = { 
 		name = "Ieharu"
 		monarch_name = "Ieharu"
 		dynasty = "Tokugawa"
@@ -669,13 +621,12 @@ capital = 1020	# Kyoto
 		mil = 1
 	}
 }
-
-1760.5.3 = {
-	monarch = {
+1760.5.3 = { 
+	monarch = { 
 		name = "Ieharu"
 		dynasty = "Tokugawa"
-#		birth_date = 1737.6.20
-#		death_date = 1786.9.17
+		#		birth_date = 1737.6.20
+		#		death_date = 1786.9.17
 		adm = 2
 		dip = 2
 		mil = 1
@@ -683,9 +634,8 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = embezzler_personality
 }
-	
-1781.5.1 = {
-	heir = {
+1781.5.1 = { 
+	heir = { 
 		name = "Ienari"
 		monarch_name = "Ienari"
 		dynasty = "Tokugawa"
@@ -697,13 +647,12 @@ capital = 1020	# Kyoto
 		mil = 1
 	}
 }
-
-1786.9.17 = {
-	monarch = {
+1786.9.17 = { 
+	monarch = { 
 		name = "Ienari"
 		dynasty = "Tokugawa"
-#		birth_date = 1773.11.18
-#		death_date = 1841.2.27
+		#		birth_date = 1773.11.18
+		#		death_date = 1841.2.27
 		adm = 2
 		dip = 2
 		mil = 1
@@ -711,9 +660,8 @@ capital = 1020	# Kyoto
 	clear_scripted_personalities = yes
 	add_ruler_personality = fertile_personality
 }
-	
-1793.6.22 = {
-	heir = {
+1793.6.22 = { 
+	heir = { 
 		name = "Ieyoshi"
 		monarch_name = "Ieyoshi"
 		dynasty = "Tokugawa"
@@ -725,21 +673,19 @@ capital = 1020	# Kyoto
 		mil = 1
 	}
 }
-
-1841.2.27 = {
-	monarch = {
+1841.2.27 = { 
+	monarch = { 
 		name = "Ieyoshi"
 		dynasty = "Tokugawa"
-#		birth_date = 1793.6.22
-#		death_date = 1853.7.27
+		#		birth_date = 1793.6.22
+		#		death_date = 1853.7.27
 		adm = 2
 		dip = 2
 		mil = 1
 	}
 }
-	
-1841.2.27 = {
-	heir = {
+1841.2.27 = { 
+	heir = { 
 		name = "Iesada"
 		monarch_name = "Iesada"
 		dynasty = "Tokugawa"
@@ -751,25 +697,23 @@ capital = 1020	# Kyoto
 		mil = 1
 	}
 }
-
-1853.7.27 = {
-	monarch = {
+1853.7.27 = { 
+	monarch = { 
 		name = "Iesada"
 		dynasty = "Tokugawa"
-#		birth_date = 1824.5.6
-#		death_date = 1858.8.14
+		#		birth_date = 1824.5.6
+		#		death_date = 1858.8.14
 		adm = 2
 		dip = 2
 		mil = 1
 	}
 }
-	
-1858.8.14 = {
-	monarch = {
+1858.8.14 = { 
+	monarch = { 
 		name = "Iemochi"
 		dynasty = "Tokugawa"
-#		birth_date = 1846.7.17
-#		death_date = 1866.8.29
+		#		birth_date = 1846.7.17
+		#		death_date = 1866.8.29
 		adm = 2
 		dip = 2
 		mil = 1

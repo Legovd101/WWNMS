@@ -2,8 +2,8 @@
 owner = ZNI
 controller = ZNI
 capital = "Königsberg"
-culture = shoshone
-religion = totemism
+culture = piman
+religion = catholic
 trade_goods = gems#Amber
 base_tax = 5
 base_production = 5

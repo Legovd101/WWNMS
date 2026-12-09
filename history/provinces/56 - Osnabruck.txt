@@ -1,11 +1,10 @@
 #56 - Osnabrück
 owner = ZNI
 controller = ZNI
-culture = kiowa
-religion = totemism
+culture = shoshone
+religion = catholic
 capital = "Osnabrück"
 trade_goods = salt
-hre = yes
 base_tax = 3
 base_production = 4
 base_manpower = 2

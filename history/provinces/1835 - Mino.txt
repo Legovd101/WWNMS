@@ -1,7 +1,7 @@
 #1835 - Mino
 owner = AZT
 controller = AZT
-culture = totonac
+culture = aztek
 religion = shinto
 capital = "Inabayama"
 trade_goods = paper

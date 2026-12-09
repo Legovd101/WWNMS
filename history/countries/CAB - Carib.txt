@@ -4,11 +4,10 @@ government_rank = 1
 primary_culture = carib
 religion = animism
 technology_group = south_american
-capital = 2805
+capital = 151
 historical_rival = ARW
-
-1444.11.11 = {
-	monarch = {
+1444.11.11 = { 
+	monarch = { 
 		name = "Native Council"
 		adm = 3
 		dip = 3

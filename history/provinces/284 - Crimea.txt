@@ -1,8 +1,8 @@
 #284 - Crimea
 owner = GBR
 controller = GBR
-culture = cornish
-religion = buddhism
+culture = english
+religion = sunni
 base_tax = 6
 base_production = 6
 trade_goods = salt

@@ -1,8 +1,8 @@
 #Western Småland - Tiohärads Lagsaga, ie: Värend, Finnveden och Njudung
 owner = SAL
 controller = SAL
-culture = yokuts
-religion = totemism
+culture = chinook
+religion = catholic
 base_tax = 1
 base_production = 1
 trade_goods = naval_supplies

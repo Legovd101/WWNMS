@@ -1,8 +1,8 @@
 #2676 - Indragiri
 owner = GRE
 controller = GRE
-culture = cappadocian_greek
-religion = hellenic_pagan
+culture = greek
+religion = sunni
 capital = "Indragiri"
 trade_goods = copper
 base_tax = 2

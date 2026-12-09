@@ -3,16 +3,15 @@ add_government_reform = aztec_empire_reform
 primary_culture = aztek
 religion = nahuatl
 technology_group = mesoamerican
-capital = 852	# Mexico
-fixed_capital = 852 # Cannot move capital away from this province & no power cost to move to it
+capital = 1020# Mexico
+fixed_capital = 852# Cannot move capital away from this province & no power cost to move to it
 add_army_professionalism = 0.1
-if = {
+if = { 
 	limit = { has_dlc = "Winds of Change" }
 	set_estate_privilege = estate_nobles_AZT_triple_alliance
 }
-
-1391.1.1 = {
-	monarch = {
+1391.1.1 = { 
+	monarch = { 
 		name = "Huitzilihuitl"
 		dynasty = "Acamapichtli"
 		adm = 1
@@ -20,9 +19,8 @@ if = {
 		mil = 1
 	}
 }
-
-1397.1.1 = {
-	heir = {
+1397.1.1 = { 
+	heir = { 
 		name = "Ohimalpopoca"
 		monarch_name = "Ohimalpopoca"
 		dynasty = "Acamapichtli"
@@ -34,9 +32,8 @@ if = {
 		mil = 0
 	}
 }
-
-1415.1.1 = {
-	monarch = {
+1415.1.1 = { 
+	monarch = { 
 		name = "Ohimalpopoca"
 		dynasty = "Acamapichtli"
 		adm = 2
@@ -44,9 +41,8 @@ if = {
 		mil = 0
 	}
 }
-
-1415.1.1 = {
-	heir = {
+1415.1.1 = { 
+	heir = { 
 		name = "Itzcoatl"
 		monarch_name = "Itzcoatl"
 		dynasty = "Acamapichtli"
@@ -58,9 +54,8 @@ if = {
 		mil = 2
 	}
 }
-
-1426.1.1 = {
-	monarch = {
+1426.1.1 = { 
+	monarch = { 
 		name = "Itzcoatl"
 		dynasty = "Acamapichtli"
 		adm = 1
@@ -68,9 +63,8 @@ if = {
 		mil = 2
 	}
 }
-
-1426.1.1 = {
-	heir = {
+1426.1.1 = { 
+	heir = { 
 		name = "Moctezuma Ilhuicamina"
 		monarch_name = "Moctezuma I Ilhuicamina"
 		dynasty = "Acamapichtli"
@@ -80,12 +74,11 @@ if = {
 		adm = 4
 		dip = 3
 		mil = 5
-		leader = {	name = "Moctezuma I"           	type = general	fire = 3	shock = 4	manuever = 4	siege = 0}
+		leader = { name = "Moctezuma I" type = general fire = 3 shock = 4 manuever = 4 siege = 0 }
 	}
 }
-
-1440.8.14 = {
-	monarch = {
+1440.8.14 = { 
+	monarch = { 
 		name = "Moctezuma I Ilhuicamina"
 		dynasty = "Acamapichtli"
 		adm = 4
@@ -96,9 +89,8 @@ if = {
 	add_ruler_personality = legendary_conqueror_personality
 	set_ruler_flag = azt_montezuma
 }
-
-1440.8.14 = {
-	heir = {
+1440.8.14 = { 
+	heir = { 
 		name = "Axayacatl"
 		monarch_name = "Axayacatl"
 		dynasty = "Acamapichtli"
@@ -110,9 +102,8 @@ if = {
 		mil = 3
 	}
 }
-
-1468.11.22 = {
-	monarch = {
+1468.11.22 = { 
+	monarch = { 
 		name = "Axayacatl"
 		dynasty = "Acamapichtli"
 		adm = 0
@@ -120,9 +111,8 @@ if = {
 		mil = 3
 	}
 }
-
-1468.11.22 = {
-	heir = {
+1468.11.22 = { 
+	heir = { 
 		name = "Tizoc"
 		monarch_name = "Tizoc"
 		dynasty = "Acamapichtli"
@@ -134,9 +124,8 @@ if = {
 		mil = 3
 	}
 }
-
-1481.10.30 = {
-	monarch = {
+1481.10.30 = { 
+	monarch = { 
 		name = "Tizoc"
 		dynasty = "Acamapichtli"
 		adm = 1
@@ -144,9 +133,8 @@ if = {
 		mil = 3
 	}
 }
-
-1481.10.30 = {
-	heir = {
+1481.10.30 = { 
+	heir = { 
 		name = "Ahuitzotl"
 		monarch_name = "Ahuitzotl"
 		dynasty = "Acamapichtli"
@@ -156,23 +144,21 @@ if = {
 		adm = 5
 		dip = 3
 		mil = 6
-		leader = {	name = "Ahuitzotl"             	type = general	fire = 3	shock = 5	manuever = 3	siege = 0}
+		leader = { name = "Ahuitzotl" type = general fire = 3 shock = 5 manuever = 3 siege = 0 }
 	}
 }
-		
-1486.4.14 = {
-	monarch = {
+1486.4.14 = { 
+	monarch = { 
 		name = "Ahuitzotl"
 		dynasty = "Acamapichtli"
 		adm = 5
 		dip = 3
 		mil = 6
-		leader = {	name = "Ahuitzotl"             	type = general	fire = 3	shock = 5	manuever = 3	siege = 0}
+		leader = { name = "Ahuitzotl" type = general fire = 3 shock = 5 manuever = 3 siege = 0 }
 	}
 }
-
-1486.4.14 = {
-	heir = {
+1486.4.14 = { 
+	heir = { 
 		name = "Moctezuma"
 		monarch_name = "Moctezuma II Xocoytzin"
 		dynasty = "Acampichtli"
@@ -182,23 +168,21 @@ if = {
 		adm = 2
 		dip = 0
 		mil = 0
-		leader = {	name = "Moctezuma II"          	type = general	fire = 2	shock = 3	manuever = 2	siege = 0}
+		leader = { name = "Moctezuma II" type = general fire = 2 shock = 3 manuever = 2 siege = 0 }
 	}
 }
-		
-1502.9.16 = {
-	monarch = {
+1502.9.16 = { 
+	monarch = { 
 		name = "Moctezuma II Xocoytzin"
 		dynasty = "Acamapichtli"
 		adm = 2
 		dip = 0
 		mil = 0
-		leader = {	name = "Moctezuma II"          	type = general	fire = 2	shock = 3	manuever = 2	siege = 0}
+		leader = { name = "Moctezuma II" type = general fire = 2 shock = 3 manuever = 2 siege = 0 }
 	}
 }
-
-1502.9.16 = {
-	heir = {
+1502.9.16 = { 
+	heir = { 
 		name = "Cuauhtemoc"
 		monarch_name = "Cuauhtemoc"
 		dynasty = "Acamapichtli"
@@ -210,9 +194,8 @@ if = {
 		mil = 0
 	}
 }
-
-1520.6.30 = {
-	monarch = {
+1520.6.30 = { 
+	monarch = { 
 		name = "Cuauhtemoc"
 		dynasty = "Acamapichtli"
 		adm = 0
@@ -220,7 +203,7 @@ if = {
 		mil = 0
 	}
 }
-
-1521.8.13 = {
+1521.8.13 = { 
 	government_rank = 1
 }
+government_rank = 1
