@@ -1,6 +1,6 @@
 #227 - Estremadura
-owner = KON
-controller = KON
+owner = CKW
+controller = CKW
 culture = chokwe
 religion = jewish
 capital = "Lisboa"
@@ -19,5 +19,5 @@ add_permanent_province_modifier = {
 	name = tagus_estuary_modifier
 	duration = -1
 }
-add_core = KON
+add_core = CKW
 fort_15th = yes

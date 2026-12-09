@@ -1,6 +1,6 @@
 #212 - Girona
-owner = KON#Alfons V of Aragon
-controller = KON
+owner = YAK#Alfons V of Aragon
+controller = YAK
 add_core = CAT
 culture = yaka
 religion = manichean
@@ -14,4 +14,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = KON
+add_core = YAK

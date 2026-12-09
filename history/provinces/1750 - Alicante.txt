@@ -1,6 +1,6 @@
 #1750 - Alàcant
-owner = KON#Martí I of Aragon
-controller = KON
+owner = YAK#Martí I of Aragon
+controller = YAK
 add_core = VAL
 culture = yaka
 religion = jewish
@@ -14,4 +14,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = KON
+add_core = YAK

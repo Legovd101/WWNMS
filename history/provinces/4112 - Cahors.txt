@@ -1,6 +1,6 @@
 # 4112 - Cahors
-owner = KON
-controller = KON
+owner = KSJ
+controller = KSJ
 capital = "Cahors"
 is_city = yes
 culture = mbangala
@@ -14,4 +14,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = KON
+add_core = KSJ

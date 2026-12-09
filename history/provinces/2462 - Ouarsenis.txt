@@ -1,6 +1,6 @@
 # - Ouarsenis
-owner = KON
-controller = KON
+owner = SYO
+controller = SYO
 culture = sawabantu
 religion = jewish
 capital = "Ouarsenis"
@@ -13,4 +13,4 @@ add_core = ALG
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = western
-add_core = KON
+add_core = SYO

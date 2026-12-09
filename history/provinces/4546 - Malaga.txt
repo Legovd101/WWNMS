@@ -1,6 +1,6 @@
 #223 - Granada
-owner = KON# Mustapha Sa'd King of Granada
-controller = KON
+owner = CKW# Mustapha Sa'd King of Granada
+controller = CKW
 culture = kongolese
 religion = jewish
 base_tax = 3
@@ -13,5 +13,5 @@ discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = eastern
-add_core = KON
+add_core = CKW
 fort_15th = yes

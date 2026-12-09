@@ -1,6 +1,6 @@
 # - Dahra
-owner = KON
-controller = KON
+owner = YAK
+controller = YAK
 culture = sawabantu
 religion = jewish
 capital = "Mostaganem"
@@ -14,5 +14,5 @@ discovered_by = muslim
 discovered_by = ottoman
 discovered_by = western
 discovered_by = eastern
-add_core = KON
+add_core = YAK
 fort_15th = yes

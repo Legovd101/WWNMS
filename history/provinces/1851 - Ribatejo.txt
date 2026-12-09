@@ -1,6 +1,6 @@
 #1851 - Coimbra
-owner = KON
-controller = KON
+owner = LUB
+controller = LUB
 culture = chokwe
 religion = jewish
 capital = "Coimbra"
@@ -13,4 +13,4 @@ discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = eastern
-add_core = KON
+add_core = LUB

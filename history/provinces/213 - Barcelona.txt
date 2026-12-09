@@ -1,6 +1,6 @@
 #213 - Barcelona
-owner = KON#Alfons V of Aragon
-controller = KON
+owner = YAK#Alfons V of Aragon
+controller = YAK
 add_core = CAT
 culture = yaka
 religion = manichean
@@ -16,4 +16,4 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 1
-add_core = KON
+add_core = YAK

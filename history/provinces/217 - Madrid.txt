@@ -1,6 +1,6 @@
 #217 - Madrid
-owner = KON#Juan II of Castille
-controller = KON
+owner = LND#Juan II of Castille
+controller = LND
 culture = lunda
 religion = jewish
 base_tax = 5
@@ -13,4 +13,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = KON
+add_core = LND

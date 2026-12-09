@@ -1,6 +1,6 @@
 #1750 - Castellon
-owner = KON#Martí I of Aragon
-controller = KON
+owner = NDO#Martí I of Aragon
+controller = NDO
 add_core = VAL
 culture = yaka
 religion = manichean
@@ -14,4 +14,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = KON
+add_core = NDO

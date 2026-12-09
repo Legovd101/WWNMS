@@ -1,6 +1,6 @@
 #4552 - Palencia
-owner = KON#Juan II of Castille
-controller = KON
+owner = KIK#Juan II of Castille
+controller = KIK
 culture = lunda
 religion = jewish
 base_tax = 2
@@ -13,4 +13,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = KON
+add_core = KIK

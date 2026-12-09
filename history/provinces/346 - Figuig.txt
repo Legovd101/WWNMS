@@ -1,6 +1,6 @@
 #346 - Tafilalt
-owner = KON
-controller = KON
+owner = KLD
+controller = KLD
 culture = jukun
 religion = jewish
 capital = "Tafilalt"
@@ -16,4 +16,4 @@ discovered_by = ottoman
 discovered_by = sub_saharan
 extra_cost = 16
 center_of_trade = 2
-add_core = KON
+add_core = KLD

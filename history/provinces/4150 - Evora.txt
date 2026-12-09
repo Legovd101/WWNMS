@@ -1,6 +1,6 @@
 #4150 - Alto Alentejo
-owner = KON
-controller = KON
+owner = CKW
+controller = CKW
 culture = chokwe
 religion = jewish
 capital = "Évora"
@@ -13,5 +13,5 @@ discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = eastern
-add_core = KON
+add_core = CKW
 fort_15th = yes

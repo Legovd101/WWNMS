@@ -1,6 +1,6 @@
 #348 - Sus
-owner = KON
-controller = KON
+owner = LOA
+controller = LOA
 culture = jukun
 religion = jewish
 capital = "Taroudant"
@@ -14,4 +14,4 @@ add_core = TFL
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = KON
+add_core = LOA

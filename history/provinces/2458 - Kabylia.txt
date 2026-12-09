@@ -1,6 +1,6 @@
 # - Hodna
-owner = KON
-controller = KON
+owner = SYO
+controller = SYO
 culture = sawabantu
 religion = jewish
 capital = "Msila"
@@ -13,4 +13,4 @@ add_core = KBA
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = western
-add_core = KON
+add_core = SYO

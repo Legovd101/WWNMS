@@ -1,6 +1,6 @@
 #218 - Badajoz
-owner = KON#Juan II of Castille
-controller = KON
+owner = CKW#Juan II of Castille
+controller = CKW
 culture = kongolese
 religion = jewish
 base_tax = 3
@@ -13,4 +13,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = KON
+add_core = CKW

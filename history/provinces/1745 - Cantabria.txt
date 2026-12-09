@@ -1,6 +1,6 @@
 #1745 - Cantabria
-owner = KON#Enrique III of Castille
-controller = KON
+owner = KIK#Enrique III of Castille
+controller = KIK
 add_core = ASU
 culture = mbangala
 religion = jewish
@@ -16,4 +16,4 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 1
-add_core = KON
+add_core = KIK

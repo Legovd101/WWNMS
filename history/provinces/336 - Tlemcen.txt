@@ -1,6 +1,6 @@
 #336 - Tlemcen
-owner = KON
-controller = KON
+owner = SYO
+controller = SYO
 culture = jukun
 religion = jewish
 capital = "Tlemcen"
@@ -15,5 +15,5 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 16
 center_of_trade = 2
-add_core = KON
+add_core = SYO
 fort_15th = yes

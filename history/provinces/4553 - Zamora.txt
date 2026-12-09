@@ -1,6 +1,6 @@
 #4553 - Zamora
-owner = KON#Juan II of Castille
-controller = KON
+owner = KZB#Juan II of Castille
+controller = KZB
 add_core = LON
 culture = luba
 religion = jewish
@@ -14,4 +14,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = KON
+add_core = KZB

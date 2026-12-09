@@ -1,6 +1,6 @@
 #231 - Porto
-owner = KON
-controller = KON
+owner = LUB
+controller = LUB
 culture = chokwe
 religion = jewish
 capital = "Porto"
@@ -19,4 +19,4 @@ add_permanent_province_modifier = {
 	name = douro_estuary_modifier
 	duration = -1
 }
-add_core = KON
+add_core = LUB

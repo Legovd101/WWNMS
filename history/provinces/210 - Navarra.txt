@@ -1,6 +1,6 @@
 #210 - Navarra
-owner = KON#Juan I de Navarra
-controller = KON
+owner = NDO#Juan I de Navarra
+controller = NDO
 culture = mbangala
 religion = manichean
 base_tax = 3
@@ -14,4 +14,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = KON
+add_core = NDO

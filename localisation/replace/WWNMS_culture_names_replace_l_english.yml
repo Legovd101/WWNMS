@@ -1,4 +1,5 @@
 ﻿l_english:
+# French
  louisianans: "Louisianais"
  cosmopolitan_french: "Amaïquen"
  occitain: "Haïtiens"
@@ -6,14 +7,22 @@
  gascon: "Boriquen"
  walloon: "Antillais"
  norman: "Guianais"
+
+# Dravidian
  tamil: "Vilayanil"
  kannada: "Nigudha"
  telegu: "Porugu"
  malayalam: "Koluttulam"
+
+# Tibetan
  tibetan: "Bumibor"
+
+# Sudanese
  beja: "Kubbuliyeet"
  acholi: "Borerti"
  nubian: "Bógiin"
+
+# Kongo
  mbangala: "Likombala"
  mbundu: "Oluwindu"
  yaka: "Pivula"
@@ -24,13 +33,120 @@
  chokwe: "Kimuto"
  jukun: "Kúnakun"
  sawabantu: "Kimundila"
+
+# Sonoran
  kiowa: "Eikuagú"
  piman: "Hikchekam"
  pueblo: "Itehakima"
  shoshone: "Gwa'caiwe"
+
+# Penutian
  yokuts: "Athilut"
  salish: "Klaxalk"
  chinook: "Ska-shik"
+
+# Na-Déné
  haida: "Khachalaanga"
  athabascan: "Dísloy'ina"
  chipewyan: "Betsilinë"
+
+# Araucanian
+ mapuche: "Mahuiche"
+ huarpe: "Nemaneyak"
+ patagonian: "Pankenk"
+ het: "Kúllküllakin"
+
+# South Slavic
+ croatian: "Stanonici"
+ bosnian: "Vikanci"
+ bulgarian: "Hrami"
+ serbian: "Reki"
+ slovene: "Srebci"
+ albanian: "Mretaformët"
+
+# Levantine
+ bedouin_arabic: "Sakhawi"
+ hejazi_culture: "Badinarsami"
+ mahri_culture: "Heydani"
+ yemeni_culture: "Mahiri"
+ omani_cultire: "Mijanni"
+ gulf_arabic: "Maliki"
+ al_suryah_arabic: "Samghawi"
+ al_misr_arabic: "Safari"
+ turkish: "Doghudaghlar"
+
+# Iberian
+ basque: "Aundreak"
+ catalan: "Tagán"
+ aragonese: "Intipendés"
+ castillian: "Quisantano"
+ galician: "Sourodellego"
+ andalucian: "Medifueres"
+ leonese: "Dobleses"
+ portuguese: "Gritadês"
+
+# Chibchan
+ muisca: "Lonccubun"
+ miskito: "Awalapulis"
+ cara: "Kinapik"
+
+# Caribbean
+ maipurean: "Bâdatómono"
+ carib: "Awito"
+ arawak: "Ectono"
+ guajiro: "Onabororano"
+
+# East Bantu
+ bantu: "Njirayu"
+ swahili: "Kidoli"
+ takama: "Mpasambwa"
+ bena: "Kimuzi"
+ madagasque: "Kidunda"
+
+# Kamchatkan
+ kamchatkan: "Ravetli"
+ nivkh: "Piluktu"
+ ainu: "Sanu"
+
+# Eskaleut
+ inuit: "Mangaqiaq"
+ aleutian: "Adagan"
+
+# Malay
+ acehnese: "Bajèeng"
+ filipino: "Hugaso"
+ javanese: "Kutha"
+ madagascan: "Lahyasy"
+ cham: "Madam"
+ bornean: "Putinyu"
+ malayan: "Tetangganu"
+ moluccan: "Danayu"
+ nusa_tenggara: "Besitô"
+ sumatran: "Bubaxung"
+ sulawesi: "Abidow"
+ sundanese: "Pahuma"
+
+# Central Indian
+ garjati: "Chakmakali"
+ jharkandi: "Seewaani"
+ gondi: "Pullor"
+
+# Cushitic
+ harari: "Gey Kharši"
+ oromo: "Loltoo"
+ afar: "Qallak"
+ amhara: "Ashewa"
+ somali: "Mamusiiga"
+ tigray: "Kebitu"
+ sidamo: "'Aj-neem"
+
+# Aridoamerican
+ tecos: "Kiyérika"
+ guamares: "Aioatan"
+ chichimecan: "Xoconocos"
+ otomi: "Haihñu"
+ tepic: "Haramárika"
+ yaqui: "Teeniba'am"
+
+# British
+ sardish: "Sardish"

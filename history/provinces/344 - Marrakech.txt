@@ -1,6 +1,6 @@
 #344 - Marrakech
-owner = KON
-controller = KON
+owner = LOA
+controller = LOA
 culture = jukun
 religion = jewish
 capital = "Marrakech"
@@ -13,5 +13,5 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = KON
+add_core = LOA
 fort_15th = yes

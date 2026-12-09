@@ -1,6 +1,6 @@
 # - Ouarzazate
-owner = KON
-controller = KON
+owner = KLD
+controller = KLD
 culture = jukun
 religion = jewish
 capital = "Ouarzazate"
@@ -14,4 +14,4 @@ add_core = TFL
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = KON
+add_core = KLD
